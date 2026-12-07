@@ -98,12 +98,6 @@ Créer un IG qui encapsule les PDF des spécifications qui ne sont pas encore au
 
 Lorsque ces spécifications passeront au « full IG » (par exemple les spécifications CDA), le problème sera automatiquement réglé : les IGs complets remplaceront les IGs d'encapsulation des PDF et seront déjà référencés dans les `package-feed.xml` existants (par exemple `https://interop.esante.gouv.fr/ig/cda/package-feed.xml` pour le CDA).
 
-### Auteurs et contributeurs (optionnel)
-
-| Role  | Nom | Organisation | Contact |
-| --- | --- | --- | --- |
-| **Primary Editor** | Prenom Nom | Agence du Numérique en Santé | prenom.nom@address.email |
-
 ### Dépendances
 
 {% lang-fragment dependency-table.xhtml %}

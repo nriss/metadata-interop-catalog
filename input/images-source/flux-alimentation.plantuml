@@ -37,7 +37,7 @@ feed_fhir --> tool
 feed_cda --> tool
 feed_hl7v2 --> tool
 config ..> tool : complète
-hors_ig ..> truth : ajoute des lignes\nen dur
+hors_ig ..> tool : ajoute des lignes\nen dur
 tool --> truth : alimente\nautomatiquement
 truth --> site : alimente\nautomatiquement
 @enduml
