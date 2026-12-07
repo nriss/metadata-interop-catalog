@@ -28,6 +28,8 @@ Description: "Modèle logique des métadonnées d'une spécification d'interopé
 * tag from TagSpecificationVS (extensible)
 * categorie 0..* code "Catégorie (ex. Biologie, Imagerie, Vaccination)" "Catégories métier ou thématiques de la spécification, permettant de la retrouver par domaine."
 * categorie from CategorieSpecificationVS (extensible)
+* domaine 0..* code "Domaine HL7 ou IHE de la spécification (ex. IT Infrastructure, Radiology, Pharmacy)" "Domaines HL7 ou IHE auxquels se rattache la spécification (ex. IT Infrastructure, Patient Care Coordination, Radiology). Une spécification peut relever de plusieurs domaines."
+* domaine from DomaineSpecificationVS (extensible)
 * porteur 1..* BackboneElement "Porteur(s) de la spécification (ex. ANS, InteropSanté, HL7 Europe) et leur rôle" "Organisations ou personnes responsables de la spécification (ANS, InteropSanté, HL7 Europe, …), avec leur rôle vis-à-vis de la spécification."
 * porteur ^comment = "Un même porteur peut cumuler plusieurs rôles (ex. à la fois auteur et mainteneur). Une spécification peut avoir plusieurs porteurs."
   * name 1..1 string "Nom du porteur (ex. ANS, InteropSanté, HL7 Europe)" "Nom de l'organisation ou de la personne porteuse (ex. ANS, InteropSanté, HL7 Europe)."
