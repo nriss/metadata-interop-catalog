@@ -22,7 +22,9 @@ rectangle "IG encapsulant les PDF\ndes specs non encore au format IG\n(solution 
 
 rectangle "Script\nCompilation des package-feed\ndans un fichier JSON unique\nconforme à SpecificationMetadataList" as tool
 
-database "Source de vérité\nListe conforme au modèle logique\nSpecificationMetadataList (JSON)" as truth #e8f4f8
+rectangle "Fichier de config\nFichier optionnel permettant de rajouter les informations\nnon disponibles dans les package-feed\n(exemple : casUsage, tag)" as config #fff9e6
+
+database "Fichier d'agrégation\nCompilation des package-feed dans un fichier JSON unique\nconforme à SpecificationMetadataList qui référence\nl'ensemble des spécifications actuelles" as truth #e8f4f8
 
 rectangle "Site d'affichage des\nspécifications d'interopérabilité" as site
 
@@ -32,6 +34,7 @@ feed_ig --> tool
 feed_fhir --> tool
 feed_cda --> tool
 feed_hl7v2 --> tool
+config ..> tool : complète
 tool --> truth : alimente\nautomatiquement
 truth --> site : alimente\nautomatiquement
 @enduml

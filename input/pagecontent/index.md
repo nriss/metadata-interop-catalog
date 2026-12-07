@@ -68,11 +68,11 @@ Les métadonnées des spécifications d'interopérabilité sont actuellement iss
 
 #### Schéma d'alimentation
 
-Les différents `package-feed.xml` alimentent automatiquement une source de vérité conforme au modèle logique `SpecificationMetadataList`, qui alimente à son tour automatiquement le site d'affichage des spécifications.
+Les différents `package-feed.xml` alimentent automatiquement un **fichier d'agrégation** : compilation des `package-feed.xml` dans un fichier JSON unique conforme au modèle logique `SpecificationMetadataList`, qui référence l'ensemble des spécifications actuelles. Un **fichier de config** optionnel permet de compléter les informations non disponibles dans les `package-feed.xml` (par exemple `casUsage` et `tag`). Le fichier d'agrégation alimente à son tour automatiquement le site d'affichage des spécifications.
 
 <figure style="text-align: center; margin: 0 auto;">
 {% include flux-alimentation.svg %}
-<figcaption style="text-align: center;">Schéma d'alimentation : package-feed.xml, script de compilation, source de vérité conforme au modèle logique, site d'affichage</figcaption>
+<figcaption style="text-align: center;">Schéma d'alimentation : package-feed.xml, script de compilation, fichier d'agrégation conforme au modèle logique, site d'affichage</figcaption>
 </figure>
 <br clear="all"/>
 
