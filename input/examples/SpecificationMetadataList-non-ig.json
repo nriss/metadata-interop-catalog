@@ -1,0 +1,76 @@
+{
+  "resourceType": "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/StructureDefinition/specification-metadata-list",
+  "specifications": [
+    {
+      "titre": "Programme personnalisé de soins en cancérologie (CANCER-PPS)",
+      "description": "Volet CDA du CI-SIS définissant le contenu du programme personnalisé de soins en cancérologie.",
+      "dateDernierePublication": "2025-08-27",
+      "identifiant": "CANCER-PPS",
+      "version": "2025.01",
+      "liens": {
+        "historique": "https://esante.gouv.fr/volet-cancer-pps-programme-personnalise-de-soins-en-cancerologie",
+        "specification": "https://esante.gouv.fr/volet-cancer-pps-programme-personnalise-de-soins-en-cancerologie"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CANCER"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Sources des données personnes et structures",
+      "description": "Annexe du CI-SIS relative aux sources des données des personnes et des structures.",
+      "dateDernierePublication": "2023-10-25",
+      "identifiant": "SOURCES-DONNEES-PERSONNES-STRUCTURES",
+      "version": "1.7",
+      "liens": {
+        "historique": "https://esante.gouv.fr/annexe-sources-des-donnees-personnes-et-structures",
+        "specification": "https://esante.gouv.fr/annexe-sources-des-donnees-personnes-et-structures"
+      },
+      "tag": [
+        "CI-SIS"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Transport synchrone client lourd pour les services en santé",
+      "description": "Volet du CI-SIS (couche transport) relatif au transport synchrone pour les clients lourds des services en santé.",
+      "dateDernierePublication": "2023-06-05",
+      "identifiant": "TRANSPORT-SYNCHRONE-CLIENT-LOURD",
+      "version": "3.2",
+      "liens": {
+        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+      },
+      "tag": [
+        "CI-SIS"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "type": [
+            "Mainteneur"
+          ]
+        }
+      ]
+    }
+  ]
+}

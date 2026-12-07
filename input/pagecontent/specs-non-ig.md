@@ -1,5 +1,7 @@
 ### Spécifications non encore au format IG
 
+> Voir l'[exemple de liste de métadonnées pour les spécifications non IG](Binary-SpecificationMetadataList-non-ig.html).
+
 Cette page liste les spécifications du CI-SIS qui ne sont **pas encore publiées au format Implementation Guide (IG)**, d'après l'[Espace de publication du CI-SIS](https://esante.gouv.fr/offres-services/ci-sis/espace-publication) (mise à jour du 20 novembre 2026). Elles sont aujourd'hui publiées sous forme de documents PDF et doivent être ajoutées « en dur » dans le fichier d'agrégation, via le fichier des specs non IG (voir le schéma d'alimentation de la [page d'accueil](index.html)).
 
 Une spécification est considérée comme déjà au format IG lorsqu'un IG correspondant est référencé dans l'un des `package-feed.xml` de `interop.esante.gouv.fr`. Les volets déjà au format IG (par exemple Mesures de santé, Annuaire, SAS, Transfert de données DUI, Gestion d'agendas partagés ou Transport synchrone pour API REST) ne figurent donc pas ici.
