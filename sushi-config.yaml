@@ -79,7 +79,7 @@ pages:
 
 menu:
     Accueil: index.html
-    Ressources de conformité: artifacts.html
-    Documentation: new-tab https://interop.esante.gouv.fr/ig/documentation/
     Specs non IG: specs-non-ig.html
+    Ressources de conformité: artifacts.html
     Historique: change-log.html
+    Documentation: new-tab https://interop.esante.gouv.fr/ig/documentation/
