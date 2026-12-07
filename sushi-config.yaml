@@ -58,6 +58,8 @@ resources:
 pages:
     index.md:
         title: Accueil
+    specs-non-ig.md:
+        title: Spécifications non IG
     spec-fonctionnelle-intro.md:
         title: Vue d'ensemble
         spec-fonctionnelle-alimentation.md:
@@ -70,8 +72,6 @@ pages:
             title: Flux d'alimentation
         spec-technique-flux-consommation.md:
             title: Flux de consommation
-    specs-non-ig.md:
-        title: Spécifications non IG
     change-log.md:
         title: Historique des versions
     translationinfo.md:
