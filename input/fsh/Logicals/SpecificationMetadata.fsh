@@ -8,7 +8,7 @@ Description: "Modèle logique des métadonnées associées à une spécification
 * titre 1..1 string "Titre" "Titre de la spécification"
 * description 1..1 markdown "Texte de description" "Texte de description de la spécification"
 * dateDernierePublication 1..1 date "Date de dernière publication" "Date de publication de la dernière version de la spécification"
-* identifiant 1..1 string "Identifiant" "Identifiant de la spécification (ex. ans.fhir.fr.mesures, CR-BIO)"
+* identifiant 1..1 string "Identifiant" "Identifiant de la spécification (ex. ans.fhir.fr.annuaire, ans.fhir.fr.sas)"
 * version 1..1 string "Numéro de version" "Numéro de la dernière version de la spécification"
 * liens 1..1 BackboneElement "Liens" "Liens associés à la spécification"
   * historique 0..1 url "Lien vers la page historique" "Lien vers l'historique des versions"
@@ -19,8 +19,8 @@ Description: "Modèle logique des métadonnées associées à une spécification
 * standard from StandardSpecificationVS (extensible)
 * tag 0..* code "Tag" "Tags permettant de classer la spécification"
 * tag from TagSpecificationVS (extensible)
-* casUsage 0..* code "Cas d'usage" "Cas d'usage couverts par la spécification"
-* casUsage from CasUsageSpecificationVS (extensible)
+* categorie 0..* code "Catégorie" "Catégories de la spécification"
+* categorie from CategorieSpecificationVS (extensible)
 * porteur 1..* BackboneElement "Porteur" "Porteur de la spécification (ANS, InteropSanté, HL7 Europe, …)"
   * name 1..1 string "Nom" "Nom du porteur (ex. ANS, InteropSanté, HL7 Europe)"
   * contact 0..1 string "Contact" "Contact du porteur"

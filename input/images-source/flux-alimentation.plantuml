@@ -22,7 +22,7 @@ rectangle "IG encapsulant les PDF\ndes specs non encore au format IG\n(solution 
 
 rectangle "Script\nCompilation des package-feed\ndans un fichier JSON unique\nconforme à SpecificationMetadataList" as tool
 
-rectangle "Fichier de config\nFichier optionnel permettant de rajouter les informations\nnon disponibles dans les package-feed\n(exemple : casUsage, tag)" as config #fff9e6
+rectangle "Fichier de config\nFichier optionnel permettant de rajouter les informations\nnon disponibles dans les package-feed\n(exemple : categorie, tag)" as config #fff9e6
 
 rectangle "Fichier des specs non IG\nFichier permettant de rajouter en dur des lignes pour les specs\nqui resteront en PDF et dont les pages web\nseront migrées côté interop.esante" as hors_ig #fff9e6
 
