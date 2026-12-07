@@ -24,4 +24,5 @@ Description: "Modèle logique des métadonnées associées à une spécification
 * porteur 1..* BackboneElement "Porteur" "Porteur de la spécification (ANS, InteropSanté, HL7 Europe, …)"
   * name 1..1 string "Nom" "Nom du porteur (ex. ANS, InteropSanté, HL7 Europe)"
   * contact 0..1 string "Contact" "Contact du porteur"
-  * type 1..1 code "Type" "Rôle du porteur vis-à-vis de la spécification (ex. auteur, point de contact, maintainer)"
+  * type 1..* code "Type" "Rôles du porteur vis-à-vis de la spécification (mainteneur, auteur, point de contact)"
+  * type from TypePorteurSpecificationVS (extensible)

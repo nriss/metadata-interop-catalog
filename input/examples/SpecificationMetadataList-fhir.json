@@ -16,7 +16,9 @@
       "porteur": [
         {
           "name": "ANS",
-          "type": "maintainer"
+          "type": [
+            "Mainteneur"
+          ]
         }
       ]
     },
@@ -35,7 +37,9 @@
       "porteur": [
         {
           "name": "ANS",
-          "type": "maintainer"
+          "type": [
+            "Mainteneur"
+          ]
         }
       ]
     },
@@ -54,7 +58,9 @@
       "porteur": [
         {
           "name": "ANS",
-          "type": "maintainer"
+          "type": [
+            "Mainteneur"
+          ]
         }
       ]
     }
