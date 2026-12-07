@@ -8,7 +8,7 @@ Implementation Guide (IG) qui spécifie les métadonnées associées à une spé
 
 ## Contexte métier du projet
 
-L'ANS publie de nombreuses spécifications d'interopérabilité (FHIR, CDA, HL7v2…). Une page web qui les recense est générée automatiquement. Cet IG définit les métadonnées nécessaires à cette page : titre, description, date et numéro de la dernière version, identifiant, liens (historique, ci-build, source, spécification), standard, tags, cas d'usage, porteur et libellé d'affichage.
+L'ANS publie de nombreuses spécifications d'interopérabilité (FHIR, CDA, HL7v2…). Une page web qui les recense est générée automatiquement. Cet IG définit les métadonnées nécessaires à cette page : titre, description, date et numéro de la dernière version, identifiant, liens (historique, ci-build, source, spécification), standard, tags, cas d'usage et porteur.
 
 ## Contexte technique du projet
 

@@ -14,7 +14,10 @@
         "FHIR"
       ],
       "porteur": [
-        "ANS"
+        {
+          "name": "ANS",
+          "type": "maintainer"
+        }
       ]
     },
     {
@@ -30,7 +33,10 @@
         "FHIR"
       ],
       "porteur": [
-        "ANS"
+        {
+          "name": "ANS",
+          "type": "maintainer"
+        }
       ]
     },
     {
@@ -46,7 +52,10 @@
         "FHIR"
       ],
       "porteur": [
-        "ANS"
+        {
+          "name": "ANS",
+          "type": "maintainer"
+        }
       ]
     }
   ]
