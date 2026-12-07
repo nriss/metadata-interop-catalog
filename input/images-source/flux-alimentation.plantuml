@@ -24,6 +24,8 @@ rectangle "Script\nCompilation des package-feed\ndans un fichier JSON unique\nco
 
 rectangle "Fichier de config\nFichier optionnel permettant de rajouter les informations\nnon disponibles dans les package-feed\n(exemple : casUsage, tag)" as config #fff9e6
 
+rectangle "Fichier des specs non IG\nFichier permettant de rajouter en dur des lignes pour les specs\nqui resteront en PDF et dont les pages web\nseront migrées côté interop.esante" as hors_ig #fff9e6
+
 database "Fichier d'agrégation\nCompilation des package-feed dans un fichier JSON unique\nconforme à SpecificationMetadataList qui référence\nl'ensemble des spécifications actuelles" as truth #e8f4f8
 
 rectangle "Site d'affichage des\nspécifications d'interopérabilité" as site
@@ -35,6 +37,7 @@ feed_fhir --> tool
 feed_cda --> tool
 feed_hl7v2 --> tool
 config ..> tool : complète
+hors_ig ..> truth : ajoute des lignes\nen dur
 tool --> truth : alimente\nautomatiquement
 truth --> site : alimente\nautomatiquement
 @enduml
