@@ -4,7 +4,7 @@
     {
       "titre": "Mesures de Santé",
       "description": "Publication 3.2.0 du guide d'implémentation Mesures de Santé",
-      "datePublication": "2026-02-18",
+      "dateDernierePublication": "2026-02-18",
       "identifiant": "ans.fhir.fr.mesures",
       "version": "3.2.0",
       "liens": {
@@ -23,7 +23,7 @@
     {
       "titre": "Service d'accès aux soins",
       "description": "Publication 1.2.0 du guide d'implémentation Service d'accès aux soins.",
-      "datePublication": "2025-11-24",
+      "dateDernierePublication": "2025-11-24",
       "identifiant": "ans.fhir.fr.sas",
       "version": "1.2.0",
       "liens": {
@@ -42,7 +42,7 @@
     {
       "titre": "Transfert de Données DUI (TDDUI)",
       "description": "Ce document présente les spécifications fonctionnelles et techniques du volet « Transfert de Données DUI » (TDDUI). Ces dernières spécifient le contenu et le transport des données DUI d'un logiciel DUI vers un autre logiciel DUI ou un SI tiers.",
-      "datePublication": "2026-07-22",
+      "dateDernierePublication": "2026-07-22",
       "identifiant": "ans.fhir.fr.tddui",
       "version": "2.4.0",
       "liens": {
