@@ -8,7 +8,7 @@
       "identifiant": "ans.fhir.fr.mesures",
       "version": "3.2.0",
       "liens": {
-        "specification": "https://interop.esante.gouv.fr/ig/fhir/mesures/3.2.0/"
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/mesures/"
       },
       "standard": [
         "FHIR"
@@ -29,7 +29,7 @@
       "identifiant": "ans.fhir.fr.sas",
       "version": "1.2.0",
       "liens": {
-        "specification": "https://interop.esante.gouv.fr/ig/fhir/sas/1.2.0/"
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/sas/"
       },
       "standard": [
         "FHIR"
@@ -50,7 +50,7 @@
       "identifiant": "ans.fhir.fr.tddui",
       "version": "2.4.0",
       "liens": {
-        "specification": "https://interop.esante.gouv.fr/ig/fhir/tddui/2.4.0/"
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/tddui/"
       },
       "standard": [
         "FHIR"
