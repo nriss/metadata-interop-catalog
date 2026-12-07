@@ -11,6 +11,7 @@ Description: "Catégories permettant de classer les spécifications d'interopér
 * #IMG "Imagerie" "Spécifications relatives à l'imagerie"
 * #OBP "Obstétrique et périnatalité" "Spécifications relatives à l'obstétrique et à la périnatalité"
 * #OPH "Ophtalmologie" "Spécifications relatives à l'ophtalmologie"
+* #PROJ "Projet" "Spécification d'interopérabilité dédiée à un projet (ex : Annuaire, ROR, SAS, ...)"
 * #TLM "Télémédecine" "Spécifications relatives à la télémédecine"
 * #VAC "Vaccination" "Spécifications relatives à la vaccination"
 
