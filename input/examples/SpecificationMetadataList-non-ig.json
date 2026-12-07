@@ -58,7 +58,8 @@
       "identifiant": "TRANSPORT-SYNCHRONE-CLIENT-LOURD",
       "version": "3.2",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-transport-synchrone-pour-client-lourd%E2%80%8B",
+        "specification": "https://esante.gouv.fr/volet-transport-synchrone-pour-client-lourd%E2%80%8B"
       },
       "tag": [
         "CI-SIS"
