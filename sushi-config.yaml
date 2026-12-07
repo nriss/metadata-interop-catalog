@@ -63,6 +63,8 @@ pages:
             title: Flux d'alimentation
         spec-technique-flux-consommation.md:
             title: Flux de consommation
+    specs-non-ig.md:
+        title: Spécifications non IG
     change-log.md:
         title: Historique des versions
     translationinfo.md:
@@ -72,4 +74,5 @@ menu:
     Accueil: index.html
     Ressources de conformité: artifacts.html
     Documentation: new-tab https://interop.esante.gouv.fr/ig/documentation/
+    Specs non IG: specs-non-ig.html
     Historique: change-log.html

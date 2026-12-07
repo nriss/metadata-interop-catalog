@@ -34,3 +34,5 @@ Description: "Modèle logique des métadonnées d'une spécification d'interopé
   * contact 0..1 string "Contact" "Moyen de contacter le porteur : adresse e-mail ou lien vers une page de contact."
   * type 1..* code "Type" "Rôles du porteur vis-à-vis de la spécification : mainteneur, auteur, point de contact."
   * type from TypePorteurSpecificationVS (extensible)
+* masque 0..1 boolean "Masquer la spécification (oui/non)" "Indique si la spécification doit être cachée sur la page web des spécifications d'interopérabilité (true : masquée, false : affichée)."
+* masque ^comment = "Élément optionnel : en son absence, la spécification est affichée. Il permet de retirer une spécification de la page sans supprimer ses métadonnées du fichier d'agrégation."
