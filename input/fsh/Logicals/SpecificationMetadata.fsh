@@ -11,7 +11,7 @@ Description: "Modèle logique des métadonnées associées à une spécification
 * identifiant 1..1 string "Identifiant" "Identifiant de la spécification (ex. ans.fhir.fr.mesures, CR-BIO)"
 * version 1..1 string "Numéro de version" "Numéro de la dernière version de la spécification"
 * liens 1..1 BackboneElement "Liens" "Liens associés à la spécification"
-  * historique 0..1 url "Lien historique" "Lien vers l'historique des versions"
+  * historique 0..1 url "Lien vers la page historique" "Lien vers l'historique des versions"
   * ciBuild 0..1 url "Lien ci-build" "Lien vers la version ci-build (intégration continue)"
   * source 0..1 url "Lien source" "Lien vers le dépôt source"
   * specification 1..1 url "Lien vers la spécification" "Lien vers la spécification publiée"
