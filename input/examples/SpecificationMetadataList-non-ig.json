@@ -164,7 +164,8 @@
       "identifiant": "BIO-CR-BIO",
       "version": "2024.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-cr-bio-compte-rendu-dexamens-de-biologie-medicale",
+        "specification": "https://esante.gouv.fr/volet-cr-bio-compte-rendu-dexamens-de-biologie-medicale"
       },
       "standard": [
         "CDA"
@@ -1074,78 +1075,6 @@
       },
       "standard": [
         "FHIR"
-      ],
-      "tag": [
-        "CI-SIS"
-      ],
-      "porteur": [
-        {
-          "name": "ANS",
-          "type": [
-            "Mainteneur"
-          ]
-        }
-      ]
-    },
-    {
-      "titre": "Transport d'un document CDA en HL7v2",
-      "description": "Volet HL7v2 du CI-SIS (couche service) : Transport d'un document CDA en HL7v2.",
-      "dateDernierePublication": "2025-03-04",
-      "identifiant": "TRANSPORT-D-UN-DOCUMENT-CDA-EN-HL7V2",
-      "version": "2.1.2",
-      "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
-      },
-      "standard": [
-        "HL7v2"
-      ],
-      "tag": [
-        "CI-SIS"
-      ],
-      "porteur": [
-        {
-          "name": "ANS",
-          "type": [
-            "Mainteneur"
-          ]
-        }
-      ]
-    },
-    {
-      "titre": "Transmission au LPS d'un document CDA provenant d'un courriel MSSanté",
-      "description": "Volet HL7v2 du CI-SIS (couche service) : Transmission au LPS d'un document CDA provenant d'un courriel MSSanté.",
-      "dateDernierePublication": "2025-03-04",
-      "identifiant": "TRANSMISSION-AU-LPS-D-UN-DOCUMENT-CDA-PROVENANT-D-UN-COURRIEL-MSSANTE",
-      "version": "1.1.2",
-      "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
-      },
-      "standard": [
-        "HL7v2"
-      ],
-      "tag": [
-        "CI-SIS"
-      ],
-      "porteur": [
-        {
-          "name": "ANS",
-          "type": [
-            "Mainteneur"
-          ]
-        }
-      ]
-    },
-    {
-      "titre": "Téléradiologie",
-      "description": "Volet HL7v2 du CI-SIS (couche service) : Téléradiologie.",
-      "dateDernierePublication": "2026-06-12",
-      "identifiant": "TELERADIOLOGIE",
-      "version": "0.2.0",
-      "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
-      },
-      "standard": [
-        "HL7v2"
       ],
       "tag": [
         "CI-SIS"

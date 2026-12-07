@@ -10,7 +10,7 @@ package "Sources : package-feed.xml (interop.esante.gouv.fr)" as sources {
   rectangle "/ig/package-feed.xml" as feed_ig
   rectangle "/ig/fhir/package-feed.xml" as feed_fhir
   rectangle "/ig/cda/package-feed.xml" as feed_cda
-  rectangle "/ig/HL7v2/package-feed.xml" as feed_hl7v2
+  rectangle "/ig/hl7v2/package-feed.xml" as feed_hl7v2
 }
 
 feed_root -[hidden]down-> feed_ig

@@ -8,7 +8,7 @@ Les problèmes et manques constatés lors de la constitution de cette liste et d
 
 | ID | Description | Résolution |
 | --- | --- | --- |
-| P01 | **Liens manquants :** seules 3 spécifications de l'exemple (CANCER-PPS, Sources des données personnes et structures, Transport synchrone client lourd) ont une page dédiée connue. Les 51 autres pointent vers l'Espace de publication du CI-SIS. Les pages dédiées aux annexes (Vocabulaire et jeux de valeurs, Outil de vérification des documents CDA, Lien entre l'en-tête CDA et les métadonnées XDS, Transformation des métadonnées XDS, Prise en charge de l'INS, Guide de gestion des OID) n'ont pas été retrouvées. | |
+| P01 | **Liens manquants :** seules 4 spécifications de l'exemple (BIO-CR-BIO, CANCER-PPS, Sources des données personnes et structures, Transport synchrone client lourd) ont une page dédiée connue. Les 47 autres pointent vers l'Espace de publication du CI-SIS, par défaut. Les pages dédiées aux annexes (Vocabulaire et jeux de valeurs, Outil de vérification des documents CDA, Lien entre l'en-tête CDA et les métadonnées XDS, Transformation des métadonnées XDS, Prise en charge de l'INS, Guide de gestion des OID) n'ont pas été recherchées. | |
 | P02 | **Dates manquantes :** `dateDernierePublication` (obligatoire dans le modèle) est absent pour 4 spécifications : CANCER-CR-ACP (obsolète), Outil de vérification des documents CDA et Exemples IHE_XDM (« voir sur GitHub » dans la source), Transport synchrone pour les téléservices de l'assurance maladie obligatoire. | |
 | P03 | **Versions manquantes :** `version` (obligatoire dans le modèle) est absent pour 3 spécifications : CANCER-CR-ACP, Exemples IHE_XDM, Transport synchrone pour les téléservices de l'assurance maladie obligatoire. | |
 | P04 | **Spécification obsolète :** CANCER-CR-ACP est au statut « Obsolète » dans l'Espace de publication. Elle est marquée `masque = true` dans l'exemple. À confirmer : la masquer, la retirer de la liste ou la conserver. | |
@@ -16,22 +16,21 @@ Les problèmes et manques constatés lors de la constitution de cette liste et d
 | P06 | **Descriptions génériques :** hormis 3 spécifications, les descriptions sont générées sur un modèle unique (« Volet CDA du CI-SIS (couche métier) : … »). Des descriptions rédigées sont à fournir. | |
 | P07 | **Standards hors ValueSet :** le binding de `standard` étant extensible, les formats absents du ValueSet (Arden, KOS, Excel, IHE XDS, IHE XDM, IHE WIA, Infobutton, XDS, INS) sont utilisés tels quels dans l'exemple. À décider : les ajouter au ValueSet ou les conserver hors liste. Le standard reste non renseigné pour 4 spécifications dont le format n'est pas précisé dans la source (2 annexes et 2 volets de la couche transport). | |
 | P08 | **Domaines HL7 / IHE non renseignés :** aucune spécification de l'exemple n'a de `domaine`, la correspondance avec les valeurs du ValueSet n'étant pas établie. | |
-| P09 | **Catégories incomplètes :** 35 spécifications n'ont pas de `categorie`, car leur titre ne comporte pas de code correspondant au ValueSet (ex. CSE, CNAM-HR, DLU, IDL, IPS-FR, SDM-MR, eP-MED-DM, eDisp-MED, spécifications de la couche service ou transport). Des domaines métier tels que le médicament ou la synthèse médicale n'ont pas de catégorie. | |
+| P09 | **Catégories incomplètes :** 32 spécifications n'ont pas de `categorie`, car leur titre ne comporte pas de code correspondant au ValueSet (ex. CSE, CNAM-HR, DLU, IDL, IPS-FR, SDM-MR, eP-MED-DM, eDisp-MED, spécifications de la couche service ou transport). Des domaines métier tels que le médicament ou la synthèse médicale n'ont pas de catégorie. | |
 | P10 | **Porteur et contact :** le porteur est renseigné par défaut à « ANS » avec le rôle « Mainteneur » pour toutes les spécifications, sans contact. À confirmer pour chaque spécification. | |
 | P11 | **Plusieurs versions par spécification :** une même spécification CDA a plusieurs versions distinctes (fonctionnel, technique, étude des normes et standards), alors que le modèle ne porte qu'une version par spécification. | |
-| P12 | **Historique éclaté :** l'historique des versions est publié sur des pages dédiées à chaque volet, et non sur une page unique. Le lien `historique` est donc connu seulement pour 3 spécifications. | |
+| P12 | **Historique éclaté :** l'historique des versions est publié sur des pages dédiées à chaque volet, et non sur une page unique. Le lien `historique` est donc connu seulement pour 4 spécifications. | |
 | P13 | **Version du Transport synchrone client lourd :** la page du volet indique la version 3.1 (validée le 05/06/2023) alors que le fichier PDF et l'Espace de publication indiquent 3.2. | |
 | P14 | **URL avec caractère invisible :** l'URL de la page du Transport synchrone client lourd se termine par `%E2%80%8B` (espace de largeur nulle). | |
 | P15 | **Partage de Documents de Santé (PDS / PDSm) :** la ligne regroupe PDS (IHE XDS, PDF) et PDSm (FHIR, déjà au format IG). Seul PDS est listé, et l'association des deux dates de publication (27/07/2026 et 01/03/2023) à chaque partie est à confirmer. | |
 | P16 | **Traçabilité des DMI :** seul l'IG `ans.fhir.fr.tdmi` en version `ballot` existe, la version 2.0 validée restant en PDF. La spécification est classée comme non IG. À confirmer. | |
 | P17 | **Gestion de Dossiers Patient Partagés :** le format est indiqué « FHIR » dans la source, à vérifier. | |
 | P18 | **Appariement manuel des IG :** le classement « non IG » repose sur un rapprochement manuel entre les lignes de l'Espace de publication et les IG des `package-feed.xml`. Il est à valider. | |
-| P19 | **Flux HL7v2 indisponible :** `https://interop.esante.gouv.fr/ig/HL7v2/package-feed.xml` répond 404. | |
-| P20 | **Spécification sans version ni date :** les exemples IHE_XDM et le volet Transport synchrone pour les téléservices de l'assurance maladie obligatoire sont des liens sans document daté dans la source. À traiter comme des spécifications à part entière ou à exclure de la liste. | |
+| P19 | **Spécification sans version ni date :** les exemples IHE_XDM et le volet Transport synchrone pour les téléservices de l'assurance maladie obligatoire sont des liens sans document daté dans la source. À traiter comme des spécifications à part entière ou à exclure de la liste. | |
 
 Cette page liste les spécifications du CI-SIS qui ne sont **pas encore publiées au format Implementation Guide (IG)**, d'après l'[Espace de publication du CI-SIS](https://esante.gouv.fr/offres-services/ci-sis/espace-publication) (mise à jour du 20 novembre 2026). Elles sont aujourd'hui publiées sous forme de documents PDF et doivent être ajoutées « en dur » dans le fichier d'agrégation, via le fichier des specs non IG (voir le schéma d'alimentation de la [page d'accueil](index.html)).
 
-Une spécification est considérée comme déjà au format IG lorsqu'un IG correspondant est référencé dans l'un des `package-feed.xml` de `interop.esante.gouv.fr`. Les volets déjà au format IG (par exemple Mesures de santé, Annuaire, SAS, Transfert de données DUI, Gestion d'agendas partagés ou Transport synchrone pour API REST) ne figurent donc pas ici.
+Une spécification est considérée comme déjà au format IG lorsqu'un IG correspondant est référencé dans l'un des `package-feed.xml` de `interop.esante.gouv.fr`. Les volets déjà au format IG (par exemple Mesures de santé, Annuaire, SAS, Transfert de données DUI, Gestion d'agendas partagés ou Transport synchrone pour API REST, Téléradiologie et les deux volets HL7v2 de transport de documents CDA) ne figurent donc pas ici.
 
 #### Couche métier
 
@@ -87,9 +86,6 @@ Tous les volets de la couche métier sont aujourd'hui publiés au format PDF.
 | Volet | Infobutton | RRC - Recherche et Récupération de Connaissances | 1.0 | Validé | 27/10/2015 |
 | Volet | FHIR | Accès aux recommandations vaccinales | 1.0 | Validé | 14/03/2019 |
 | Volet | FHIR | Traçabilité des DMI (l'IG `ans.fhir.fr.tdmi` n'existe qu'en version ballot) | 2.0 | Validé | 23/01/2023 |
-| Volet | HL7v2 | Transport d'un document CDA en HL7v2 | 2.1.2 | Validé | 04/03/2025 |
-| Volet | HL7v2 | Transmission au LPS d'un document CDA provenant d'un courriel MSSanté | 1.1.2 | Validé | 04/03/2025 |
-| Volet | HL7v2 | Téléradiologie | 0.2.0 | Validé | 12/06/2026 |
 | Volet | IHE WIA | Accès aux Documents de Santé en Imagerie | 1.3 | Validé | 30/09/2024 |
 | Annexe | CDA / XDS | Lien entre l'en-tête CDA et les métadonnées XDS | 1.6 | Validé | 23/10/2023 |
 | Annexe | XDS | Transformation des métadonnées XDS dans la syntaxe ebRIM-ebRS | 1.6 | Validé | 21/12/2022 |
