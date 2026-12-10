@@ -1,4 +1,4 @@
-### Spécifications non encore au format IG
+ne définition### Spécifications non encore au format IG
 
 > Voir l'[exemple de liste de métadonnées pour les spécifications non IG](Binary-SpecificationMetadataList-non-ig.html).
 
@@ -8,7 +8,7 @@ Les problèmes et manques constatés lors de la constitution de cette liste et d
 
 | ID | Description | Résolution |
 | --- | --- | --- |
-| P01 | **Liens manquants :** seules 4 spécifications de l'exemple (BIO-CR-BIO, CANCER-PPS, Sources des données personnes et structures, Transport synchrone client lourd) ont une page dédiée connue. Les 47 autres pointent vers l'Espace de publication du CI-SIS, par défaut. Les pages dédiées aux annexes (Vocabulaire et jeux de valeurs, Outil de vérification des documents CDA, Lien entre l'en-tête CDA et les métadonnées XDS, Transformation des métadonnées XDS, Prise en charge de l'INS, Guide de gestion des OID) n'ont pas été recherchées. | |
+| P01 | **Liens vers des pages partagées, des PDF ou des sites externes :** toutes les spécifications de l'exemple ont désormais un lien issu de l'Espace de publication du CI-SIS, mais certains ne pointent pas vers une page dédiée au volet : CSE-CS8, CSE-CS9 et CSE-CS24 partagent la même page ; IMG-KOS et le Guide de gestion des OID pointent directement vers un PDF (IMG-KOS : PDF en version 1.6.5, alors que l'Espace de publication indique 1.6.6) ; les Exemples IHE_XDM pointent vers GitHub ; le Transport synchrone pour les téléservices de l'assurance maladie obligatoire pointe vers le site externe `industriels.sesam-vitale.fr`. Le lien `historique` n'est pas renseigné pour les 4 dernières (IMG-KOS, Guide de gestion des OID, Exemples IHE_XDM, téléservices AMO). | |
 | P02 | **Dates manquantes :** `dateDernierePublication` (obligatoire dans le modèle) est absent pour 4 spécifications : CANCER-CR-ACP (obsolète), Outil de vérification des documents CDA et Exemples IHE_XDM (« voir sur GitHub » dans la source), Transport synchrone pour les téléservices de l'assurance maladie obligatoire. | |
 | P03 | **Versions manquantes :** `version` (obligatoire dans le modèle) est absent pour 3 spécifications : CANCER-CR-ACP, Exemples IHE_XDM, Transport synchrone pour les téléservices de l'assurance maladie obligatoire. | |
 | P04 | **Spécification obsolète :** CANCER-CR-ACP est au statut « Obsolète » dans l'Espace de publication. Elle est marquée `masque = true` dans l'exemple. À confirmer : la masquer, la retirer de la liste ou la conserver. | |
@@ -19,7 +19,7 @@ Les problèmes et manques constatés lors de la constitution de cette liste et d
 | P09 | **Catégories incomplètes :** 32 spécifications n'ont pas de `categorie`, car leur titre ne comporte pas de code correspondant au ValueSet (ex. CSE, CNAM-HR, DLU, IDL, IPS-FR, SDM-MR, eP-MED-DM, eDisp-MED, spécifications de la couche service ou transport). Des domaines métier tels que le médicament ou la synthèse médicale n'ont pas de catégorie. | |
 | P10 | **Porteur et contact :** le porteur est renseigné par défaut à « ANS » avec le rôle « Mainteneur » pour toutes les spécifications, sans contact. À confirmer pour chaque spécification. | |
 | P11 | **Plusieurs versions par spécification :** une même spécification CDA a plusieurs versions distinctes (fonctionnel, technique, étude des normes et standards), alors que le modèle ne porte qu'une version par spécification. | |
-| P12 | **Historique éclaté :** l'historique des versions est publié sur des pages dédiées à chaque volet, et non sur une page unique. Le lien `historique` est donc connu seulement pour 4 spécifications. | |
+| P12 | **Historique éclaté :** l'historique des versions est publié sur des pages dédiées à chaque volet, et non sur une page unique. Le lien `historique` reprend la page du volet lorsqu'elle existe (47 spécifications sur 51), sans page d'historique distincte. | |
 | P13 | **Version du Transport synchrone client lourd :** la page du volet indique la version 3.1 (validée le 05/06/2023) alors que le fichier PDF et l'Espace de publication indiquent 3.2. | |
 | P14 | **URL avec caractère invisible :** l'URL de la page du Transport synchrone client lourd se termine par `%E2%80%8B` (espace de largeur nulle). | |
 | P15 | **Partage de Documents de Santé (PDS / PDSm) :** la ligne regroupe PDS (IHE XDS, PDF) et PDSm (FHIR, déjà au format IG). Seul PDS est listé, et l'association des deux dates de publication (27/07/2026 et 01/03/2023) à chaque partie est à confirmer. | |

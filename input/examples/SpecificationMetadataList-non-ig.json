@@ -8,7 +8,8 @@
       "identifiant": "STRUCTURATION-MINIMALE-DES-DOCUMENTS-DE-SANTE",
       "version": "1.16.8",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-structuration-minimale-de-documents-de-sante",
+        "specification": "https://esante.gouv.fr/volet-structuration-minimale-de-documents-de-sante"
       },
       "standard": [
         "CDA"
@@ -32,7 +33,8 @@
       "identifiant": "MODELES-DE-CONTENUS-CDA",
       "version": "3.19",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-de-reference-modeles-de-contenus-cda",
+        "specification": "https://esante.gouv.fr/volet-de-reference-modeles-de-contenus-cda"
       },
       "standard": [
         "CDA"
@@ -56,7 +58,8 @@
       "identifiant": "ANEST-COMPTE-RENDU-DE-CONSULTATION-PRE-ANESTHESIQUE",
       "version": "2022.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-compte-rendu-consultation-pr%C3%A9-anesth%C3%A9sique",
+        "specification": "https://esante.gouv.fr/volet-compte-rendu-consultation-pr%C3%A9-anesth%C3%A9sique"
       },
       "standard": [
         "CDA"
@@ -83,7 +86,8 @@
       "identifiant": "ANEST-COMPTE-RENDU-D-ANESTHESIE",
       "version": "2022.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-compte-rendu-anesth%C3%A9sie",
+        "specification": "https://esante.gouv.fr/volet-compte-rendu-anesth%C3%A9sie"
       },
       "standard": [
         "CDA"
@@ -110,7 +114,8 @@
       "identifiant": "AVC",
       "version": "2022.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-avc-accident-vasculaire-cerebral",
+        "specification": "https://esante.gouv.fr/volet-avc-accident-vasculaire-cerebral"
       },
       "standard": [
         "CDA"
@@ -137,7 +142,8 @@
       "identifiant": "BIO-TROD",
       "version": "2024.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-bio-trod",
+        "specification": "https://esante.gouv.fr/volet-bio-trod"
       },
       "standard": [
         "CDA"
@@ -190,7 +196,8 @@
       "description": "Volet CDA du CI-SIS (couche métier) : Compte-rendu d'anatomie et de cytologie pathologiques.",
       "identifiant": "CANCER-CR-ACP",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-cr-acp-compte-rendu-danatomie-et-de-cytologie-pathologiques",
+        "specification": "https://esante.gouv.fr/volet-cr-acp-compte-rendu-danatomie-et-de-cytologie-pathologiques"
       },
       "standard": [
         "CDA"
@@ -218,7 +225,8 @@
       "identifiant": "CANCER-CR-GM",
       "version": "2022.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-cr-gm-compte-rendu-de-genetique-moleculaire",
+        "specification": "https://esante.gouv.fr/volet-cr-gm-compte-rendu-de-genetique-moleculaire"
       },
       "standard": [
         "CDA"
@@ -245,7 +253,8 @@
       "identifiant": "CANCER-D2LM",
       "version": "2022.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-cancer-d2lm-dematerialisation-de-la-seconde-lecture-de-mammographie",
+        "specification": "https://esante.gouv.fr/volet-cancer-d2lm-dematerialisation-de-la-seconde-lecture-de-mammographie"
       },
       "standard": [
         "CDA"
@@ -272,7 +281,8 @@
       "identifiant": "CANCER-FRCP",
       "version": "2025.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-frcp-fiche-de-reunion-de-concertation-pluridisciplinaire",
+        "specification": "https://esante.gouv.fr/volet-frcp-fiche-de-reunion-de-concertation-pluridisciplinaire"
       },
       "standard": [
         "CDA"
@@ -327,7 +337,8 @@
       "identifiant": "CARD-F-PRC",
       "version": "2022.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-card-f-prc-cardiologie-fiches-patient-risque-en-cardiologie",
+        "specification": "https://esante.gouv.fr/volet-card-f-prc-cardiologie-fiches-patient-risque-en-cardiologie"
       },
       "standard": [
         "CDA"
@@ -354,7 +365,8 @@
       "identifiant": "CNAM-HR",
       "version": "2021.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-cnam-hr-historique-des-remboursements",
+        "specification": "https://esante.gouv.fr/volet-cnam-hr-historique-des-remboursements"
       },
       "standard": [
         "CDA"
@@ -378,7 +390,8 @@
       "identifiant": "CSE-CS8",
       "version": "2026.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse",
+        "specification": "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse"
       },
       "standard": [
         "CDA"
@@ -402,7 +415,8 @@
       "identifiant": "CSE-CS9",
       "version": "2025.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse",
+        "specification": "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse"
       },
       "standard": [
         "CDA"
@@ -426,7 +440,8 @@
       "identifiant": "CSE-CS24",
       "version": "2025.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse",
+        "specification": "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse"
       },
       "standard": [
         "CDA"
@@ -450,7 +465,8 @@
       "identifiant": "CSE-MDE",
       "version": "2023.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-cse-mesures-de-lenfant",
+        "specification": "https://esante.gouv.fr/volet-cse-mesures-de-lenfant"
       },
       "standard": [
         "CDA"
@@ -474,7 +490,8 @@
       "identifiant": "DLU",
       "version": "2025.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-dlu-dossier-de-liaison-durgence",
+        "specification": "https://esante.gouv.fr/volet-dlu-dossier-de-liaison-durgence"
       },
       "standard": [
         "CDA"
@@ -498,7 +515,8 @@
       "identifiant": "DSBP-BPCO",
       "version": "1.0",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-dsbp-bpco-data-set-de-bonnes-pratiques-bpco",
+        "specification": "https://esante.gouv.fr/volet-dsbp-bpco-data-set-de-bonnes-pratiques-bpco"
       },
       "standard": [
         "Arden"
@@ -522,7 +540,8 @@
       "identifiant": "eP-MED-DM",
       "version": "2024.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-eprescription-de-produits-de-sante-medicaments-etou-dispositifs-medicaux",
+        "specification": "https://esante.gouv.fr/volet-eprescription-de-produits-de-sante-medicaments-etou-dispositifs-medicaux"
       },
       "standard": [
         "CDA"
@@ -546,7 +565,8 @@
       "identifiant": "eDisp-MED",
       "version": "2024.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-edispensation-de-medicaments",
+        "specification": "https://esante.gouv.fr/volet-edispensation-de-medicaments"
       },
       "standard": [
         "CDA"
@@ -570,7 +590,8 @@
       "identifiant": "IDL",
       "version": "2022.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-idl-informations-de-liaison",
+        "specification": "https://esante.gouv.fr/volet-idl-informations-de-liaison"
       },
       "standard": [
         "CDA"
@@ -594,7 +615,8 @@
       "identifiant": "IMG-DA-IMG",
       "version": "2024.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-img-demande-dactes-dimagerie",
+        "specification": "https://esante.gouv.fr/volet-img-demande-dactes-dimagerie"
       },
       "standard": [
         "CDA"
@@ -621,7 +643,8 @@
       "identifiant": "IMG-CR-IMG",
       "version": "2024.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-imagerie-cr-imagerie",
+        "specification": "https://esante.gouv.fr/volet-imagerie-cr-imagerie"
       },
       "standard": [
         "CDA"
@@ -648,7 +671,7 @@
       "identifiant": "IMG-KOS",
       "version": "1.6.6",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "specification": "https://esante.gouv.fr/sites/default/files/media_entity/documents/ci-sis_volet_contenus_img-kos_v1.6.5.pdf"
       },
       "standard": [
         "KOS"
@@ -675,7 +698,8 @@
       "identifiant": "IPS-FR",
       "version": "2024.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-synthese-medicale",
+        "specification": "https://esante.gouv.fr/volet-synthese-medicale"
       },
       "standard": [
         "CDA"
@@ -699,7 +723,8 @@
       "identifiant": "OBP",
       "version": "2024.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-obp-obstetrique-et-perinatalite",
+        "specification": "https://esante.gouv.fr/volet-obp-obstetrique-et-perinatalite"
       },
       "standard": [
         "CDA"
@@ -726,7 +751,8 @@
       "identifiant": "OPH-BRE",
       "version": "2022.02",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-oph-bre",
+        "specification": "https://esante.gouv.fr/volet-oph-bre"
       },
       "standard": [
         "CDA"
@@ -753,7 +779,8 @@
       "identifiant": "OPH-CR-RTN",
       "version": "2022.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-oph-cr-rtn-compte-rendu-de-retinographie",
+        "specification": "https://esante.gouv.fr/volet-oph-cr-rtn-compte-rendu-de-retinographie"
       },
       "standard": [
         "CDA"
@@ -780,7 +807,8 @@
       "identifiant": "RAMA",
       "version": "1.0",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-rama-regles-dactivation-de-memos-et-dalertes",
+        "specification": "https://esante.gouv.fr/volet-rama-regles-dactivation-de-memos-et-dalertes"
       },
       "standard": [
         "Arden"
@@ -804,7 +832,8 @@
       "identifiant": "SDM-MR",
       "version": "2025.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-sdm-mr-set-de-donnees-minimum-maladies-rares",
+        "specification": "https://esante.gouv.fr/volet-sdm-mr-set-de-donnees-minimum-maladies-rares"
       },
       "standard": [
         "CDA"
@@ -828,7 +857,8 @@
       "identifiant": "TLM",
       "version": "2026.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-tlm-telemedecine",
+        "specification": "https://esante.gouv.fr/volet-tlm-telemedecine"
       },
       "standard": [
         "CDA"
@@ -855,7 +885,8 @@
       "identifiant": "VAC",
       "version": "2023.01",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-vac-vaccination",
+        "specification": "https://esante.gouv.fr/volet-vac-vaccination"
       },
       "standard": [
         "CDA"
@@ -882,7 +913,8 @@
       "identifiant": "VOCABULAIRE-ET-JEUX-DE-VALEURS",
       "version": "2.14",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/annexe-vocabulaire-et-jeux-de-valeurs",
+        "specification": "https://esante.gouv.fr/annexe-vocabulaire-et-jeux-de-valeurs"
       },
       "standard": [
         "Excel"
@@ -905,7 +937,8 @@
       "identifiant": "OUTIL-DE-VERIFICATION-DES-DOCUMENTS-CDA",
       "version": "3.0",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/annexe-testContenuCDA",
+        "specification": "https://esante.gouv.fr/annexe-testContenuCDA"
       },
       "standard": [
         "CDA"
@@ -927,7 +960,7 @@
       "description": "Exemples IHE_XDM du CI-SIS (couche métier) : Exemples IHE_XDM.",
       "identifiant": "EXEMPLES-IHE-XDM",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "specification": "https://github.com/ansforge/IHE_XDM-exemples"
       },
       "standard": [
         "IHE XDM"
@@ -951,7 +984,8 @@
       "identifiant": "PARTAGE-DE-DOCUMENTS-DE-SANTE-PDS",
       "version": "1.16.5",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-partage-de-documents-de-sante",
+        "specification": "https://esante.gouv.fr/volet-partage-de-documents-de-sante"
       },
       "standard": [
         "IHE XDS"
@@ -975,7 +1009,8 @@
       "identifiant": "ECHANGE-DES-DOCUMENTS-DE-SANTE",
       "version": "1.8",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-echange-de-documents-de-sante",
+        "specification": "https://esante.gouv.fr/volet-echange-de-documents-de-sante"
       },
       "standard": [
         "IHE XDM"
@@ -999,7 +1034,8 @@
       "identifiant": "GESTION-DE-DOSSIERS-PATIENT-PARTAGES",
       "version": "1.7",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-gestion-de-dossiers-patient-partages",
+        "specification": "https://esante.gouv.fr/volet-gestion-de-dossiers-patient-partages"
       },
       "standard": [
         "FHIR"
@@ -1023,7 +1059,8 @@
       "identifiant": "RRC",
       "version": "1.0",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-rrc-recherche-et-recuperation-de-connaissances",
+        "specification": "https://esante.gouv.fr/volet-rrc-recherche-et-recuperation-de-connaissances"
       },
       "standard": [
         "Infobutton"
@@ -1047,7 +1084,8 @@
       "identifiant": "ACCES-AUX-RECOMMANDATIONS-VACCINALES",
       "version": "1.0",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-acces-aux-recommandations-vaccinales",
+        "specification": "https://esante.gouv.fr/volet-acces-aux-recommandations-vaccinales"
       },
       "standard": [
         "FHIR"
@@ -1071,7 +1109,8 @@
       "identifiant": "TRACABILITE-DES-DMI",
       "version": "2.0",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-tracabilite-des-dmi",
+        "specification": "https://esante.gouv.fr/volet-tracabilite-des-dmi"
       },
       "standard": [
         "FHIR"
@@ -1095,7 +1134,8 @@
       "identifiant": "ACCES-AUX-DOCUMENTS-DE-SANTE-EN-IMAGERIE",
       "version": "1.3",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/volet-acces-aux-documents-de-sante-en-imagerie",
+        "specification": "https://esante.gouv.fr/volet-acces-aux-documents-de-sante-en-imagerie"
       },
       "standard": [
         "IHE WIA"
@@ -1119,7 +1159,8 @@
       "identifiant": "LIEN-ENTRE-L-EN-TETE-CDA-ET-LES-METADONNEES-XDS",
       "version": "1.6",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/annexe-lien-entre-len-tete-cda-et-les-metadonnees-xds",
+        "specification": "https://esante.gouv.fr/annexe-lien-entre-len-tete-cda-et-les-metadonnees-xds"
       },
       "standard": [
         "CDA",
@@ -1144,7 +1185,8 @@
       "identifiant": "TRANSFORMATION-DES-METADONNEES-XDS-DANS-LA-SYNTAXE-EBRIM-EBRS",
       "version": "1.6",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/annexe-transformation-des-metadonnees-xds-dans-la-syntaxe-ebrim-ebrs",
+        "specification": "https://esante.gouv.fr/annexe-transformation-des-metadonnees-xds-dans-la-syntaxe-ebrim-ebrs"
       },
       "standard": [
         "XDS"
@@ -1168,7 +1210,8 @@
       "identifiant": "PRISE-EN-CHARGE-DE-L-INS-DANS-LES-VOLETS-DU-CI-SIS",
       "version": "1.7",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "historique": "https://esante.gouv.fr/annexe-prise-en-charge-de-lins-dans-les-volets-du-ci-sis",
+        "specification": "https://esante.gouv.fr/annexe-prise-en-charge-de-lins-dans-les-volets-du-ci-sis"
       },
       "standard": [
         "INS"
@@ -1214,7 +1257,7 @@
       "identifiant": "GUIDE-DE-GESTION-DES-OID",
       "version": "0.1",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "specification": "https://esante.gouv.fr/sites/default/files/media_entity/documents/ans_guide-gestion-oid_v0.1.pdf"
       },
       "tag": [
         "CI-SIS"
@@ -1235,8 +1278,8 @@
       "identifiant": "TRANSPORT-SYNCHRONE-CLIENT-LOURD",
       "version": "3.2",
       "liens": {
-        "historique": "https://esante.gouv.fr/volet-transport-synchrone-pour-client-lourd%E2%80%8B",
-        "specification": "https://esante.gouv.fr/volet-transport-synchrone-pour-client-lourd%E2%80%8B"
+        "historique": "https://esante.gouv.fr/volet-transport-synchrone-pour-client-lourd",
+        "specification": "https://esante.gouv.fr/volet-transport-synchrone-pour-client-lourd"
       },
       "tag": [
         "CI-SIS"
@@ -1255,7 +1298,7 @@
       "description": "Volet du CI-SIS (couche transport) : Transport synchrone pour les téléservices de l'assurance maladie obligatoire.",
       "identifiant": "TRANSPORT-SYNCHRONE-POUR-LES-TELESERVICES-DE-L-ASSURANCE-MALADIE-OBLIGATOIRE",
       "liens": {
-        "specification": "https://esante.gouv.fr/offres-services/ci-sis/espace-publication"
+        "specification": "https://industriels.sesam-vitale.fr/group/integrer-tlsi"
       },
       "tag": [
         "CI-SIS"
