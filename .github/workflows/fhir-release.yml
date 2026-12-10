@@ -28,6 +28,7 @@ jobs:
           generate_testscript: "false"
           generate_plantuml : "false"
           container_mode: "true"
+          trust_template: "https://github.com/ansforge/interop-IG-style"
           publish_repo: "ansforge/IG-website-release"
           publish_repo_token :  ${{ secrets.ANS_IG_API_TOKEN }} 
           publish_path_outpout : "./IG-website-release/www/ig/fhir"
