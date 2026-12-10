@@ -1,4 +1,4 @@
-ne définition### Spécifications non encore au format IG
+### Spécifications non encore au format IG
 
 > Voir l'[exemple de liste de métadonnées pour les spécifications non IG](Binary-SpecificationMetadataList-non-ig.html).
 
