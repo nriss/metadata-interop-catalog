@@ -1,0 +1,37 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "standard-specification-vs",
+  "language" : "fr",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"fr\" lang=\"fr\"><hr/><p><b>French</b></p><hr/><p class=\"res-header-id\"><b>Narratif généré : EnsembleValeurs standard-specification-vs</b></p><a name=\"standard-specification-vs\"> </a><a name=\"hcstandard-specification-vs\"> </a><ul><li>Include tous les codes définis dans <a href=\"CodeSystem-standard-specification-cs.html\"><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs</code></a><span title=\"La version est explicitement indiquée comme étant 0.1.0\"> version &#x1F4CD;0.1.0</span></li></ul></div>"
+  },
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/standard-specification-vs",
+  "version" : "0.1.0",
+  "name" : "StandardSpecificationVS",
+  "title" : "Standards des spécifications d'interopérabilité (ValueSet)",
+  "status" : "draft",
+  "date" : "2026-12-10T09:41:31+00:00",
+  "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
+  "contact" : [{
+    "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://esante.gouv.fr"
+    }]
+  }],
+  "description" : "Standards utilisés par les spécifications d'interopérabilité : FHIR, CDA, HL7v2.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FR",
+      "display" : "France (la)"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs",
+      "version" : "0.1.0"
+    }]
+  }
+}

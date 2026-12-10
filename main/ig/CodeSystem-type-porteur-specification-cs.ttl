@@ -1,0 +1,67 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "type-porteur-specification-cs"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"fr\" lang=\"fr\"><hr/><p><b>French</b></p><hr/><p class=\"res-header-id\"><b>Narratif généré : CodeSystem type-porteur-specification-cs</b></p><a name=\"type-porteur-specification-cs\"> </a><a name=\"hctype-porteur-specification-cs\"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage</b></td><td><b>Définition</b></td></tr><tr><td style=\"white-space:nowrap\">Mainteneur<a name=\"type-porteur-specification-cs-Mainteneur\"> </a></td><td>Mainteneur</td><td>Porteur chargé de la maintenance de la spécification</td></tr><tr><td style=\"white-space:nowrap\">Auteur<a name=\"type-porteur-specification-cs-Auteur\"> </a></td><td>Auteur</td><td>Porteur auteur de la spécification</td></tr><tr><td style=\"white-space:nowrap\">PointDeContact<a name=\"type-porteur-specification-cs-PointDeContact\"> </a></td><td>Point de contact</td><td>Porteur à contacter pour la spécification</td></tr></table></div><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem type-porteur-specification-cs</b></p><a name=\"en-type-porteur-specification-cs\"> </a><a name=\"en-hctype-porteur-specification-cs\"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">Mainteneur<a name=\"en-type-porteur-specification-cs-Mainteneur\"> </a></td><td>Mainteneur</td><td>Porteur chargé de la maintenance de la spécification</td></tr><tr><td style=\"white-space:nowrap\">Auteur<a name=\"en-type-porteur-specification-cs-Auteur\"> </a></td><td>Auteur</td><td>Porteur auteur de la spécification</td></tr><tr><td style=\"white-space:nowrap\">PointDeContact<a name=\"en-type-porteur-specification-cs-PointDeContact\"> </a></td><td>Point de contact</td><td>Porteur à contacter pour la spécification</td></tr></table></div></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "TypePorteurSpecificationCS"] ;
+  fhir:CodeSystem.title [ fhir:value "Types de porteur des spécifications d'interopérabilité"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-10T09:41:31+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://esante.gouv.fr" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Rôles d'un porteur vis-à-vis d'une spécification d'interopérabilité."] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "FR" ] ;
+       fhir:Coding.display [ fhir:value "France (la)" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "3"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Mainteneur" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Mainteneur" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Porteur chargé de la maintenance de la spécification" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Auteur" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Auteur" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Porteur auteur de la spécification" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PointDeContact" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Point de contact" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Porteur à contacter pour la spécification" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

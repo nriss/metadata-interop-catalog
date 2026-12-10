@@ -1,0 +1,79 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "domaine-specification-cs",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem domaine-specification-cs</b></p><a name=\"en-domaine-specification-cs\"> </a><a name=\"en-hcdomaine-specification-cs\"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">ITInfrastructure<a name=\"en-domaine-specification-cs-ITInfrastructure\"> </a></td><td>IT Infrastructure</td><td>Domaine IHE IT Infrastructure</td></tr><tr><td style=\"white-space:nowrap\">PatientCareCoordination<a name=\"en-domaine-specification-cs-PatientCareCoordination\"> </a></td><td>Patient Care Coordination</td><td>Domaine IHE Patient Care Coordination</td></tr><tr><td style=\"white-space:nowrap\">PathologyLaboratoryMedicine<a name=\"en-domaine-specification-cs-PathologyLaboratoryMedicine\"> </a></td><td>Pathology and Laboratory Medicine</td><td>Domaine IHE Pathology and Laboratory Medicine</td></tr><tr><td style=\"white-space:nowrap\">Pharmacy<a name=\"en-domaine-specification-cs-Pharmacy\"> </a></td><td>Pharmacy</td><td>Domaine IHE Pharmacy</td></tr><tr><td style=\"white-space:nowrap\">Radiology<a name=\"en-domaine-specification-cs-Radiology\"> </a></td><td>Radiology</td><td>Domaine IHE Radiology</td></tr><tr><td style=\"white-space:nowrap\">EyeCare<a name=\"en-domaine-specification-cs-EyeCare\"> </a></td><td>Eye Care</td><td>Domaine IHE Eye Care</td></tr><tr><td style=\"white-space:nowrap\">QualityResearchPublicHealth<a name=\"en-domaine-specification-cs-QualityResearchPublicHealth\"> </a></td><td>Quality, Research and Public Health</td><td>Domaine IHE Quality, Research and Public Health</td></tr><tr><td style=\"white-space:nowrap\">Devices<a name=\"en-domaine-specification-cs-Devices\"> </a></td><td>Devices</td><td>Domaine IHE Devices</td></tr><tr><td style=\"white-space:nowrap\">ArdenSyntax<a name=\"en-domaine-specification-cs-ArdenSyntax\"> </a></td><td>HL7. The Arden Syntax for Medical Logic Systems</td><td>Domaine HL7 Arden Syntax for Medical Logic Systems</td></tr></table></div>"
+  },
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+  "version" : "0.1.0",
+  "name" : "DomaineSpecificationCS",
+  "title" : "Domaines HL7 et IHE des spécifications d'interopérabilité",
+  "status" : "draft",
+  "date" : "2026-12-10T09:41:31+00:00",
+  "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
+  "contact" : [{
+    "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://esante.gouv.fr"
+    }]
+  }],
+  "description" : "Domaines HL7 et IHE auxquels se rattachent les spécifications d'interopérabilité.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FR",
+      "display" : "France (la)"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 9,
+  "concept" : [{
+    "code" : "ITInfrastructure",
+    "display" : "IT Infrastructure",
+    "definition" : "Domaine IHE IT Infrastructure"
+  },
+  {
+    "code" : "PatientCareCoordination",
+    "display" : "Patient Care Coordination",
+    "definition" : "Domaine IHE Patient Care Coordination"
+  },
+  {
+    "code" : "PathologyLaboratoryMedicine",
+    "display" : "Pathology and Laboratory Medicine",
+    "definition" : "Domaine IHE Pathology and Laboratory Medicine"
+  },
+  {
+    "code" : "Pharmacy",
+    "display" : "Pharmacy",
+    "definition" : "Domaine IHE Pharmacy"
+  },
+  {
+    "code" : "Radiology",
+    "display" : "Radiology",
+    "definition" : "Domaine IHE Radiology"
+  },
+  {
+    "code" : "EyeCare",
+    "display" : "Eye Care",
+    "definition" : "Domaine IHE Eye Care"
+  },
+  {
+    "code" : "QualityResearchPublicHealth",
+    "display" : "Quality, Research and Public Health",
+    "definition" : "Domaine IHE Quality, Research and Public Health"
+  },
+  {
+    "code" : "Devices",
+    "display" : "Devices",
+    "definition" : "Domaine IHE Devices"
+  },
+  {
+    "code" : "ArdenSyntax",
+    "display" : "HL7. The Arden Syntax for Medical Logic Systems",
+    "definition" : "Domaine HL7 Arden Syntax for Medical Logic Systems"
+  }]
+}

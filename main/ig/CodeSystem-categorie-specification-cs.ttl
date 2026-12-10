@@ -1,0 +1,137 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "categorie-specification-cs"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"fr\" lang=\"fr\"><hr/><p><b>French</b></p><hr/><p class=\"res-header-id\"><b>Narratif généré : CodeSystem categorie-specification-cs</b></p><a name=\"categorie-specification-cs\"> </a><a name=\"hccategorie-specification-cs\"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage</b></td><td><b>Définition</b></td></tr><tr><td style=\"white-space:nowrap\">ANEST<a name=\"categorie-specification-cs-ANEST\"> </a></td><td>Anesthésie et réanimation</td><td>Spécifications relatives à l'anesthésie et à la réanimation</td></tr><tr><td style=\"white-space:nowrap\">AVC<a name=\"categorie-specification-cs-AVC\"> </a></td><td>Accident vasculaire cérébral</td><td>Spécifications relatives à l'accident vasculaire cérébral</td></tr><tr><td style=\"white-space:nowrap\">BIO<a name=\"categorie-specification-cs-BIO\"> </a></td><td>Biologie</td><td>Spécifications relatives à la biologie</td></tr><tr><td style=\"white-space:nowrap\">CANCER<a name=\"categorie-specification-cs-CANCER\"> </a></td><td>Cancer</td><td>Spécifications relatives au cancer</td></tr><tr><td style=\"white-space:nowrap\">CARD<a name=\"categorie-specification-cs-CARD\"> </a></td><td>Cardiologie</td><td>Spécifications relatives à la cardiologie</td></tr><tr><td style=\"white-space:nowrap\">CSE<a name=\"categorie-specification-cs-CSE\"> </a></td><td>Carnet de santé de l'enfant</td><td>Spécifications relatives au carnet de santé de l'enfant</td></tr><tr><td style=\"white-space:nowrap\">DISP<a name=\"categorie-specification-cs-DISP\"> </a></td><td>Dispensation</td><td>Spécifications relatives à la dispensation</td></tr><tr><td style=\"white-space:nowrap\">HOP<a name=\"categorie-specification-cs-HOP\"> </a></td><td>Hôpital</td><td>Spécifications relatives au secteur hospitalier</td></tr><tr><td style=\"white-space:nowrap\">IMG<a name=\"categorie-specification-cs-IMG\"> </a></td><td>Imagerie</td><td>Spécifications relatives à l'imagerie</td></tr><tr><td style=\"white-space:nowrap\">MS<a name=\"categorie-specification-cs-MS\"> </a></td><td>Médico-social</td><td>Spécifications relatives au secteur médico-social</td></tr><tr><td style=\"white-space:nowrap\">OBP<a name=\"categorie-specification-cs-OBP\"> </a></td><td>Obstétrique et périnatalité</td><td>Spécifications relatives à l'obstétrique et à la périnatalité</td></tr><tr><td style=\"white-space:nowrap\">OPH<a name=\"categorie-specification-cs-OPH\"> </a></td><td>Ophtalmologie</td><td>Spécifications relatives à l'ophtalmologie</td></tr><tr><td style=\"white-space:nowrap\">PROJ<a name=\"categorie-specification-cs-PROJ\"> </a></td><td>Projet</td><td>Spécification d'interopérabilité dédiée à un projet (ex : Annuaire, ROR, SAS, ...)</td></tr><tr><td style=\"white-space:nowrap\">REF<a name=\"categorie-specification-cs-REF\"> </a></td><td>Spécification de Référence</td><td>Spécification de référence, sur laquelle s'appuient d'autres spécifications</td></tr><tr><td style=\"white-space:nowrap\">REMB<a name=\"categorie-specification-cs-REMB\"> </a></td><td>Historique de remboursement</td><td>Spécifications relatives à l'historique de remboursement (ex : CNAM)</td></tr><tr><td style=\"white-space:nowrap\">TLM<a name=\"categorie-specification-cs-TLM\"> </a></td><td>Télémédecine</td><td>Spécifications relatives à la télémédecine</td></tr><tr><td style=\"white-space:nowrap\">VAC<a name=\"categorie-specification-cs-VAC\"> </a></td><td>Vaccination</td><td>Spécifications relatives à la vaccination</td></tr></table></div><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem categorie-specification-cs</b></p><a name=\"en-categorie-specification-cs\"> </a><a name=\"en-hccategorie-specification-cs\"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">ANEST<a name=\"en-categorie-specification-cs-ANEST\"> </a></td><td>Anesthésie et réanimation</td><td>Spécifications relatives à l'anesthésie et à la réanimation</td></tr><tr><td style=\"white-space:nowrap\">AVC<a name=\"en-categorie-specification-cs-AVC\"> </a></td><td>Accident vasculaire cérébral</td><td>Spécifications relatives à l'accident vasculaire cérébral</td></tr><tr><td style=\"white-space:nowrap\">BIO<a name=\"en-categorie-specification-cs-BIO\"> </a></td><td>Biologie</td><td>Spécifications relatives à la biologie</td></tr><tr><td style=\"white-space:nowrap\">CANCER<a name=\"en-categorie-specification-cs-CANCER\"> </a></td><td>Cancer</td><td>Spécifications relatives au cancer</td></tr><tr><td style=\"white-space:nowrap\">CARD<a name=\"en-categorie-specification-cs-CARD\"> </a></td><td>Cardiologie</td><td>Spécifications relatives à la cardiologie</td></tr><tr><td style=\"white-space:nowrap\">CSE<a name=\"en-categorie-specification-cs-CSE\"> </a></td><td>Carnet de santé de l'enfant</td><td>Spécifications relatives au carnet de santé de l'enfant</td></tr><tr><td style=\"white-space:nowrap\">DISP<a name=\"en-categorie-specification-cs-DISP\"> </a></td><td>Dispensation</td><td>Spécifications relatives à la dispensation</td></tr><tr><td style=\"white-space:nowrap\">HOP<a name=\"en-categorie-specification-cs-HOP\"> </a></td><td>Hôpital</td><td>Spécifications relatives au secteur hospitalier</td></tr><tr><td style=\"white-space:nowrap\">IMG<a name=\"en-categorie-specification-cs-IMG\"> </a></td><td>Imagerie</td><td>Spécifications relatives à l'imagerie</td></tr><tr><td style=\"white-space:nowrap\">MS<a name=\"en-categorie-specification-cs-MS\"> </a></td><td>Médico-social</td><td>Spécifications relatives au secteur médico-social</td></tr><tr><td style=\"white-space:nowrap\">OBP<a name=\"en-categorie-specification-cs-OBP\"> </a></td><td>Obstétrique et périnatalité</td><td>Spécifications relatives à l'obstétrique et à la périnatalité</td></tr><tr><td style=\"white-space:nowrap\">OPH<a name=\"en-categorie-specification-cs-OPH\"> </a></td><td>Ophtalmologie</td><td>Spécifications relatives à l'ophtalmologie</td></tr><tr><td style=\"white-space:nowrap\">PROJ<a name=\"en-categorie-specification-cs-PROJ\"> </a></td><td>Projet</td><td>Spécification d'interopérabilité dédiée à un projet (ex : Annuaire, ROR, SAS, ...)</td></tr><tr><td style=\"white-space:nowrap\">REF<a name=\"en-categorie-specification-cs-REF\"> </a></td><td>Spécification de Référence</td><td>Spécification de référence, sur laquelle s'appuient d'autres spécifications</td></tr><tr><td style=\"white-space:nowrap\">REMB<a name=\"en-categorie-specification-cs-REMB\"> </a></td><td>Historique de remboursement</td><td>Spécifications relatives à l'historique de remboursement (ex : CNAM)</td></tr><tr><td style=\"white-space:nowrap\">TLM<a name=\"en-categorie-specification-cs-TLM\"> </a></td><td>Télémédecine</td><td>Spécifications relatives à la télémédecine</td></tr><tr><td style=\"white-space:nowrap\">VAC<a name=\"en-categorie-specification-cs-VAC\"> </a></td><td>Vaccination</td><td>Spécifications relatives à la vaccination</td></tr></table></div></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "CategorieSpecificationCS"] ;
+  fhir:CodeSystem.title [ fhir:value "Catégories des spécifications d'interopérabilité"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-10T09:41:31+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://esante.gouv.fr" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Catégories permettant de classer les spécifications d'interopérabilité.\n\nRègles d'utilisation :\n\n* une catégorie correspond à un domaine métier ou thématique (spécialité médicale, secteur, processus), et non à un standard (FHIR, CDA, …) ni à un domaine HL7 ou IHE, qui sont portés par d'autres métadonnées ;\n* une spécification peut porter plusieurs catégories (`categorie` 0..*) ;\n* le binding de `categorie` est extensible : une spécification dont le domaine n'est pas couvert peut ne pas avoir de catégorie, ou utiliser un code hors du ValueSet ;\n* la catégorie `PROJ` est réservée aux spécifications dédiées à un projet (ex : Annuaire, ROR, SAS) ;\n* le code est en majuscules, sans accent, et son libellé est celui affiché dans la page web générée."] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "FR" ] ;
+       fhir:Coding.display [ fhir:value "France (la)" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "17"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ANEST" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Anesthésie et réanimation" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécifications relatives à l'anesthésie et à la réanimation" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "AVC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Accident vasculaire cérébral" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécifications relatives à l'accident vasculaire cérébral" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "BIO" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Biologie" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécifications relatives à la biologie" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CANCER" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cancer" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécifications relatives au cancer" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CARD" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Cardiologie" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécifications relatives à la cardiologie" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "CSE" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Carnet de santé de l'enfant" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécifications relatives au carnet de santé de l'enfant" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "DISP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dispensation" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécifications relatives à la dispensation" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "HOP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Hôpital" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécifications relatives au secteur hospitalier" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "IMG" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Imagerie" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécifications relatives à l'imagerie" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "MS" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Médico-social" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécifications relatives au secteur médico-social" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OBP" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Obstétrique et périnatalité" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécifications relatives à l'obstétrique et à la périnatalité" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "OPH" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Ophtalmologie" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécifications relatives à l'ophtalmologie" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PROJ" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Projet" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécification d'interopérabilité dédiée à un projet (ex : Annuaire, ROR, SAS, ...)" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "REF" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Spécification de Référence" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécification de référence, sur laquelle s'appuient d'autres spécifications" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "REMB" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Historique de remboursement" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécifications relatives à l'historique de remboursement (ex : CNAM)" ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "TLM" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Télémédecine" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécifications relatives à la télémédecine" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "VAC" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Vaccination" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Spécifications relatives à la vaccination" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

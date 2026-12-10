@@ -1,0 +1,57 @@
+{
+  "codeSystems" : [{
+    "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CategorieSpecificationCS",
+    "title" : "Catégories des spécifications d'interopérabilité",
+    "description" : "Catégories permettant de classer les spécifications d'interopérabilité.\n\nRègles d'utilisation :\n\n* une catégorie correspond à un domaine métier ou thématique (spécialité médicale, secteur, processus), et non à un standard (FHIR, CDA, …) ni à un domaine HL7 ou IHE, qui sont portés par d'autres métadonnées ;\n* une spécification peut porter plusieurs catégories (`categorie` 0..*) ;\n* le binding de `categorie` est extensible : une spécification dont le domaine n'est pas couvert peut ne pas avoir de catégorie, ou utiliser un code hors du ValueSet ;\n* la catégorie `PROJ` est réservée aux spécifications dédiées à un projet (ex : Annuaire, ROR, SAS) ;\n* le code est en majuscules, sans accent, et son libellé est celui affiché dans la page web générée.",
+    "uses" : {
+    },
+    "ValueSet-categorie-specification-vs.html" : "Catégories des spécifications d'interopérabilité (ValueSet)"
+  },
+  {
+    "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "DomaineSpecificationCS",
+    "title" : "Domaines HL7 et IHE des spécifications d'interopérabilité",
+    "description" : "Domaines HL7 et IHE auxquels se rattachent les spécifications d'interopérabilité.",
+    "uses" : {
+    },
+    "ValueSet-domaine-specification-vs.html" : "Domaines HL7 et IHE des spécifications d'interopérabilité (ValueSet)"
+  },
+  {
+    "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StandardSpecificationCS",
+    "title" : "Standards des spécifications d'interopérabilité",
+    "description" : "Standards utilisés par les spécifications d'interopérabilité.",
+    "uses" : {
+    },
+    "ValueSet-standard-specification-vs.html" : "Standards des spécifications d'interopérabilité (ValueSet)"
+  },
+  {
+    "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "TagSpecificationCS",
+    "title" : "Tags des spécifications d'interopérabilité",
+    "description" : "Tags permettant de classer les spécifications d'interopérabilité.",
+    "uses" : {
+    },
+    "ValueSet-tag-specification-vs.html" : "Tags des spécifications d'interopérabilité (ValueSet)"
+  },
+  {
+    "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "TypePorteurSpecificationCS",
+    "title" : "Types de porteur des spécifications d'interopérabilité",
+    "description" : "Rôles d'un porteur vis-à-vis d'une spécification d'interopérabilité.",
+    "uses" : {
+    },
+    "ValueSet-type-porteur-specification-vs.html" : "Types de porteur des spécifications d'interopérabilité (ValueSet)"
+  }]
+}

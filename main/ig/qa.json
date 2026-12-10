@@ -1,0 +1,20 @@
+{
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ImplementationGuide/ans.fhir.fr.metadata-interop-catalog",
+  "name" : "MetadataInteropCatalog",
+  "title" : "Catalogue de métadonnées d'interopérabilité",
+  "description" : "Catalogue de métadonnées d'interopérabilité",
+  "status" : "draft",
+  "package-id" : "ans.fhir.fr.metadata-interop-catalog",
+  "ig-ver" : "0.1.0",
+  "date" : "Thu, 10 Dec, 2026 09:41:31 +0000",
+  "dateISO8601" : "2026-12-10T09:41:31+00:00",
+  "errs" : 8,
+  "warnings" : 413,
+  "hints" : 3,
+  "broken-links" : 0,
+  "suppressed-hints" : 28,
+  "suppressed-warnings" : 0,
+  "version" : "4.0.1",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 1037943312
+}

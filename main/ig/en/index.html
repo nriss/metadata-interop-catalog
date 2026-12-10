@@ -1,0 +1,553 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Accueil - Catalogue de métadonnées d&#39;interopérabilité v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+        <link rel="stylesheet" href="assets/css/style-ans.css"/>
+    <link rel="stylesheet" href="assets/css/style-add-ans.css"/>
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"1"}
+    h3,h4,h5,h6{--heading-prefix:"1"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+<div id="family-nav">
+    <a id="hl7-search-lnk" data-no-external="true" href="http://hl7.org/fhir"><img height="50" alt="Visit the FHIR website" src="assets/images/fhir-logo-www.png"/> </a>
+  </div>
+  <div id="ans-nav" style="line-height: 50px; float: left; margin-top: 4px; margin-bottom: 8px; color: #808080; ">
+    <a id="hl7-logo" data-no-external="true" href="https://esante.gouv.fr/"><img height="50" alt="ANS Logo" src="assets/images/logo-ANS.svg"/></a>
+    <a id="hl7-search-lnk" data-no-external="true" href="searchform.html"><img alt="Search FHIR" src="assets/images/search.png"/></a>
+  </div>
+
+  <div id="ig-search">
+ </div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Catalogue de métadonnées d&#39;interopérabilité</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+
+
+
+  <img alt="France (la) flag" src="../assets/images/fra.svg" height="16" title="France (la)"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Accueil</a>
+  </li>
+  <li>
+    <a href="specs-non-ig.html">Specs non IG</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Ressources de conformité</a>
+  </li>
+  <li>
+    <a href="change-log.html">Historique</a>
+  </li>
+  <li>
+    <a target="_blank" href="https://interop.esante.gouv.fr/ig/documentation/">Documentation</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+
+<div style="float: var(--ig-right);padding: 8px 0px;" id="language">
+  <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
+  </div>
+  <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
+ 	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
+    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+
+    <div><a href="../fr/index.html"><img class="flag" src="assets/images/lang-fr.png" alt="flag fr"/>Français</a></div>
+
+  </div>
+</div>
+
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Accueil</b></li>
+
+          <span style="float: var(--ig-right);">
+
+            <a href="toc.html">&lt; prev</a> | 
+
+            <a href="#bottom">bottom</a>
+
+          | <a href="specs-non-ig.html">next &gt;</a>
+
+          </span>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Catalogue de métadonnées d'interopérabilité - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Accueil</h2>
+  
+
+
+
+
+  <table class="colsd" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ImplementationGuide/ans.fhir.fr.metadata-interop-catalog<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ImplementationGuide/ans.fhir.fr.metadata-interop-catalog"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text">0.1.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ImplementationGuide/ans.fhir.fr.metadata-interop-catalog|0.1.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Enable this to see changes since the last official release">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Highlight text changes?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="5">
+        
+          Draft
+          
+
+            as of 
+2026-12-10
+
+          
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">MetadataInteropCatalog</span></td>
+    </tr>
+
+
+
+
+  </table>
+
+
+
+<p style="border:var(--translation-box-border);background-color:var(--translation-background-color);padding: 5px 5px 5px 5px;">
+
+<p>There is no translation page available for the current page, so it has been rendered in the default language</p>
+
+
+</p>
+
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#introduction" id="markdown-toc-introduction">Introduction</a></li>
+  <li><a href="#sources-dinformations-actuelles" id="markdown-toc-sources-dinformations-actuelles">Sources d’informations actuelles</a>    <ul>
+      <li><a href="#schéma-dalimentation" id="markdown-toc-schéma-dalimentation">Schéma d’alimentation</a></li>
+      <li><a href="#problématiques--les-spécifications-qui-ne-sont-pas-encore-au-format-ig" id="markdown-toc-problématiques--les-spécifications-qui-ne-sont-pas-encore-au-format-ig">Problématiques : les spécifications qui ne sont pas encore au format IG</a>        <ul>
+          <li><a href="#solution-proposée" id="markdown-toc-solution-proposée">Solution proposée</a></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li><a href="#dépendances" id="markdown-toc-dépendances">Dépendances</a></li>
+  <li><a href="#propriété-intellectuelle" id="markdown-toc-propriété-intellectuelle">Propriété intellectuelle</a></li>
+</ul>
+
+</div>
+<p style="padding: 5px; border-radius: 5px; border: 2px solid maroon; background: #ffffe6; width: 65%">
+<b>Brief description of this Implementation Guide</b><br />
+[Add a brief description of this IG in English]
+</p>
+
+<div style="width: 65%">
+    <blockquote class="stu-note">
+    <p>Cet Implementation Guide n'est pas la version courante, il s'agit de la version en intégration continue soumise à des changements fréquents uniquement destinée à suivre les travaux en cours. La version courante sera accessible via l'URL canonique suite à la première release : http://interop.esante.gouv.fr/ig/fhir/[code - ig]</p>
+    </blockquote>
+</div>
+
+<!--  A décommenter si CI-SIS
+<div class="figure">
+    <img src="ci-sis-logo.png" alt="CI-SIS" title="Logo du CI-SIS" style="width:100%;">
+</div>
+-->
+
+<h3 id="introduction">Introduction</h3>
+
+<p>Cet IG a pour but de préparer le remplacement de l’<a href="https://esante.gouv.fr/offres-services/ci-sis/espace-publication">espace de publication actuel</a>.</p>
+
+<p>L’objectif de ce travail est d’avoir une page similaire à celle ci-dessous (<a href="https://esante.gouv.fr/produits-services">Produits et services de l’ANS</a>), avec des « cards » qui représentent chaque spécification d’interopérabilité. Ces cards sont générées automatiquement à partir d’un fichier de métadonnées qui compile toutes les spécifications existantes. Un modèle logique et un exemple ont été définis dans cet IG pour proposer le modèle de données de ces métadonnées.</p>
+
+<figure style="text-align: center; margin: 0 auto;">
+    <img src="card.png" alt="Exemple de format cible : cards de présentation filtrables, issues de la page Produits et services de l'ANS" style="max-width: 100%;" />
+    <figcaption style="text-align: center;">Exemple de format cible : des « cards » filtrables (source : <a href="https://esante.gouv.fr/produits-services">esante.gouv.fr/produits-services</a>)</figcaption>
+</figure>
+<p><br clear="all" /></p>
+
+<h3 id="sources-dinformations-actuelles">Sources d’informations actuelles</h3>
+
+<p>Les métadonnées des spécifications d’interopérabilité sont actuellement issues des flux <code class="language-plaintext highlighter-rouge">package-feed.xml</code> suivants :</p>
+
+<ul>
+  <li><a href="https://interop.esante.gouv.fr/package-feed.xml">https://interop.esante.gouv.fr/package-feed.xml</a></li>
+  <li><a href="https://interop.esante.gouv.fr/ig/package-feed.xml">https://interop.esante.gouv.fr/ig/package-feed.xml</a></li>
+  <li><a href="https://interop.esante.gouv.fr/ig/fhir/package-feed.xml">https://interop.esante.gouv.fr/ig/fhir/package-feed.xml</a></li>
+  <li><a href="https://interop.esante.gouv.fr/ig/cda/package-feed.xml">https://interop.esante.gouv.fr/ig/cda/package-feed.xml</a></li>
+  <li><a href="https://interop.esante.gouv.fr/ig/hl7v2/package-feed.xml">https://interop.esante.gouv.fr/ig/hl7v2/package-feed.xml</a></li>
+</ul>
+
+<h4 id="schéma-dalimentation">Schéma d’alimentation</h4>
+
+<p>Les différents <code class="language-plaintext highlighter-rouge">package-feed.xml</code> alimentent automatiquement un <strong>fichier d’agrégation</strong> : compilation des <code class="language-plaintext highlighter-rouge">package-feed.xml</code> dans un fichier JSON unique conforme au modèle logique <code class="language-plaintext highlighter-rouge">SpecificationMetadataList</code>, qui référence l’ensemble des spécifications actuelles. Un <strong>fichier de config</strong> optionnel permet de compléter les informations non disponibles dans les <code class="language-plaintext highlighter-rouge">package-feed.xml</code> (par exemple <code class="language-plaintext highlighter-rouge">categorie</code> et <code class="language-plaintext highlighter-rouge">tag</code>). Un <strong>fichier des specs non IG</strong> permet par ailleurs d’ajouter en dur des lignes dans le fichier d’agrégation pour les spécifications qui resteront au format PDF et dont les pages web (par exemple <a href="https://esante.gouv.fr/annexe-sources-des-donnees-personnes-et-structures">Annexe : sources des données personnes et structures</a>) seront migrées côté interop.esante. Le fichier d’agrégation alimente à son tour automatiquement le site d’affichage des spécifications.</p>
+
+<figure style="text-align: center; margin: 0 auto;">
+<?plantuml 1.2026.1?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" data-diagram-type="DESCRIPTION" height="438.7128px" preserveAspectRatio="none" style="width:700px;height:438px;background:#FFFFFF;" version="1.1" viewBox="0 0 700 438" width="700.0524px" zoomAndPan="magnify"><defs xmlns="" /><g xmlns=""><!--cluster sources--><g class="cluster" data-qualified-name="sources" data-source-line="7" id="ent0002"><path d="M122.4719,5.9621 L299.7101,5.9621 A1.8632,1.8632 0 0 1 300.9522,7.2042 L304.4301,15.8835 L304.3166,15.8835 A1.2421,1.2421 0 0 1 305.5587,17.1256 L305.5587,224.8217 A1.2421,1.2421 0 0 1 304.3166,226.0638 L122.4719,226.0638 A1.2421,1.2421 0 0 1 121.2298,224.8217 L121.2298,7.2042 A1.2421,1.2421 0 0 1 122.4719,5.9621" fill="none" style="stroke:#000000;stroke-width:0.7453;" /><line style="stroke:#000000;stroke-width:0.7453;" x1="121.2298" x2="304.4301" y1="15.8835" y2="15.8835" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" font-weight="bold" lengthAdjust="spacing" textLength="176.7414" x="123.2172" y="12.49">Sources : package-feed.xml (interop.esante.gouv.fr)</text></g><!--entity ig_pdf--><g class="entity" data-qualified-name="ig_pdf" data-source-line="20" id="ent0012"><rect fill="#FFF9E6" height="37.698" rx="1.2421" ry="1.2421" style="stroke:#181818;stroke-width:0.2484;" width="114.3147" x="2.9811" y="88.4381" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="68.5848" x="7.9495" y="98.9407">IG encapsulant les PDF</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="104.3779" x="7.9495" y="105.881">des specs non encore au format IG</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="60.4713" x="7.9495" y="112.8213">(solution transitoire,</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="46.8615" x="7.9495" y="119.7616">jusqu'au full IG)</text></g><!--entity tool--><g class="entity" data-qualified-name="tool" data-source-line="22" id="ent0013"><rect fill="#F1F1F1" height="37.698" rx="1.2421" ry="1.2421" style="stroke:#181818;stroke-width:0.2484;" width="122.6932" x="215.3816" y="265.8112" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="17.2925" x="220.3501" y="276.3138">Script</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="90.7855" x="220.3501" y="283.2541">Compilation des package-feed</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="83.1902" x="220.3501" y="290.1944">dans un fichier JSON unique</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="112.7563" x="220.3501" y="297.1347">conforme &#xe0; SpecificationMetadataList</text></g><!--entity config--><g class="entity" data-qualified-name="config" data-source-line="24" id="ent0014"><rect fill="#FFF9E6" height="37.698" rx="1.2421" ry="1.2421" style="stroke:#181818;stroke-width:0.2484;" width="180.1572" x="309.7819" y="194.7626" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="49.4058" x="314.7503" y="205.2652">Fichier de config</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="170.2203" x="314.7503" y="212.2055">Fichier optionnel permettant de rajouter les informations</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="115.816" x="314.7503" y="219.1458">non disponibles dans les package-feed</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="77.9443" x="314.7503" y="226.0861">(exemple : categorie, tag)</text></g><!--entity hors_ig--><g class="entity" data-qualified-name="hors_ig" data-source-line="26" id="ent0015"><rect fill="#FFF9E6" height="37.698" rx="1.2421" ry="1.2421" style="stroke:#181818;stroke-width:0.2484;" width="198.4366" x="499.0792" y="194.7626" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="72.5848" x="504.0477" y="205.2652">Fichier des specs non IG</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="188.4997" x="504.0477" y="212.2055">Fichier permettant de rajouter en dur des lignes pour les specs</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="129.2016" x="504.0477" y="219.1458">qui resteront en PDF et dont les pages web</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="105.1814" x="504.0477" y="226.0861">seront migr&#xe9;es c&#xf4;t&#xe9; interop.esante</text></g><!--entity truth--><g class="entity" data-qualified-name="truth" data-source-line="28" id="ent0016"><path d="M183.8321,341.8283 C183.8321,336.8598 276.736,336.8598 276.736,336.8598 C276.736,336.8598 369.6399,336.8598 369.6399,341.8283 L369.6399,374.061 C369.6399,379.0294 276.736,379.0294 276.736,379.0294 C276.736,379.0294 183.8321,379.0294 183.8321,374.061 L183.8321,341.8283" fill="#E8F4F8" style="stroke:#181818;stroke-width:0.2484;" /><path d="M183.8321,341.8283 C183.8321,346.7967 276.736,346.7967 276.736,346.7967 C276.736,346.7967 369.6399,346.7967 369.6399,341.8283" fill="none" style="stroke:#181818;stroke-width:0.2484;" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="59.6532" x="188.8005" y="354.3183">Fichier d'agr&#xe9;gation</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="175.8709" x="188.8005" y="361.2585">Compilation des package-feed dans un fichier JSON unique</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="154.497" x="188.8005" y="368.1988">conforme &#xe0; SpecificationMetadataList qui r&#xe9;f&#xe9;rence</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="116.1886" x="188.8005" y="375.1391">l'ensemble des sp&#xe9;cifications actuelles</text></g><!--entity site--><g class="entity" data-qualified-name="site" data-source-line="30" id="ent0017"><rect fill="#F1F1F1" height="23.8174" rx="1.2421" ry="1.2421" style="stroke:#181818;stroke-width:0.2484;" width="103.8199" x="224.8217" y="412.3801" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="58.8905" x="229.7901" y="422.8827">Site d'affichage des</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="93.883" x="229.7901" y="429.8229">sp&#xe9;cifications d'interop&#xe9;rabilit&#xe9;</text></g><!--entity feed_root--><g class="entity" data-qualified-name="sources.feed_root" data-source-line="8" id="ent0003"><rect fill="#F1F1F1" height="16.8772" rx="1.2421" ry="1.2421" style="stroke:#181818;stroke-width:0.2484;" width="65.4795" x="224.0764" y="17.8864" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="55.5426" x="229.0448" y="28.389">/package-feed.xml</text></g><!--entity feed_ig--><g class="entity" data-qualified-name="sources.feed_ig" data-source-line="9" id="ent0004"><rect fill="#F1F1F1" height="16.8772" rx="1.2421" ry="1.2421" style="stroke:#181818;stroke-width:0.2484;" width="72.9292" x="208.4258" y="53.1622" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="62.9924" x="213.3943" y="63.6649">/ig/package-feed.xml</text></g><!--entity feed_fhir--><g class="entity" data-qualified-name="sources.feed_fhir" data-source-line="10" id="ent0005"><rect fill="#F1F1F1" height="16.8772" rx="1.2421" ry="1.2421" style="stroke:#181818;stroke-width:0.2484;" width="84.9234" x="177.6215" y="98.8718" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="74.9865" x="182.59" y="109.3745">/ig/fhir/package-feed.xml</text></g><!--entity feed_cda--><g class="entity" data-qualified-name="sources.feed_cda" data-source-line="11" id="ent0006"><rect fill="#F1F1F1" height="16.8772" rx="1.2421" ry="1.2421" style="stroke:#181818;stroke-width:0.2484;" width="85.6541" x="147.5625" y="159.4867" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="75.7172" x="152.5309" y="169.9894">/ig/cda/package-feed.xml</text></g><!--entity feed_hl7v2--><g class="entity" data-qualified-name="sources.feed_hl7v2" data-source-line="12" id="ent0007"><rect fill="#F1F1F1" height="16.8772" rx="1.2421" ry="1.2421" style="stroke:#181818;stroke-width:0.2484;" width="91.4881" x="133.6509" y="205.1963" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="81.5512" x="138.6193" y="215.6989">/ig/hl7v2/package-feed.xml</text></g><g class="link" data-entity-1="ent0012" data-entity-2="ent0006" data-link-type="dependency" id="lnk18"><polygon fill="#181818" points="165.3874,159.4697,161.8137,156.127,163.0403,158.6558,160.5115,159.8825,165.3874,159.4697" style="stroke:#181818;stroke-width:0.4968;" /><path d="M92.8989,126.2752 C107.6911,134.2453 125.5292,143.3661 142.0972,150.5436 C149.5412,153.7684 155.0041,155.8694 162.5709,158.4931" fill="none" style="stroke:#181818;stroke-width:0.4968;stroke-dasharray:3.4779,3.4779;" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="27.7815" x="155.9671" y="141.6693">publie un</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="53.5339" x="143.0909" y="148.6096">package-feed.xml</text></g><g class="link" data-entity-1="ent0003" data-entity-2="ent0013" data-link-type="dependency" id="lnk19"><polygon fill="#181818" points="284.5846,265.6784,288.0086,262.1826,285.4523,263.3507,284.2842,260.7943,284.5846,265.6784" style="stroke:#181818;stroke-width:0.4968;" /><path d="M275.337,34.8216 C285.3184,40.5104 295.6218,49.2544 295.6218,61.1117 C295.6218,61.1117 295.6218,61.1117 295.6218,214.1395 C295.6218,232.0892 290.8131,248.9689 285.6258,262.8851" fill="none" style="stroke:#181818;stroke-width:0.4968;" /></g><g class="link" data-entity-1="ent0004" data-entity-2="ent0013" data-link-type="dependency" id="lnk20"><polygon fill="#181818" points="276.7418,265.7571,278.7292,261.2855,276.7418,263.2729,274.7544,261.2855,276.7418,265.7571" style="stroke:#181818;stroke-width:0.4968;" /><path d="M255.3557,70.1302 C264.6293,78.2648 276.7418,91.7704 276.7418,106.8213 C276.7418,106.8213 276.7418,106.8213 276.7418,214.1395 C276.7418,231.6533 276.7418,248.6488 276.7418,262.7761" fill="none" style="stroke:#181818;stroke-width:0.4968;" /></g><g class="link" data-entity-1="ent0005" data-entity-2="ent0013" data-link-type="dependency" id="lnk21"><polygon fill="#181818" points="271.0689,265.7751,271.6468,260.916,270.3351,263.4017,267.8494,262.09,271.0689,265.7751" style="stroke:#181818;stroke-width:0.4968;" /><path d="M222.8617,115.8539 C226.3335,126.0024 232.4507,144.0066 237.4912,159.4867 C249.7539,197.1481 262.6558,238.5618 270.1884,262.927" fill="none" style="stroke:#181818;stroke-width:0.4968;" /></g><g class="link" data-entity-1="ent0006" data-entity-2="ent0013" data-link-type="dependency" id="lnk22"><polygon fill="#181818" points="257.4102,265.7912,256.0484,261.0912,255.8093,263.8916,253.009,263.6525,257.4102,265.7912" style="stroke:#181818;stroke-width:0.4968;" /><path d="M207.0655,176.4449 C214.8382,180.8928 223.6387,187.0872 229.5417,194.7626 C247.3369,217.901 235.7897,231.897 250.9059,256.8681 C252.7655,259.9399 253.0975,260.6736 255.4892,263.5116" fill="none" style="stroke:#181818;stroke-width:0.4968;" /></g><g class="link" data-entity-1="ent0007" data-entity-2="ent0013" data-link-type="dependency" id="lnk23"><polygon fill="#181818" points="245.3672,265.7535,242.655,261.6805,243.2692,264.4232,240.5265,265.0373,245.3672,265.7535" style="stroke:#181818;stroke-width:0.4968;" /><path d="M188.5788,222.249 C198.8673,231.1482 216.1591,245.6581 232.0259,256.8681 C236.2613,259.8604 238.3099,261.2786 242.8496,264.1571" fill="none" style="stroke:#181818;stroke-width:0.4968;" /></g><g class="link" data-entity-1="ent0014" data-entity-2="ent0013" data-link-type="dependency" id="lnk24"><polygon fill="#181818" points="309.1131,265.7898,313.9826,265.3073,311.2727,264.5619,312.0181,261.852,309.1131,265.7898" style="stroke:#181818;stroke-width:0.4968;" /><path d="M367.5851,232.5456 C349.5455,242.802 329.7439,254.0602 311.7046,264.3164" fill="none" style="stroke:#181818;stroke-width:0.4968;stroke-dasharray:3.4779,3.4779;" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="27.8485" x="350.2746" y="251.4717">compl&#xe8;te</text></g><g class="link" data-entity-1="ent0015" data-entity-2="ent0013" data-link-type="dependency" id="lnk25"><polygon fill="#181818" points="338.1682,270.8079,342.9604,271.7975,340.5954,270.2789,342.114,267.9139,338.1682,270.8079" style="stroke:#181818;stroke-width:0.4968;" /><path d="M513.7403,232.5456 C458.6318,244.5554 390.8635,259.324 341.0809,270.1731" fill="none" style="stroke:#181818;stroke-width:0.4968;stroke-dasharray:3.4779,3.4779;" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="50.7421" x="467.0328" y="247.9938">ajoute des lignes</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="19.3565" x="482.7256" y="254.9341">en dur</text></g><g class="link" data-entity-1="ent0013" data-entity-2="ent0016" data-link-type="dependency" id="lnk26"><polygon fill="#181818" points="276.7418,336.7867,278.7292,332.3151,276.7418,334.3025,274.7544,332.3151,276.7418,336.7867" style="stroke:#181818;stroke-width:0.4968;" /><path d="M276.7418,303.6172 C276.7418,313.7405 276.7418,323.346 276.7418,333.8056" fill="none" style="stroke:#181818;stroke-width:0.4968;" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="26.2269" x="291.4705" y="319.0424">alimente</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="53.6969" x="277.7355" y="325.9827">automatiquement</text></g><g class="link" data-entity-1="ent0016" data-entity-2="ent0017" data-link-type="dependency" id="lnk27"><polygon fill="#181818" points="276.7418,412.2022,278.7292,407.7306,276.7418,409.7179,274.7544,407.7306,276.7418,412.2022" style="stroke:#181818;stroke-width:0.4968;" /><path d="M276.7418,379.1449 C276.7418,390.0613 276.7418,400.0719 276.7418,409.2211" fill="none" style="stroke:#181818;stroke-width:0.4968;" /><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="26.2269" x="291.4705" y="394.5626">alimente</text><text fill="#000000" font-family="sans-serif" font-size="5.9621" lengthAdjust="spacing" textLength="53.6969" x="277.7355" y="401.5029">automatiquement</text></g></g></svg>
+<figcaption style="text-align: center;">Schéma d'alimentation : package-feed.xml, script de compilation, fichier d'agrégation conforme au modèle logique, site d'affichage</figcaption>
+</figure>
+<p><br clear="all" /></p>
+
+<h4 id="problématiques--les-spécifications-qui-ne-sont-pas-encore-au-format-ig">Problématiques : les spécifications qui ne sont pas encore au format IG</h4>
+
+<p>Certaines spécifications ne sont pas encore publiées sous forme d’Implementation Guide (voir la <a href="specs-non-ig.html">liste des spécifications non IG</a>). Elles n’ont donc pas de correspondance en <code class="language-plaintext highlighter-rouge">package-feed.xml</code>.</p>
+
+<p><strong>Exemple : les spécifications CDA.</strong> Les spécifications CDA existantes sont publiées uniquement sous forme de documents PDF. Toutes leurs informations, y compris l’historique des versions, sont renseignées sur la page <a href="https://esante.gouv.fr/offres-services/ci-sis/espace-publication">Espace de publication du CI-SIS</a>. Les nouvelles spécifications CDA seront, elles, publiées sous forme d’IG et référencées dans le flux <code class="language-plaintext highlighter-rouge">https://interop.esante.gouv.fr/ig/cda/package-feed.xml</code>.</p>
+
+<p>Cet exemple illustre une double problématique :</p>
+
+<ul>
+  <li><strong>Plusieurs versions par spécification :</strong> une même spécification CDA a plusieurs versions distinctes, une pour le fonctionnel, une pour le technique et une pour l’étude des normes et standards. Le modèle de métadonnées (une version par spécification) doit donc être adapté ou décliné pour les représenter.</li>
+  <li><strong>Un historique éclaté :</strong> l’historique est publié sur des pages dédiées à chaque volet, par exemple <a href="https://esante.gouv.fr/volet-cancer-pps-programme-personnalise-de-soins-en-cancerologie">Volet Cancer PPS (Programme Personnalisé de Soins en cancérologie)</a>, et non sur une page unique.</li>
+</ul>
+
+<p>Deux options sont envisageables pour assurer la cohérence des sources :</p>
+
+<ul>
+  <li>adapter l’outil afin qu’il sache lire les informations de cette page ;</li>
+  <li>englober les PDF dans des Implementation Guides afin de produire un <code class="language-plaintext highlighter-rouge">package-feed.xml</code> cohérent avec les autres standards.</li>
+</ul>
+
+<h5 id="solution-proposée">Solution proposée</h5>
+
+<p>Créer un IG qui encapsule les PDF des spécifications qui ne sont pas encore au format IG. Chaque IG est publié avec son <code class="language-plaintext highlighter-rouge">package-feed.xml</code>, ce qui rend ces spécifications référençables de la même manière que les autres standards, sans adapter l’outil.</p>
+
+<p>Lorsque ces spécifications passeront au « full IG » (par exemple les spécifications CDA), le problème sera automatiquement réglé : les IGs complets remplaceront les IGs d’encapsulation des PDF et seront déjà référencés dans les <code class="language-plaintext highlighter-rouge">package-feed.xml</code> existants (par exemple <code class="language-plaintext highlighter-rouge">https://interop.esante.gouv.fr/ig/cda/package-feed.xml</code> pour le CDA).</p>
+
+<h3 id="dépendances">Dépendances</h3>
+
+<div><table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" style="border: 0px #F0F0F0 solid; font-size: 11px; font-family: verdana; vertical-align: top;" id="dep" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" style="border: 1px #F0F0F0 solid; font-size: 11px; font-family: verdana; vertical-align: top" data-fhir="generated-heirarchy"><th scope="col" style="background-color: white; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy"><span title="Implementation Guide Reference">IG</span></th><th scope="col" style="background-color: white; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy"><span title="The NPM Package Id">Package</span></th><th scope="col" style="background-color: white; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy"><span title="The version of FHIR that the package is based on">FHIR</span></th><th scope="col" style="background-color: white; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy"><span title="Explains why this dependency exists">Comment</span></th></tr><tr fhir="generated-heirarchy" style="border: 0px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white" id="dep-a" data-fhir="generated-heirarchy"><td role="rowheader" style="background-color: white; background-image: url(/__w/metadata-interop-catalog/metadata-interop-catalog/igSource/temp/pagesdata:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAACCAYAAACg/LjIAAAALUlEQVR4Xu3IoREAIAwEwfT6/ddA0GBAxO3NrLlKUj9263wAAAAvrgEAADClAVWFQIBRHMicAAAAAElFTkSuQmCC); border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top; white-space: nowrap" class="hierarchy"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAAWCAYAAAABxvaqAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3wYeFzIs1vtcMQAAAB1pVFh0Q29tbWVudAAAAAAAQ3JlYXRlZCB3aXRoIEdJTVBkLmUHAAAAE0lEQVQI12P4//8/AxMDAwNdCABMPwMo2ctnoQAAAABJRU5ErkJggg==" alt="" style="background-color: inherit" class="hierarchy" /><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3QYZCik0qECmbAAAAB1pVFh0Q29tbWVudAAAAAAAQ3JlYXRlZCB3aXRoIEdJTVBkLmUHAAABtUlEQVQoz2P8//8/Ayb4///v8xfM4iIMzKxoMkwMOMC3DVv/vXmEKY5Dw///Pw8c+Xn2CLEa/r55+/P07t/nrxKl4f/PX6+8g1mlP/44c4eAhn8fP33bsOV1dBoT51V2+z/MohIfeyYy/P2LXcPfFy8/NLb9efTs//utgjUfft35xRUY8Hnm/N/Xb2LT8P//h5ZOnvjoj+11giXcTH//MTLp/v/x9c/z279uXsOi4e/LRwzsbz6vmMyTLM6m9fnXE3Y2l+yv+yez2nL9eX0Wi4afF5eyW4r/+3qYP1Xjz/N3P17ZsRsKMrJd4rL9wcTxDIsGZqEvLEKv2VT/Mgl+/XGbXSB72s/zxXyBYmwqLCxSLFg0sKkHsAg+YJX7xfBTmt204s/NXE4dQTZtT2beH6yqFv9ebkDXwMhnxixrySb68f9fcWYRTSbGA6ya2QwMsixCvxk/djByiWIJVkbBBGaNOoafO5nYWVlkPRjYtP5/388s+JdJkI+R1xquDMl9zOqMQioM7BIMjJ8Z2IUYWOQZeT0Y/u5mEF+G7AdGLMn7712GnycY/v1g+HOZga+WgUkYWRIAe6ip9OnE1GoAAAAASUVORK5CYII=" alt="" style="background-color: white; background-color: inherit" title="NPM Package" class="hierarchy" /> <span title="Canonical: https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog">Catalogue de métadonnées d'interopérabilité</span></td><td style="background-color: white; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy"><a href="https://simplifier.net/packages/ans.fhir.fr.metadata-interop-catalog/0.1.0">ans.fhir.fr.metadata-interop-catalog#0.1.0</a></td><td style="background-color: white; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy"><a href="http://hl7.org/fhir/R4">R4</a></td><td style="background-color: white; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy"></td></tr>
+<tr fhir="generated-heirarchy" style="border: 0px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #F7F7F7" id="dep-aa" data-fhir="generated-heirarchy"><td role="rowheader" style="background-color: #F7F7F7; background-image: url(/__w/metadata-interop-catalog/metadata-interop-catalog/igSource/temp/pagesdata:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAACCAYAAACg/LjIAAAALUlEQVR4Xu3IoREAIAwEwfT6/ddA0GBAxO3NrLlKUj9263wAAAAvrgEAADClAVWFQIBRHMicAAAAAElFTkSuQmCC); border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top; white-space: nowrap" class="hierarchy"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAAWCAYAAAABxvaqAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3wYeFzIs1vtcMQAAAB1pVFh0Q29tbWVudAAAAAAAQ3JlYXRlZCB3aXRoIEdJTVBkLmUHAAAAE0lEQVQI12P4//8/AxMDAwNdCABMPwMo2ctnoQAAAABJRU5ErkJggg==" alt="" style="background-color: inherit" class="hierarchy" /><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAWCAYAAADJqhx8AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3wYeFzI3XJ6V3QAAAB1pVFh0Q29tbWVudAAAAAAAQ3JlYXRlZCB3aXRoIEdJTVBkLmUHAAAANklEQVQ4y+2RsQ0AIAzDav7/2VzQwoCY4iWbZSmo1QGoUgNMghvWaIejPQW/CrrNCylIwcOCDYfLNRcNer4SAAAAAElFTkSuQmCC" alt="" style="background-color: inherit" class="hierarchy" /><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3QYZCik0qECmbAAAAB1pVFh0Q29tbWVudAAAAAAAQ3JlYXRlZCB3aXRoIEdJTVBkLmUHAAABtUlEQVQoz2P8//8/Ayb4///v8xfM4iIMzKxoMkwMOMC3DVv/vXmEKY5Dw///Pw8c+Xn2CLEa/r55+/P07t/nrxKl4f/PX6+8g1mlP/44c4eAhn8fP33bsOV1dBoT51V2+z/MohIfeyYy/P2LXcPfFy8/NLb9efTs//utgjUfft35xRUY8Hnm/N/Xb2LT8P//h5ZOnvjoj+11giXcTH//MTLp/v/x9c/z279uXsOi4e/LRwzsbz6vmMyTLM6m9fnXE3Y2l+yv+yez2nL9eX0Wi4afF5eyW4r/+3qYP1Xjz/N3P17ZsRsKMrJd4rL9wcTxDIsGZqEvLEKv2VT/Mgl+/XGbXSB72s/zxXyBYmwqLCxSLFg0sKkHsAg+YJX7xfBTmt204s/NXE4dQTZtT2beH6yqFv9ebkDXwMhnxixrySb68f9fcWYRTSbGA6ya2QwMsixCvxk/djByiWIJVkbBBGaNOoafO5nYWVlkPRjYtP5/388s+JdJkI+R1xquDMl9zOqMQioM7BIMjJ8Z2IUYWOQZeT0Y/u5mEF+G7AdGLMn7712GnycY/v1g+HOZga+WgUkYWRIAe6ip9OnE1GoAAAAASUVORK5CYII=" alt="" style="background-color: #F7F7F7; background-color: inherit" title="NPM Package" class="hierarchy" /> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Catalogue de métadonnées d'interopérabilité / </span><a href="http://terminology.hl7.org/7.5.0" title="Canonical: http://terminology.hl7.org">HL7 Terminology (THO)</a></td><td style="background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy"><a href="https://simplifier.net/packages/hl7.terminology.r4/7.5.0">hl7.terminology.r4#7.5.0</a></td><td style="background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy"><a href="http://hl7.org/fhir/R4">R4</a></td><td style="background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy">Automatically added as a dependency - all IGs depend on HL7 Terminology<br /><br /></td></tr>
+<tr fhir="generated-heirarchy" style="border: 0px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: white" id="dep-ab" data-fhir="generated-heirarchy"><td role="rowheader" style="background-color: white; background-image: url(/__w/metadata-interop-catalog/metadata-interop-catalog/igSource/temp/pagesdata:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAACCAYAAACg/LjIAAAALUlEQVR4Xu3IoREAIAwEwfT6/ddA0GBAxO3NrLlKUj9263wAAAAvrgEAADClAVWFQIBRHMicAAAAAElFTkSuQmCC); border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top; white-space: nowrap" class="hierarchy"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAAWCAYAAAABxvaqAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3wYeFzIs1vtcMQAAAB1pVFh0Q29tbWVudAAAAAAAQ3JlYXRlZCB3aXRoIEdJTVBkLmUHAAAAE0lEQVQI12P4//8/AxMDAwNdCABMPwMo2ctnoQAAAABJRU5ErkJggg==" alt="" style="background-color: inherit" class="hierarchy" /><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAWCAYAAADJqhx8AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3wYeFzI3XJ6V3QAAAB1pVFh0Q29tbWVudAAAAAAAQ3JlYXRlZCB3aXRoIEdJTVBkLmUHAAAANklEQVQ4y+2RsQ0AIAzDav7/2VzQwoCY4iWbZSmo1QGoUgNMghvWaIejPQW/CrrNCylIwcOCDYfLNRcNer4SAAAAAElFTkSuQmCC" alt="" style="background-color: inherit" class="hierarchy" /><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3QYZCik0qECmbAAAAB1pVFh0Q29tbWVudAAAAAAAQ3JlYXRlZCB3aXRoIEdJTVBkLmUHAAABtUlEQVQoz2P8//8/Ayb4///v8xfM4iIMzKxoMkwMOMC3DVv/vXmEKY5Dw///Pw8c+Xn2CLEa/r55+/P07t/nrxKl4f/PX6+8g1mlP/44c4eAhn8fP33bsOV1dBoT51V2+z/MohIfeyYy/P2LXcPfFy8/NLb9efTs//utgjUfft35xRUY8Hnm/N/Xb2LT8P//h5ZOnvjoj+11giXcTH//MTLp/v/x9c/z279uXsOi4e/LRwzsbz6vmMyTLM6m9fnXE3Y2l+yv+yez2nL9eX0Wi4afF5eyW4r/+3qYP1Xjz/N3P17ZsRsKMrJd4rL9wcTxDIsGZqEvLEKv2VT/Mgl+/XGbXSB72s/zxXyBYmwqLCxSLFg0sKkHsAg+YJX7xfBTmt204s/NXE4dQTZtT2beH6yqFv9ebkDXwMhnxixrySb68f9fcWYRTSbGA6ya2QwMsixCvxk/djByiWIJVkbBBGaNOoafO5nYWVlkPRjYtP5/388s+JdJkI+R1xquDMl9zOqMQioM7BIMjJ8Z2IUYWOQZeT0Y/u5mEF+G7AdGLMn7712GnycY/v1g+HOZga+WgUkYWRIAe6ip9OnE1GoAAAAASUVORK5CYII=" alt="" style="background-color: white; background-color: inherit" title="NPM Package" class="hierarchy" /> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Catalogue de métadonnées d'interopérabilité / </span><a href="http://hl7.org/fhir/extensions/5.4.1" title="Canonical: http://hl7.org/fhir/extensions">FHIR Extensions Pack</a></td><td style="background-color: white; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy"><a href="https://simplifier.net/packages/hl7.fhir.uv.extensions.r4/5.4.1">hl7.fhir.uv.extensions.r4#5.4.1</a></td><td style="background-color: white; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy"><a href="http://hl7.org/fhir/R4">R4</a></td><td style="background-color: white; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy">Automatically added as a dependency - all IGs depend on the HL7 Extension Pack<br /><br /></td></tr>
+<tr fhir="generated-heirarchy" style="border: 0px #F0F0F0 solid; padding:0px; vertical-align: top; background-color: #fcf7c0" id="dep-ac" data-fhir="generated-heirarchy"><td role="rowheader" style="background-color: #fcf7c0; background-image: url(/__w/metadata-interop-catalog/metadata-interop-catalog/igSource/temp/pagesdata:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAACCAYAAACg/LjIAAAAJUlEQVR4Xu3IIQEAAAgDsHd9/w4EQIOamFnaBgAA4MMKAACAKwNp30CqZFfFmwAAAABJRU5ErkJggg==); border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top; white-space: nowrap" class="hierarchy"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAAWCAYAAAABxvaqAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3wYeFzIs1vtcMQAAAB1pVFh0Q29tbWVudAAAAAAAQ3JlYXRlZCB3aXRoIEdJTVBkLmUHAAAAE0lEQVQI12P4//8/AxMDAwNdCABMPwMo2ctnoQAAAABJRU5ErkJggg==" alt="" style="background-color: inherit" class="hierarchy" /><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAWCAYAAADJqhx8AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3wYeFzME+lXFigAAAB1pVFh0Q29tbWVudAAAAAAAQ3JlYXRlZCB3aXRoIEdJTVBkLmUHAAAANklEQVQ4y+3OsRUAIAjEUOL+O8cJABttJM11/x1qZAGqRBEVcNIqdWj1efDqQbb3HwwwwEfABmQUHSPM9dtDAAAAAElFTkSuQmCC" alt="" style="background-color: inherit" class="hierarchy" /><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAEvnpUWHRSYXcgcHJvZmlsZSB0eXBlIGV4aWYAAHjarVdbdsQmDP1nFV0CEojHcnie0x10+b14EM5kkmbS1k4sLGQk7pVEYsZff07zBy4mScZLTCGHYHH57DMXDJJ9XPV6kvXXc79YHTzpzZlgqByke7xm3voBPca03/N2QmqvCx1PBSO5J0rZ+vqsr3tBTp8X2hE4eni2fX+wF3K8I/KP97YjCjnFp631tj37rUr3r3eRgwSKHk/PNsaQMU5sfQSefQXq4uUeGG1PqtB3NWXExMORs3g6t6N069e7ApnxJMcGhuQiXtilayJdwFtQiRCwcH4sPIs9YH7E5sbom+udbVk4mWMZf2DtTpDn/Dgj+ka/0+CwlsKecM+02nDkl3oSXUgn3PHDHz2ndjw/6cF2+AiF+Uj3nD3Na9PYRfEBWIS9Kd3KNYJdXSheXwXc0QaDrE0YrDvjTrbYhhTotqHSKsaZGNxP8tSp0KRxyUYNIXoeHCGZm2F3KRNIytzcSga/bpockSMdScGuXTnkHZ9Y6HKbL3eNku3GdoIpExZDWv3727xrOOeqJSKbDlaIi1c1IApLoH8JmIERmhtUuQDW+/O1eHVgUC6YEzZYbDWPJarQnVzuItrBUCAftUex7wUAEVwLgiEHBmwgJxQQUWSORAAygaCC0FGNXMEAiXBHkOydCyAH1QHf+CbSZcrCDzW6qvPGiQso2rSqGGR5L8if6BNyqIgTLyJBoiTJUoILq/JCiGG15xJd9FFiiDEmE3MsySWfJIUUU0o5lczZoX1LRp3mlHMuBU4LVi74usCglMrVVV+lhhprqtnU0pA+zTdpocWWWm6lc3cdBd5Djz313MuggVQafsgII4408igTqTbd9FNmmNHMNPMsh7VN68v9C9Zos8YXU8swHtagjVGXoNVOZHEGxtgTCI9gDYwhsRdnNpH3vJhbnOE8QlUII0hZ5HRajIFBP4hl0uFuM2eA4v/Cm4np4o3/K3NmUfcmc6+8fcVaX6dEuxh7lOEC1TpU34yzcMIPjt/vpflqgi6BlVvdGkC8VVHIyzr8Pkljv5n4rbwXykvgtAK0/aGiPvYklbhn6TtpfjJ4UzoT9t6n7YpHLS8j+6M07xp+LdGpdiBm2qzKcmLqQUnid6X55QfphsJpsvSFkwFQkk4kg38byU8RHb7jw+EaWR2JqOeoARZT92Somj2jaEq58n5c5knRmrpqVXXdqy67A8EpomE3LcaOqX5RzMcyqxJ2b4VlbsXx3OQs7Q8aLdzKoXwpQoOKgj36sXMn2/pJt+l/Sk3zkqs8zk4VMZobfT6EpMMlPejC1px+2e7EP1jWE6j8c0zmi/pJCgxXbSPtTo6ssYRwZtF4zO48RQ2bNig66Ha+Qft1Zg+vy5STsvZG6HRBq7Mmxnpa49Rg6vlY9ON4XIwvE8v8Q6YVeYklO/UqGpSQgs25P/dxqodbPrXrtanevULCB8/mnZq8TyV7CNAmzLsg1v8i45SVfhl0K0m34g9q46AW3sXodEX1VHRZOXXp1cicDhaSQpTn5wbGdyf7rheY3/bUl6Nys4Bak/FSEScb+4kp/Lb6f5Lsjtv+8bBfp4jXxJP5uW/8dFLHiT+IsvkbxL7pfRLafrkAAAEiaUNDUElDQyBwcm9maWxlAAB4nJ2Qv0rDUBTGf6niP+qkOKhDBteCg2ZyqQqhoBBjBatTmqRYTGJIUopv4Jvow3QQBJ/BWcHZ70YHB7N44eP8OJzzffdeaNlJmJbzu5BmVeH63cHl4MpefGOZtrTFXhCWedfzTmg8n69Ypr50jFfz3J9nIYrLUHUmZWFeVGAdiJ1plRuWWL/t+0fiB7EdpVkkfhLvRGlk2Oz6aTIJfzzNbdpxdnFu+tI2Lj1O8bAZMmFMQkVHNVPnGId9VZeCgHtKQtWEWL2pZipuRKWcXA5FfZFu05C3Wed5ShnKYywvk3BHKk+Th/nf77WPs3rT2pjlQRHUrTmpNRrB+yOsDmDtGVauG7KWfr+tYcapZ/75xi8Ik1B1a4BIzwAADRxpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+Cjx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IlhNUCBDb3JlIDQuNC4wLUV4aXYyIj4KIDxyZGY6UkRGIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+CiAgPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIKICAgIHhtbG5zOkdJTVA9Imh0dHA6Ly93d3cuZ2ltcC5vcmcveG1wLyIKICAgIHhtbG5zOnRpZmY9Imh0dHA6Ly9ucy5hZG9iZS5jb20vdGlmZi8xLjAvIgogICAgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIgogICB4bXBNTTpEb2N1bWVudElEPSJnaW1wOmRvY2lkOmdpbXA6ZjNlMmQ5MzgtMDE4Yi00YmEyLThiMzQtNDBiM2Q4MmJjZDMzIgogICB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOjQ0ZTMwYzM5LTllYWItNGJjZS1hMjU0LTUxOGY3ODRjODg0NiIKICAgeG1wTU06T3JpZ2luYWxEb2N1bWVudElEPSJ4bXAuZGlkOmUxNzgzM2U1LWQ1ZWMtNDM3NC1hYzJlLTk0YzVlN2I5OGUzNyIKICAgZGM6Rm9ybWF0PSJpbWFnZS9wbmciCiAgIEdJTVA6QVBJPSIyLjAiCiAgIEdJTVA6UGxhdGZvcm09Ik1hYyBPUyIKICAgR0lNUDpUaW1lU3RhbXA9IjE3MjYxMzMyOTE1MjEwMDciCiAgIEdJTVA6VmVyc2lvbj0iMi4xMC4zMCIKICAgdGlmZjpPcmllbnRhdGlvbj0iMSIKICAgeG1wOkNyZWF0b3JUb29sPSJHSU1QIDIuMTAiPgogICA8eG1wTU06SGlzdG9yeT4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGkKICAgICAgc3RFdnQ6YWN0aW9uPSJzYXZlZCIKICAgICAgc3RFdnQ6Y2hhbmdlZD0iLyIKICAgICAgc3RFdnQ6aW5zdGFuY2VJRD0ieG1wLmlpZDpmN2Q4YzdkZC1mMGNlLTQxNWYtOWQ1ZS04NGE2YThmNGZkMDUiCiAgICAgIHN0RXZ0OnNvZnR3YXJlQWdlbnQ9IkdpbXAgMi4xMCAoTWFjIE9TKSIKICAgICAgc3RFdnQ6d2hlbj0iMjAyNC0wOS0xMlQxNzoyODoxMSswODowMCIvPgogICAgPC9yZGY6U2VxPgogICA8L3htcE1NOkhpc3Rvcnk+CiAgPC9yZGY6RGVzY3JpcHRpb24+CiA8L3JkZjpSREY+CjwveDp4bXBtZXRhPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgCjw/eHBhY2tldCBlbmQ9InciPz7Mhr9VAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH6AkMCRwLD3FR3AAAABl0RVh0Q29tbWVudABDcmVhdGVkIHdpdGggR0lNUFeBDhcAAAC8SURBVBjTY/gPAf9e/YUwmBig4Nh7CA0T+H/7JqrAhzf3UQR+TeB4DGEx/mdgYPhy/vg32W/iIUxQFW+Xvf7h9tb03AOolv8rHU84/Wf69fsRVOAt80F1+Tcal/k/QAVuqfx0e/tRmVmBBSrAyyPG8zTglpmEEFRAgUfkj8Z9BUVO2ddQFeIC/wQYFBj4PnMwMDCwMDAwCDB95RJj+8DDygsVYBFiY2Bj4f4nCncpA8OfH/9/8zMzMDAwAAB49kdRfpOTuAAAAABJRU5ErkJggg==" alt="" style="background-color: #fcf7c0; background-color: inherit" title="NPM Package IG Dependency" class="hierarchy" /> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Catalogue de métadonnées d'interopérabilité / </span><a href="http://hl7.org/fhir/tools/1.3.1" title="Canonical: http://hl7.org/fhir/tools">FHIR Tooling Extensions IG</a></td><td style="background-color: #fcf7c0; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy"><a href="https://simplifier.net/packages/hl7.fhir.uv.tools.r4/1.3.1">hl7.fhir.uv.tools.r4#1.3.1</a></td><td style="background-color: #fcf7c0; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy"><a href="http://hl7.org/fhir/R4">R4</a></td><td style="background-color: #fcf7c0; border: 0px #F0F0F0 solid; padding: 0px 4px 0px 4px; text-align : var(--ig-left,left); vertical-align: top" class="hierarchy">for example references<br /><br /></td></tr>
+</table></div>
+<table class="grid"><tr><td><p><b>Package hl7.fhir.uv.extensions.r4#5.4.1</b></p>
+<p>This IG defines the global extensions - the ones defined for everyone. These extensions are always in scope wherever FHIR is being used (built Fri, Nov 27, 2026 05:29+1100+11:00)</p>
+</td></tr></table>
+<table class="grid"><tr><td><p><b>Package hl7.fhir.uv.tools.r4#1.3.1</b></p>
+<p>This IG defines the extensions that the tools use internally. Some of these extensions are content that are being evaluated for elevation into the main spec, and others are tooling concerns (built Tue, Dec 1, 2026 11:47+1100+11:00)</p>
+</td></tr></table>
+<!--$$3$$-->
+
+<h3 id="propriété-intellectuelle">Propriété intellectuelle</h3>
+
+<p>No use of external IP (other than from the FHIR specification)<!--$$1$$--></p>
+
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div style="background-color:var(--footer-nav-bg-color)">
+        <table style="width:100%">
+          <tbody>
+            <tr>
+              <td style="text-align:var(--ig-left);">&#xA0;
+
+                <a href="toc.html">&lt; prev</a>
+
+              </td>
+              <td style="text-align:center">
+                <a href="#top">top</a>
+              </td>
+              <td style="text-align:var(--ig-right);">&#xA0;
+
+                <a href="specs-non-ig.html">next ></a>
+
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2020+ <a style="color:var(--footer-hyperlink-text-color)" href="https://esante.gouv.fr">Agence du Numérique en Santé (ANS) - 2-10 Rue d&#39;Oradour-sur-Glane, 75015 Paris</a>.  
+          Package ans.fhir.fr.metadata-interop-catalog#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-10 09:41:00 +0000">
+    2026-12-10
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+            Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+<a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+<a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/history.html">Historique des versions</a>
+<a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://interop.esante.gouv.fr/ig/documentation">Documentation</a>
+ | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://github.com/ansforge/FIG_ans-ig-sample/issues/new">New Issue</a>
+
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+
+  <!-- Ajout ANS -->
+  <script src="assets/js/app.js" type="text/javascript"> </script>
+  <script src="assets/js/vendor.js" type="text/javascript"> </script>
+  <!-- Fin ajout ANS -->
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  <!-- AJOUT ANS -->
+
+<footer class="footer footer-principal" role="contentinfo">
+  <div class="footer__region1">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-6 col-lg-4 text-center text-md-left">
+          <div class="logos">        
+            <div class="logo logo--0">
+              <a href="https://solidarites-sante.gouv.fr" title="Ministère des Solidarités et de la Santé (nouvelle fenêtre)" target="_blank" rel="nofollow">
+                
+                <img src="assets/images/logo-ministere.svg" alt="Ministère des Solidarités et de la Santé" width="133" height="77" loading="lazy" />
+                
+              </a>
+            </div>
+        
+            <div class="logo logo--1">
+              <a href="https://esante.gouv.fr/" title="Agence du numérique en santé (nouvelle fenêtre)" target="_blank" rel="nofollow">
+                
+                <img src="assets/images/logo-ANS-footer.svg" alt="Agence du numérique en santé" width="106" height="74" loading="lazy" />
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4 text-center text-md-left">
+          <p class="footer__title">Agence du Numérique en Santé</p>
+          <p>2-10 Rue d'Oradour-sur-Glane 75015 Paris</p>
+
+          <!-- <div class="m-social">
+            <ul class="m-social__list">        
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://www.linkedin.com/company/agence-du-numerique-en-sante/" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-linkedin" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#linkedin"></use></svg>
+                  </div>
+                  <span class="sr-only">linkedin</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://twitter.com/esante_gouv_fr" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-twitter" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#twitter"></use></svg>
+                  </div>
+                  <span class="sr-only">twitter</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://www.youtube.com/channel/UCd1zuSaU5cE1lRCpwv_HSMA" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-youtube" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#youtube"></use></svg>
+                  </div>
+                  <span class="sr-only">youtube</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://esante.gouv.fr/rss.xml" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-rss" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#rss"></use></svg>
+                  </div>
+                  <span class="sr-only">rss</span>
+                </a>
+              </li>
+            </ul>
+          </div> -->
+        </div>
+        
+        <div class="col-6 col-lg-4">
+          <ul class="footer-list">
+            <li class="footer-list__item footer-list__item--hasIcon">
+              <a href="mailto:ci-sis@esante.gouv.fr" class="mailto-link">
+                <svg class="svg-icon svg-angle-right" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#angle-right"></use></svg>Contact</a>
+              </li>
+              <!-- <li class="footer-list__item">
+                <a href="https://interop-pprod.esante.gouv.fr/ci-sis-specifications/wp-content/uploads/CGU_espace_de_tests_v1.1.pdf" class="file-link">Mentions légales</a>
+              </li>
+               -->
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    
+    <!-- <div class="footer__region2">
+      <div class="container">
+        <div class="footer-contentinfo">
+          <ul class="footer-list footer-list--inline">
+
+          </ul>
+        </div>
+      </div>
+    </div> -->
+  </footer>
+  </body>
+</html>
+

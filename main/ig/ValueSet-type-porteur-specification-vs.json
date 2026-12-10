@@ -1,0 +1,36 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "type-porteur-specification-vs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"fr\" lang=\"fr\"><hr/><p><b>French</b></p><hr/><p class=\"res-header-id\"><b>Narratif généré : EnsembleValeurs type-porteur-specification-vs</b></p><a name=\"type-porteur-specification-vs\"> </a><a name=\"hctype-porteur-specification-vs\"> </a><ul><li>Include tous les codes définis dans <a href=\"CodeSystem-type-porteur-specification-cs.html\"><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs</code></a><span title=\"La version est explicitement indiquée comme étant 0.1.0\"> version &#x1F4CD;0.1.0</span></li></ul></div><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: ValueSet type-porteur-specification-vs</b></p><a name=\"en-type-porteur-specification-vs\"> </a><a name=\"en-hctype-porteur-specification-vs\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-type-porteur-specification-cs.html\"><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs</code></a><span title=\"Version is explicitly stated to be 0.1.0\"> version &#x1F4CD;0.1.0</span></li></ul></div></div>"
+  },
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/type-porteur-specification-vs",
+  "version" : "0.1.0",
+  "name" : "TypePorteurSpecificationVS",
+  "title" : "Types de porteur des spécifications d'interopérabilité (ValueSet)",
+  "status" : "draft",
+  "date" : "2026-12-10T09:41:31+00:00",
+  "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
+  "contact" : [{
+    "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://esante.gouv.fr"
+    }]
+  }],
+  "description" : "Rôles d'un porteur vis-à-vis d'une spécification : mainteneur, auteur, point de contact.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FR",
+      "display" : "France (la)"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs",
+      "version" : "0.1.0"
+    }]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "codeSystems" : [{
+    "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/categorie-specification-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "CategorieSpecificationVS",
+    "title" : "Catégories des spécifications d'interopérabilité (ValueSet)",
+    "description" : "Catégories permettant de classer les spécifications d'interopérabilité.",
+    "systems" : ["https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs"],
+    "uses" : {
+    },
+    "StructureDefinition-specification-metadata.html" : "Métadonnées d'une spécification d'interopérabilité"
+  },
+  {
+    "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/domaine-specification-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "DomaineSpecificationVS",
+    "title" : "Domaines HL7 et IHE des spécifications d'interopérabilité (ValueSet)",
+    "description" : "Domaines HL7 et IHE auxquels se rattachent les spécifications d'interopérabilité.",
+    "systems" : ["https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs"],
+    "uses" : {
+    },
+    "StructureDefinition-specification-metadata.html" : "Métadonnées d'une spécification d'interopérabilité"
+  },
+  {
+    "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/standard-specification-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StandardSpecificationVS",
+    "title" : "Standards des spécifications d'interopérabilité (ValueSet)",
+    "description" : "Standards utilisés par les spécifications d'interopérabilité : FHIR, CDA, HL7v2.",
+    "systems" : ["https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs"],
+    "uses" : {
+    },
+    "StructureDefinition-specification-metadata.html" : "Métadonnées d'une spécification d'interopérabilité"
+  },
+  {
+    "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/tag-specification-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "TagSpecificationVS",
+    "title" : "Tags des spécifications d'interopérabilité (ValueSet)",
+    "description" : "Tags permettant de classer les spécifications d'interopérabilité : CI-SIS.",
+    "systems" : ["https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs"],
+    "uses" : {
+    },
+    "StructureDefinition-specification-metadata.html" : "Métadonnées d'une spécification d'interopérabilité"
+  },
+  {
+    "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/type-porteur-specification-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "TypePorteurSpecificationVS",
+    "title" : "Types de porteur des spécifications d'interopérabilité (ValueSet)",
+    "description" : "Rôles d'un porteur vis-à-vis d'une spécification : mainteneur, auteur, point de contact.",
+    "systems" : ["https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs"],
+    "uses" : {
+    },
+    "StructureDefinition-specification-metadata.html" : "Métadonnées d'une spécification d'interopérabilité"
+  }]
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="tag-specification-vs"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet tag-specification-vs</b></p><a name="en-tag-specification-vs"> </a><a name="en-hctag-specification-vs"> </a><ul><li>Include all codes defined in <a href="CodeSystem-tag-specification-cs.html"><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs</code></a><span title="Version is explicitly stated to be 0.1.0"> version &#x1F4CD;0.1.0</span></li></ul></div>
+  </text>
+  <url value="https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/tag-specification-vs"/>
+  <version value="0.1.0"/>
+  <name value="TagSpecificationVS"/>
+  <title value="Tags des spécifications d'interopérabilité (ValueSet)"/>
+  <status value="draft"/>
+  <date value="2026-12-10T09:41:31+00:00"/>
+  <publisher value="Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"/>
+  <contact>
+    <name value="Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://esante.gouv.fr"/>
+    </telecom>
+  </contact>
+  <description value="Tags permettant de classer les spécifications d'interopérabilité : CI-SIS."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="FR"/>
+      <display value="France (la)"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs"/>
+      <version value="0.1.0"/>
+    </include>
+  </compose>
+</ValueSet>

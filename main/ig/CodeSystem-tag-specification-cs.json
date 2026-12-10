@@ -1,0 +1,38 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "tag-specification-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"fr\" lang=\"fr\"><hr/><p><b>French</b></p><hr/><p class=\"res-header-id\"><b>Narratif généré : CodeSystem tag-specification-cs</b></p><a name=\"tag-specification-cs\"> </a><a name=\"hctag-specification-cs\"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs</code> defines the following code:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Définition</b></td></tr><tr><td style=\"white-space:nowrap\">CI-SIS<a name=\"tag-specification-cs-CI-SIS\"> </a></td><td>Spécification du Cadre d'Interopérabilité des Systèmes d'Information de Santé</td></tr></table></div><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem tag-specification-cs</b></p><a name=\"en-tag-specification-cs\"> </a><a name=\"en-hctag-specification-cs\"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs</code> defines the following code:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">CI-SIS<a name=\"en-tag-specification-cs-CI-SIS\"> </a></td><td>Spécification du Cadre d'Interopérabilité des Systèmes d'Information de Santé</td></tr></table></div></div>"
+  },
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs",
+  "version" : "0.1.0",
+  "name" : "TagSpecificationCS",
+  "title" : "Tags des spécifications d'interopérabilité",
+  "status" : "draft",
+  "date" : "2026-12-10T09:41:31+00:00",
+  "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
+  "contact" : [{
+    "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://esante.gouv.fr"
+    }]
+  }],
+  "description" : "Tags permettant de classer les spécifications d'interopérabilité.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FR",
+      "display" : "France (la)"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 1,
+  "concept" : [{
+    "code" : "CI-SIS",
+    "display" : "CI-SIS",
+    "definition" : "Spécification du Cadre d'Interopérabilité des Systèmes d'Information de Santé"
+  }]
+}

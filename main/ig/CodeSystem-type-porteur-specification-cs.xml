@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="type-porteur-specification-cs"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="fr" lang="fr"><hr/><p><b>French</b></p><hr/><p class="res-header-id"><b>Narratif généré : CodeSystem type-porteur-specification-cs</b></p><a name="type-porteur-specification-cs"> </a><a name="hctype-porteur-specification-cs"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Affichage</b></td><td><b>Définition</b></td></tr><tr><td style="white-space:nowrap">Mainteneur<a name="type-porteur-specification-cs-Mainteneur"> </a></td><td>Mainteneur</td><td>Porteur chargé de la maintenance de la spécification</td></tr><tr><td style="white-space:nowrap">Auteur<a name="type-porteur-specification-cs-Auteur"> </a></td><td>Auteur</td><td>Porteur auteur de la spécification</td></tr><tr><td style="white-space:nowrap">PointDeContact<a name="type-porteur-specification-cs-PointDeContact"> </a></td><td>Point de contact</td><td>Porteur à contacter pour la spécification</td></tr></table></div><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: CodeSystem type-porteur-specification-cs</b></p><a name="en-type-porteur-specification-cs"> </a><a name="en-hctype-porteur-specification-cs"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">Mainteneur<a name="en-type-porteur-specification-cs-Mainteneur"> </a></td><td>Mainteneur</td><td>Porteur chargé de la maintenance de la spécification</td></tr><tr><td style="white-space:nowrap">Auteur<a name="en-type-porteur-specification-cs-Auteur"> </a></td><td>Auteur</td><td>Porteur auteur de la spécification</td></tr><tr><td style="white-space:nowrap">PointDeContact<a name="en-type-porteur-specification-cs-PointDeContact"> </a></td><td>Point de contact</td><td>Porteur à contacter pour la spécification</td></tr></table></div></div>
+  </text>
+  <url value="https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs"/>
+  <version value="0.1.0"/>
+  <name value="TypePorteurSpecificationCS"/>
+  <title value="Types de porteur des spécifications d'interopérabilité"/>
+  <status value="draft"/>
+  <date value="2026-12-10T09:41:31+00:00"/>
+  <publisher value="Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"/>
+  <contact>
+    <name value="Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://esante.gouv.fr"/>
+    </telecom>
+  </contact>
+  <description value="Rôles d'un porteur vis-à-vis d'une spécification d'interopérabilité."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="FR"/>
+      <display value="France (la)"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="3"/>
+  <concept>
+    <code value="Mainteneur"/>
+    <display value="Mainteneur"/>
+    <definition value="Porteur chargé de la maintenance de la spécification"/>
+  </concept>
+  <concept>
+    <code value="Auteur"/>
+    <display value="Auteur"/>
+    <definition value="Porteur auteur de la spécification"/>
+  </concept>
+  <concept>
+    <code value="PointDeContact"/>
+    <display value="Point de contact"/>
+    <definition value="Porteur à contacter pour la spécification"/>
+  </concept>
+</CodeSystem>

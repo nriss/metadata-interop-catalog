@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="tag-specification-cs"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: CodeSystem tag-specification-cs</b></p><a name="en-tag-specification-cs"> </a><a name="en-hctag-specification-cs"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs</code> defines the following code:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">CI-SIS<a name="en-tag-specification-cs-CI-SIS"> </a></td><td>Spécification du Cadre d'Interopérabilité des Systèmes d'Information de Santé</td></tr></table></div>
+  </text>
+  <url value="https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs"/>
+  <version value="0.1.0"/>
+  <name value="TagSpecificationCS"/>
+  <title value="Tags des spécifications d'interopérabilité"/>
+  <status value="draft"/>
+  <date value="2026-12-10T09:41:31+00:00"/>
+  <publisher value="Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"/>
+  <contact>
+    <name value="Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://esante.gouv.fr"/>
+    </telecom>
+  </contact>
+  <description value="Tags permettant de classer les spécifications d'interopérabilité."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="FR"/>
+      <display value="France (la)"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="1"/>
+  <concept>
+    <code value="CI-SIS"/>
+    <display value="CI-SIS"/>
+    <definition value="Spécification du Cadre d'Interopérabilité des Systèmes d'Information de Santé"/>
+  </concept>
+</CodeSystem>

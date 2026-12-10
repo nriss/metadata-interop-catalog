@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="categorie-specification-cs"/>
+  <language value="fr"/>
+  <text>
+    <status value="generated"/><div xml:lang="fr" lang="fr"><hr/><p><b>French</b></p><hr/><p class="res-header-id"><b>Narratif généré : CodeSystem categorie-specification-cs</b></p><a name="categorie-specification-cs"> </a><a name="hccategorie-specification-cs"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Affichage</b></td><td><b>Définition</b></td></tr><tr><td style="white-space:nowrap">ANEST<a name="categorie-specification-cs-ANEST"> </a></td><td>Anesthésie et réanimation</td><td>Spécifications relatives à l'anesthésie et à la réanimation</td></tr><tr><td style="white-space:nowrap">AVC<a name="categorie-specification-cs-AVC"> </a></td><td>Accident vasculaire cérébral</td><td>Spécifications relatives à l'accident vasculaire cérébral</td></tr><tr><td style="white-space:nowrap">BIO<a name="categorie-specification-cs-BIO"> </a></td><td>Biologie</td><td>Spécifications relatives à la biologie</td></tr><tr><td style="white-space:nowrap">CANCER<a name="categorie-specification-cs-CANCER"> </a></td><td>Cancer</td><td>Spécifications relatives au cancer</td></tr><tr><td style="white-space:nowrap">CARD<a name="categorie-specification-cs-CARD"> </a></td><td>Cardiologie</td><td>Spécifications relatives à la cardiologie</td></tr><tr><td style="white-space:nowrap">CSE<a name="categorie-specification-cs-CSE"> </a></td><td>Carnet de santé de l'enfant</td><td>Spécifications relatives au carnet de santé de l'enfant</td></tr><tr><td style="white-space:nowrap">DISP<a name="categorie-specification-cs-DISP"> </a></td><td>Dispensation</td><td>Spécifications relatives à la dispensation</td></tr><tr><td style="white-space:nowrap">HOP<a name="categorie-specification-cs-HOP"> </a></td><td>Hôpital</td><td>Spécifications relatives au secteur hospitalier</td></tr><tr><td style="white-space:nowrap">IMG<a name="categorie-specification-cs-IMG"> </a></td><td>Imagerie</td><td>Spécifications relatives à l'imagerie</td></tr><tr><td style="white-space:nowrap">MS<a name="categorie-specification-cs-MS"> </a></td><td>Médico-social</td><td>Spécifications relatives au secteur médico-social</td></tr><tr><td style="white-space:nowrap">OBP<a name="categorie-specification-cs-OBP"> </a></td><td>Obstétrique et périnatalité</td><td>Spécifications relatives à l'obstétrique et à la périnatalité</td></tr><tr><td style="white-space:nowrap">OPH<a name="categorie-specification-cs-OPH"> </a></td><td>Ophtalmologie</td><td>Spécifications relatives à l'ophtalmologie</td></tr><tr><td style="white-space:nowrap">PROJ<a name="categorie-specification-cs-PROJ"> </a></td><td>Projet</td><td>Spécification d'interopérabilité dédiée à un projet (ex : Annuaire, ROR, SAS, ...)</td></tr><tr><td style="white-space:nowrap">REF<a name="categorie-specification-cs-REF"> </a></td><td>Spécification de Référence</td><td>Spécification de référence, sur laquelle s'appuient d'autres spécifications</td></tr><tr><td style="white-space:nowrap">REMB<a name="categorie-specification-cs-REMB"> </a></td><td>Historique de remboursement</td><td>Spécifications relatives à l'historique de remboursement (ex : CNAM)</td></tr><tr><td style="white-space:nowrap">TLM<a name="categorie-specification-cs-TLM"> </a></td><td>Télémédecine</td><td>Spécifications relatives à la télémédecine</td></tr><tr><td style="white-space:nowrap">VAC<a name="categorie-specification-cs-VAC"> </a></td><td>Vaccination</td><td>Spécifications relatives à la vaccination</td></tr></table></div>
+  </text>
+  <url value="https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs"/>
+  <version value="0.1.0"/>
+  <name value="CategorieSpecificationCS"/>
+  <title value="Catégories des spécifications d'interopérabilité"/>
+  <status value="draft"/>
+  <date value="2026-12-10T09:41:31+00:00"/>
+  <publisher value="Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"/>
+  <contact>
+    <name value="Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://esante.gouv.fr"/>
+    </telecom>
+  </contact>
+  <description value="Catégories permettant de classer les spécifications d'interopérabilité.&#xA;&#xA;Règles d'utilisation :&#xA;&#xA;* une catégorie correspond à un domaine métier ou thématique (spécialité médicale, secteur, processus), et non à un standard (FHIR, CDA, …) ni à un domaine HL7 ou IHE, qui sont portés par d'autres métadonnées ;&#xA;* une spécification peut porter plusieurs catégories (`categorie` 0..*) ;&#xA;* le binding de `categorie` est extensible : une spécification dont le domaine n'est pas couvert peut ne pas avoir de catégorie, ou utiliser un code hors du ValueSet ;&#xA;* la catégorie `PROJ` est réservée aux spécifications dédiées à un projet (ex : Annuaire, ROR, SAS) ;&#xA;* le code est en majuscules, sans accent, et son libellé est celui affiché dans la page web générée."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="FR"/>
+      <display value="France (la)"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="17"/>
+  <concept>
+    <code value="ANEST"/>
+    <display value="Anesthésie et réanimation"/>
+    <definition value="Spécifications relatives à l'anesthésie et à la réanimation"/>
+  </concept>
+  <concept>
+    <code value="AVC"/>
+    <display value="Accident vasculaire cérébral"/>
+    <definition value="Spécifications relatives à l'accident vasculaire cérébral"/>
+  </concept>
+  <concept>
+    <code value="BIO"/>
+    <display value="Biologie"/>
+    <definition value="Spécifications relatives à la biologie"/>
+  </concept>
+  <concept>
+    <code value="CANCER"/>
+    <display value="Cancer"/>
+    <definition value="Spécifications relatives au cancer"/>
+  </concept>
+  <concept>
+    <code value="CARD"/>
+    <display value="Cardiologie"/>
+    <definition value="Spécifications relatives à la cardiologie"/>
+  </concept>
+  <concept>
+    <code value="CSE"/>
+    <display value="Carnet de santé de l'enfant"/>
+    <definition value="Spécifications relatives au carnet de santé de l'enfant"/>
+  </concept>
+  <concept>
+    <code value="DISP"/>
+    <display value="Dispensation"/>
+    <definition value="Spécifications relatives à la dispensation"/>
+  </concept>
+  <concept>
+    <code value="HOP"/>
+    <display value="Hôpital"/>
+    <definition value="Spécifications relatives au secteur hospitalier"/>
+  </concept>
+  <concept>
+    <code value="IMG"/>
+    <display value="Imagerie"/>
+    <definition value="Spécifications relatives à l'imagerie"/>
+  </concept>
+  <concept>
+    <code value="MS"/>
+    <display value="Médico-social"/>
+    <definition value="Spécifications relatives au secteur médico-social"/>
+  </concept>
+  <concept>
+    <code value="OBP"/>
+    <display value="Obstétrique et périnatalité"/>
+    <definition value="Spécifications relatives à l'obstétrique et à la périnatalité"/>
+  </concept>
+  <concept>
+    <code value="OPH"/>
+    <display value="Ophtalmologie"/>
+    <definition value="Spécifications relatives à l'ophtalmologie"/>
+  </concept>
+  <concept>
+    <code value="PROJ"/>
+    <display value="Projet"/>
+    <definition value="Spécification d'interopérabilité dédiée à un projet (ex : Annuaire, ROR, SAS, ...)"/>
+  </concept>
+  <concept>
+    <code value="REF"/>
+    <display value="Spécification de Référence"/>
+    <definition value="Spécification de référence, sur laquelle s'appuient d'autres spécifications"/>
+  </concept>
+  <concept>
+    <code value="REMB"/>
+    <display value="Historique de remboursement"/>
+    <definition value="Spécifications relatives à l'historique de remboursement (ex : CNAM)"/>
+  </concept>
+  <concept>
+    <code value="TLM"/>
+    <display value="Télémédecine"/>
+    <definition value="Spécifications relatives à la télémédecine"/>
+  </concept>
+  <concept>
+    <code value="VAC"/>
+    <display value="Vaccination"/>
+    <definition value="Spécifications relatives à la vaccination"/>
+  </concept>
+</CodeSystem>

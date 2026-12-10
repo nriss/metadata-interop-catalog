@@ -1,0 +1,49 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "standard-specification-cs",
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem standard-specification-cs</b></p><a name=\"en-standard-specification-cs\"> </a><a name=\"en-hcstandard-specification-cs\"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">FHIR<a name=\"en-standard-specification-cs-FHIR\"> </a></td><td>Spécification basée sur le standard HL7 FHIR</td></tr><tr><td style=\"white-space:nowrap\">CDA<a name=\"en-standard-specification-cs-CDA\"> </a></td><td>Spécification basée sur le standard HL7 CDA</td></tr><tr><td style=\"white-space:nowrap\">HL7v2<a name=\"en-standard-specification-cs-HL7v2\"> </a></td><td>Spécification basée sur le standard HL7 v2</td></tr></table></div>"
+  },
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs",
+  "version" : "0.1.0",
+  "name" : "StandardSpecificationCS",
+  "title" : "Standards des spécifications d'interopérabilité",
+  "status" : "draft",
+  "date" : "2026-12-10T09:41:31+00:00",
+  "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
+  "contact" : [{
+    "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://esante.gouv.fr"
+    }]
+  }],
+  "description" : "Standards utilisés par les spécifications d'interopérabilité.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FR",
+      "display" : "France (la)"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 3,
+  "concept" : [{
+    "code" : "FHIR",
+    "display" : "FHIR",
+    "definition" : "Spécification basée sur le standard HL7 FHIR"
+  },
+  {
+    "code" : "CDA",
+    "display" : "CDA",
+    "definition" : "Spécification basée sur le standard HL7 CDA"
+  },
+  {
+    "code" : "HL7v2",
+    "display" : "HL7v2",
+    "definition" : "Spécification basée sur le standard HL7 v2"
+  }]
+}

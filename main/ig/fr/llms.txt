@@ -1,0 +1,47 @@
+# ans.fhir.fr.metadata-interop-catalog#0.1.0: Catalogue de métadonnées d'interopérabilité(fr)
+
+## Pages
+
+* [Accueil](index.md)
+* [Historique des versions](change-log.md)
+* [Flux de consommation](spec-technique-flux-consommation.md)
+* [Vue d'ensemble](spec-technique-vue-ensemble.md)
+* [Flux d'alimentation](spec-technique-flux-alimentation.md)
+* [Introduction](spec-technique-intro.md)
+* [Informations sur la traduction](translationinfo.md)
+* [Alimentation](spec-fonctionnelle-alimentation.md)
+* [Spécifications non IG](specs-non-ig.md)
+* [Résumé des artefacts](artifacts.md)
+* [Vue d'ensemble](spec-fonctionnelle-intro.md)
+
+## Resources
+
+### CodeSystems
+
+* [Catégories des spécifications d'interopérabilité](CodeSystem-categorie-specification-cs.md)
+* [Domaines HL7 et IHE des spécifications d'interopérabilité](CodeSystem-domaine-specification-cs.md)
+* [Standards des spécifications d'interopérabilité](CodeSystem-standard-specification-cs.md)
+* [Tags des spécifications d'interopérabilité](CodeSystem-tag-specification-cs.md)
+* [Types de porteur des spécifications d'interopérabilité](CodeSystem-type-porteur-specification-cs.md)
+
+### ValueSets
+
+* [Catégories des spécifications d'interopérabilité (ValueSet)](ValueSet-categorie-specification-vs.md)
+* [Domaines HL7 et IHE des spécifications d'interopérabilité (ValueSet)](ValueSet-domaine-specification-vs.md)
+* [Standards des spécifications d'interopérabilité (ValueSet)](ValueSet-standard-specification-vs.md)
+* [Tags des spécifications d'interopérabilité (ValueSet)](ValueSet-tag-specification-vs.md)
+* [Types de porteur des spécifications d'interopérabilité (ValueSet)](ValueSet-type-porteur-specification-vs.md)
+
+### Logicals
+
+* [Liste des métadonnées de spécifications d'interopérabilité](StructureDefinition-specification-metadata-list.md)
+* [Métadonnées d'une spécification d'interopérabilité](StructureDefinition-specification-metadata.md)
+
+### ImplementationGuides
+
+* [Catalogue de métadonnées d'interopérabilité](ImplementationGuide-ans.fhir.fr.metadata-interop-catalog.md)
+
+### Examples
+
+* [SpecificationMetadataList-fhir (Binary)](Binary-SpecificationMetadataList-fhir.md)
+* [SpecificationMetadataList-non-ig (Binary)](Binary-SpecificationMetadataList-non-ig.md)

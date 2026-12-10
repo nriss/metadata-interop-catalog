@@ -1,0 +1,97 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "domaine-specification-cs"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"fr\" lang=\"fr\"><hr/><p><b>French</b></p><hr/><p class=\"res-header-id\"><b>Narratif généré : CodeSystem domaine-specification-cs</b></p><a name=\"domaine-specification-cs\"> </a><a name=\"hcdomaine-specification-cs\"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage</b></td><td><b>Définition</b></td></tr><tr><td style=\"white-space:nowrap\">ITInfrastructure<a name=\"domaine-specification-cs-ITInfrastructure\"> </a></td><td>IT Infrastructure</td><td>Domaine IHE IT Infrastructure</td></tr><tr><td style=\"white-space:nowrap\">PatientCareCoordination<a name=\"domaine-specification-cs-PatientCareCoordination\"> </a></td><td>Patient Care Coordination</td><td>Domaine IHE Patient Care Coordination</td></tr><tr><td style=\"white-space:nowrap\">PathologyLaboratoryMedicine<a name=\"domaine-specification-cs-PathologyLaboratoryMedicine\"> </a></td><td>Pathology and Laboratory Medicine</td><td>Domaine IHE Pathology and Laboratory Medicine</td></tr><tr><td style=\"white-space:nowrap\">Pharmacy<a name=\"domaine-specification-cs-Pharmacy\"> </a></td><td>Pharmacy</td><td>Domaine IHE Pharmacy</td></tr><tr><td style=\"white-space:nowrap\">Radiology<a name=\"domaine-specification-cs-Radiology\"> </a></td><td>Radiology</td><td>Domaine IHE Radiology</td></tr><tr><td style=\"white-space:nowrap\">EyeCare<a name=\"domaine-specification-cs-EyeCare\"> </a></td><td>Eye Care</td><td>Domaine IHE Eye Care</td></tr><tr><td style=\"white-space:nowrap\">QualityResearchPublicHealth<a name=\"domaine-specification-cs-QualityResearchPublicHealth\"> </a></td><td>Quality, Research and Public Health</td><td>Domaine IHE Quality, Research and Public Health</td></tr><tr><td style=\"white-space:nowrap\">Devices<a name=\"domaine-specification-cs-Devices\"> </a></td><td>Devices</td><td>Domaine IHE Devices</td></tr><tr><td style=\"white-space:nowrap\">ArdenSyntax<a name=\"domaine-specification-cs-ArdenSyntax\"> </a></td><td>HL7. The Arden Syntax for Medical Logic Systems</td><td>Domaine HL7 Arden Syntax for Medical Logic Systems</td></tr></table></div><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem domaine-specification-cs</b></p><a name=\"en-domaine-specification-cs\"> </a><a name=\"en-hcdomaine-specification-cs\"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">ITInfrastructure<a name=\"en-domaine-specification-cs-ITInfrastructure\"> </a></td><td>IT Infrastructure</td><td>Domaine IHE IT Infrastructure</td></tr><tr><td style=\"white-space:nowrap\">PatientCareCoordination<a name=\"en-domaine-specification-cs-PatientCareCoordination\"> </a></td><td>Patient Care Coordination</td><td>Domaine IHE Patient Care Coordination</td></tr><tr><td style=\"white-space:nowrap\">PathologyLaboratoryMedicine<a name=\"en-domaine-specification-cs-PathologyLaboratoryMedicine\"> </a></td><td>Pathology and Laboratory Medicine</td><td>Domaine IHE Pathology and Laboratory Medicine</td></tr><tr><td style=\"white-space:nowrap\">Pharmacy<a name=\"en-domaine-specification-cs-Pharmacy\"> </a></td><td>Pharmacy</td><td>Domaine IHE Pharmacy</td></tr><tr><td style=\"white-space:nowrap\">Radiology<a name=\"en-domaine-specification-cs-Radiology\"> </a></td><td>Radiology</td><td>Domaine IHE Radiology</td></tr><tr><td style=\"white-space:nowrap\">EyeCare<a name=\"en-domaine-specification-cs-EyeCare\"> </a></td><td>Eye Care</td><td>Domaine IHE Eye Care</td></tr><tr><td style=\"white-space:nowrap\">QualityResearchPublicHealth<a name=\"en-domaine-specification-cs-QualityResearchPublicHealth\"> </a></td><td>Quality, Research and Public Health</td><td>Domaine IHE Quality, Research and Public Health</td></tr><tr><td style=\"white-space:nowrap\">Devices<a name=\"en-domaine-specification-cs-Devices\"> </a></td><td>Devices</td><td>Domaine IHE Devices</td></tr><tr><td style=\"white-space:nowrap\">ArdenSyntax<a name=\"en-domaine-specification-cs-ArdenSyntax\"> </a></td><td>HL7. The Arden Syntax for Medical Logic Systems</td><td>Domaine HL7 Arden Syntax for Medical Logic Systems</td></tr></table></div></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "DomaineSpecificationCS"] ;
+  fhir:CodeSystem.title [ fhir:value "Domaines HL7 et IHE des spécifications d'interopérabilité"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-10T09:41:31+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://esante.gouv.fr" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Domaines HL7 et IHE auxquels se rattachent les spécifications d'interopérabilité."] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "FR" ] ;
+       fhir:Coding.display [ fhir:value "France (la)" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "9"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ITInfrastructure" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "IT Infrastructure" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Domaine IHE IT Infrastructure" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PatientCareCoordination" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Patient Care Coordination" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Domaine IHE Patient Care Coordination" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "PathologyLaboratoryMedicine" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pathology and Laboratory Medicine" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Domaine IHE Pathology and Laboratory Medicine" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Pharmacy" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Pharmacy" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Domaine IHE Pharmacy" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Radiology" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Radiology" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Domaine IHE Radiology" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "EyeCare" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Eye Care" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Domaine IHE Eye Care" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "QualityResearchPublicHealth" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Quality, Research and Public Health" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Domaine IHE Quality, Research and Public Health" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "Devices" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Devices" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Domaine IHE Devices" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "ArdenSyntax" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "HL7. The Arden Syntax for Medical Logic Systems" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Domaine HL7 Arden Syntax for Medical Logic Systems" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+
