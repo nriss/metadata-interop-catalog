@@ -19,7 +19,7 @@ Règles d'utilisation :
 * #CARD "Cardiologie" "Spécifications relatives à la cardiologie"
 * #CSE "Carnet de santé de l'enfant" "Spécifications relatives au carnet de santé de l'enfant"
 * #DISP "Dispensation" "Spécifications relatives à la dispensation"
-* #HOP "Hôpital" "Spécifications relatives au secteur hospitalier"
+* #DM "Dispositif médical" "Spécifications relatives aux dispositifs médicaux"
 * #IMG "Imagerie" "Spécifications relatives à l'imagerie"
 * #MS "Médico-social" "Spécifications relatives au secteur médico-social"
 * #OBP "Obstétrique et périnatalité" "Spécifications relatives à l'obstétrique et à la périnatalité"
