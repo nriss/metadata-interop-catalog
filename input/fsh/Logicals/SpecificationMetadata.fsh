@@ -33,7 +33,8 @@ Description: "Modèle logique des métadonnées d'une spécification d'interopé
 * porteur 1..* BackboneElement "Porteur(s) de la spécification (ex. ANS, InteropSanté, HL7 Europe) et leur rôle" "Organisations ou personnes responsables de la spécification (ANS, InteropSanté, HL7 Europe, …), avec leur rôle vis-à-vis de la spécification."
 * porteur ^comment = "Un même porteur peut cumuler plusieurs rôles (ex. à la fois auteur et mainteneur). Une spécification peut avoir plusieurs porteurs. Valeur par défaut : l'ANS, avec les rôles mainteneur, auteur et point de contact, sauf si un autre porteur est indiqué (ex. InteropSanté)."
   * name 1..1 string "Nom du porteur (ex. ANS, InteropSanté, HL7 Europe)" "Nom de l'organisation ou de la personne porteuse (ex. ANS, InteropSanté, HL7 Europe)."
-  * name ^comment = "Valeur par défaut : ANS."
+  * name ^defaultValueString = "ANS"
+  * name ^comment = "Valeur par défaut : ANS (defaultValue de la définition de l'élément)."
   * contact 0..1 string "Contact du porteur (e-mail ou lien vers une page de contact)" "Moyen de contacter le porteur : adresse e-mail ou lien vers une page de contact."
   * type 1..* code "Rôle(s) du porteur : mainteneur, auteur, point de contact" "Rôles du porteur vis-à-vis de la spécification : mainteneur, auteur, point de contact."
   * type from TypePorteurSpecificationVS (extensible)
