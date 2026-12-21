@@ -4,7 +4,7 @@ id: ans.fhir.fr.metadata-interop-catalog
 canonical: https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog # the last part of canonical and id must be the same
 name: MetadataInteropCatalog
 title: Catalogue de métadonnées d'interopérabilité
-description: Catalogue de métadonnées d'interopérabilité
+description: Modèle de métadonnées des spécifications d'interopérabilité publiées par l'ANS (FHIR, CDA, HL7v2) et script de génération du catalogue à partir des package-feed.xml
 publisher:
   name: Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris
   url: https://esante.gouv.fr
