@@ -63,9 +63,8 @@ pages:
 
 menu:
     Accueil: index.html
-    Spécification technique:
-        Script de génération: script.html
-        Alimentation des métadonnées: alimentation-metadonnees.html
+    Script de génération: script.html
+    Alimentation des métadonnées: alimentation-metadonnees.html
     Ressources de conformité: artifacts.html
     Historique: change-log.html
     Documentation: new-tab https://interop.esante.gouv.fr/ig/documentation/
