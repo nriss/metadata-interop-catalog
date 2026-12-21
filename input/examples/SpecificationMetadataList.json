@@ -1209,7 +1209,7 @@
       "dateDernierePublication": "2026-10-09",
       "identifiant": "ans.fhir.fr.mss",
       "version": "0.1.0",
-      "statutMaturite": "for implementation",
+      "statutMaturite": "for-implementation",
       "liens": {
         "historique": "https://interop.esante.gouv.fr/ig/fhir/mss/history.html",
         "ciBuild": "https://ansforge.github.io/interop-ig-fhir-api-messagerie-securisee-sante/main/ig",
@@ -1240,7 +1240,7 @@
       "dateDernierePublication": "2026-03-13",
       "identifiant": "ans.fhir.fr.nde",
       "version": "3.0.0",
-      "statutMaturite": "for implementation",
+      "statutMaturite": "for-implementation",
       "liens": {
         "historique": "https://interop.esante.gouv.fr/ig/fhir/nde/history.html",
         "ciBuild": "https://ansforge.github.io/interop-ig-fhir-notification-evenements/main/ig/",
@@ -1305,7 +1305,7 @@
       "dateDernierePublication": "2026-04-29",
       "identifiant": "ans.fhir.fr.ror",
       "version": "0.7.0",
-      "statutMaturite": "for implementation",
+      "statutMaturite": "for-implementation",
       "liens": {
         "historique": "https://interop.esante.gouv.fr/ig/fhir/ror/history.html",
         "ciBuild": "https://ansforge.github.io/IG-fhir-repertoire-offre-ressources-sante/ig/main",
@@ -1339,7 +1339,7 @@
       "dateDernierePublication": "2026-03-30",
       "identifiant": "ans.fhir.fr.ruim",
       "version": "0.0.1",
-      "statutMaturite": "for implementation",
+      "statutMaturite": "for-implementation",
       "liens": {
         "historique": "https://interop.esante.gouv.fr/ig/fhir/ruim/history.html",
         "ciBuild": "https://ansforge.github.io/interop-ig-fhir-referentiel-medicament/main/ig",
@@ -1370,7 +1370,7 @@
       "dateDernierePublication": "2025-11-24",
       "identifiant": "ans.fhir.fr.sas",
       "version": "1.2.0",
-      "statutMaturite": "for implementation",
+      "statutMaturite": "for-implementation",
       "liens": {
         "historique": "https://interop.esante.gouv.fr/ig/fhir/sas/history.html",
         "ciBuild": "https://ansforge.github.io/IG-fhir/service-acces-aux-soins/main/ig",
@@ -1469,7 +1469,7 @@
       "dateDernierePublication": "2026-03-13",
       "identifiant": "ans.fhir.fr.tde",
       "version": "2.0.0",
-      "statutMaturite": "for implementation",
+      "statutMaturite": "for-implementation",
       "liens": {
         "historique": "https://interop.esante.gouv.fr/ig/fhir/tde/history.html",
         "ciBuild": "https://ansforge.github.io/interop-ig-fhir-tracabilite-evenements/main/ig",
@@ -1571,7 +1571,7 @@
       "dateDernierePublication": "2025-06-30",
       "identifiant": "ans.fr.doctrine",
       "version": "0.1.0",
-      "statutMaturite": "for implementation",
+      "statutMaturite": "for-implementation",
       "liens": {
         "historique": "https://interop.esante.gouv.fr/ig/doctrine/history.html",
         "ciBuild": "https://ansforge.github.io/IG-doctrine-ci-sis/main/ig/",
@@ -1715,7 +1715,7 @@
       "dateDernierePublication": "2026-12-18",
       "identifiant": "ans.fr.pdlgc",
       "version": "0.1.0",
-      "statutMaturite": "for implementation",
+      "statutMaturite": "for-implementation",
       "liens": {
         "historique": "https://interop.esante.gouv.fr/ig/pdlgc/history.html",
         "ciBuild": "https://ansforge.github.io/IG-fhir-portabilite-lgc/main/ig",
@@ -1839,7 +1839,7 @@
       "dateDernierePublication": "2025-03-04",
       "identifiant": "ans.hl7v2.fr.trans-cda-mss",
       "version": "1.1.2",
-      "statutMaturite": "for implementation",
+      "statutMaturite": "for-implementation",
       "liens": {
         "historique": "https://interop.esante.gouv.fr/ig/hl7v2/trans-cda-mss/history.html",
         "ciBuild": "https://ansforge.github.io/IG-hl7v2-volet-trans-lps-doc-cda-courriel-mss/main/ig/",
@@ -1870,7 +1870,7 @@
       "dateDernierePublication": "2025-03-04",
       "identifiant": "ans.hl7v2.fr.trans-cda-r2",
       "version": "2.1.2",
-      "statutMaturite": "for implementation",
+      "statutMaturite": "for-implementation",
       "liens": {
         "historique": "https://interop.esante.gouv.fr/ig/hl7v2/trans-cda-r2/history.html",
         "ciBuild": "https://ansforge.github.io/IG-hl7v2-volet-transmission-document-cda-r2/main/ig/",

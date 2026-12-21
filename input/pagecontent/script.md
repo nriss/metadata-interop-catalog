@@ -64,7 +64,7 @@ Règle de saisie : une valeur n'est renseignée que lorsqu'elle est vraisemblabl
 | Champ | Format | Valeurs |
 | --- | --- | --- |
 | `titre`, `description`, `version`, `dateDernierePublication` | Texte (`AAAA-MM-JJ` pour la date) | Libre |
-| `statutMaturite` | Code | `draft`, `public-comment`, `for implementation`, `final-text`, `withdrawn`, `deprecated` ([jeu de valeurs](ValueSet-statut-maturite-specification-vs.html)) |
+| `statutMaturite` | Code | `draft`, `public-comment`, `for-implementation`, `final-text`, `withdrawn`, `deprecated` ([jeu de valeurs](ValueSet-statut-maturite-specification-vs.html)) |
 | `standard` | Liste de codes | `FHIR`, `CDA`, `HL7v2` ([jeu de valeurs](ValueSet-standard-specification-vs.html)) |
 | `tag` | Liste de codes | `CI-SIS` ([jeu de valeurs](ValueSet-tag-specification-vs.html)) |
 | `categorie` | Liste de codes | `ANEST`, `AVC`, `BIO`, `CANCER`, `CARD`, `CSE`, `DISP`, `DM`, `IMG`, `MS`, `OBP`, `OPH`, `PROJ`, `REF`, `REMB`, `TLM`, `VAC` ([jeu de valeurs](ValueSet-categorie-specification-vs.html)) |

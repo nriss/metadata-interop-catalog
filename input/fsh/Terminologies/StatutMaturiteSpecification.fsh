@@ -7,14 +7,14 @@ Correspondance avec le label de publication des IGs FHIR (`releaseLabel` de `sus
 
 * `draft` : ci-build ;
 * `public-comment` : ballot ;
-* `for implementation` : trial-use ;
+* `for-implementation` : trial-use ;
 * `final-text` : final-text (release) ;
 * `withdrawn` ou `deprecated` : retired / withdrawn.
 """
 * ^caseSensitive = true
-* #draft "Brouillon" "Spécification en cours d'élaboration"
-* #public-comment "Concertation publique" "Spécification soumise à concertation (ballot)"
-* #"for implementation" "Pour mise en œuvre" "Spécification stable, destinée à être mise en œuvre et à recueillir des retours"
+* #draft "Version de travail" "Spécification en cours d'élaboration"
+* #public-comment "En concertation" "Spécification soumise à concertation (ballot)"
+* #for-implementation "Pour implémentation" "Spécification stable, destinée à être mise en œuvre et à recueillir des retours"
 * #final-text "Texte final" "Spécification validée"
 * #withdrawn "Retirée" "Spécification retirée"
 * #deprecated "Obsolète" "Spécification dépréciée, remplacée ou à ne plus utiliser"
@@ -22,5 +22,5 @@ Correspondance avec le label de publication des IGs FHIR (`releaseLabel` de `sus
 ValueSet: StatutMaturiteSpecificationVS
 Id: statut-maturite-specification-vs
 Title: "Statuts de maturité des spécifications d'interopérabilité (ValueSet)"
-Description: "Statuts de maturité d'une spécification d'interopérabilité : brouillon, concertation publique, pour mise en œuvre, texte final, retirée, obsolète."
+Description: "Statuts de maturité d'une spécification d'interopérabilité : version de travail, en concertation, pour implémentation, texte final, retirée, obsolète, tels que définis dans le [cycle de vie des spécifications](https://interop.esante.gouv.fr/ig/doctrine/cycle-de-vie.html#cycle-de-vie-des-sp%C3%A9cifications)."
 * include codes from system StatutMaturiteSpecificationCS

@@ -16,7 +16,7 @@ Description: "Modèle logique des métadonnées d'une spécification d'interopé
 * version 1..1 string "Numéro de la dernière version publiée de la spécification (ex. 1.2.0 ; privilégier le semver)" "Numéro de la version la plus récente publiée de la spécification (ex. 1.2.0). Il est recommandé de privilégier le versionnement sémantique (semver : MAJEUR.MINEUR.CORRECTIF)."
 * version ^comment = "Seule la dernière version publiée est référencée. Les versions antérieures sont accessibles via le lien vers la page historique."
 * statutMaturite 1..1 code "Statut de maturité de la spécification (ex. draft, final-text)" "Niveau de maturité de la version publiée, selon le cycle de vie de la doctrine du CI-SIS : brouillon, concertation publique, pour mise en œuvre, texte final, retirée, obsolète."
-* statutMaturite ^comment = "Pour un IG FHIR, il se déduit du label de publication de la version (ci-build : draft, ballot : public-comment, trial-use : for implementation)."
+* statutMaturite ^comment = "Pour un IG FHIR, il se déduit du label de publication de la version (ci-build : draft, ballot : public-comment, trial-use : for-implementation)."
 * statutMaturite from StatutMaturiteSpecificationVS (required)
 * liens 1..1 BackboneElement "Liens vers les ressources associées : spécification, historique, ci-build, dépôt source" "Ensemble des liens vers les ressources associées à la spécification : spécification publiée, historique des versions, version ci-build et dépôt source."
   * historique 0..1 url "Lien vers la page historique des versions (ex. change-log de l'IG, page esante.gouv.fr du volet)" "Lien vers la page présentant l'historique des versions de la spécification et leurs évolutions (ex. change-log d'un IG, page dédiée du site esante.gouv.fr)."

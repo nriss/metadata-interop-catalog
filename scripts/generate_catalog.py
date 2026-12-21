@@ -37,7 +37,7 @@ SEMVER = re.compile(r"^(\d+)\.(\d+)(?:\.(\d+))?(?:-([0-9A-Za-z.-]+))?(?:\+.*)?$"
 STATUT_BY_PUBLICATION = {
     "ci-build": "draft", "draft": "draft", "qa-preview": "draft",
     "ballot": "public-comment",
-    "trial-use": "for implementation", "normative+trial-use": "for implementation",
+    "trial-use": "for-implementation", "normative+trial-use": "for-implementation",
     "release": "final-text", "update": "final-text", "final-text": "final-text",
     "withdrawn": "withdrawn", "retired": "withdrawn",
 }
