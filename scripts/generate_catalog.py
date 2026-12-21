@@ -37,7 +37,7 @@ STANDARD_BY_PREFIX = {"ans.fhir.fr.": "FHIR", "ans.cda.fr.": "CDA", "ans.hl7v2.f
 
 
 def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "metadata-builder-interop-catalog"})
+    req = urllib.request.Request(url, headers={"User-Agent": "metadata-interop-catalog"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read()
 

@@ -70,6 +70,8 @@ pages:
             title: Vue d'ensemble
         spec-technique-flux-alimentation.md:
             title: Flux d'alimentation
+        donnees-manquantes.md:
+            title: Données manquantes dans les package-feed
         spec-technique-flux-consommation.md:
             title: Flux de consommation
     change-log.md:
