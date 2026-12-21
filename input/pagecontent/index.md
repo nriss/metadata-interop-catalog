@@ -35,7 +35,7 @@ This Implementation Guide defines the metadata model of the interoperability spe
 
 Cet IG a pour but de préparer le remplacement de l'[espace de publication actuel](https://esante.gouv.fr/offres-services/ci-sis/espace-publication).
 
-L'objectif de ce travail est d'avoir une page similaire à celle ci-dessous ([Produits et services de l'ANS](https://esante.gouv.fr/produits-services)), avec des « cards » qui représentent chaque spécification d'interopérabilité. Ces cards sont générées automatiquement à partir d'un fichier de métadonnées qui compile toutes les spécifications existantes. Un modèle logique et des exemples ont été définis dans cet IG pour proposer le modèle de données de ces métadonnées. Le catalogue lui-même est généré automatiquement par un script, dont le code et les workflows sont dans le même dépôt que cet IG.
+L'objectif de ce travail est d'avoir une page similaire à celle ci-dessous ([Produits et services de l'ANS](https://esante.gouv.fr/produits-services)), avec des « cards » qui représentent chaque spécification d'interopérabilité. Ces cards sont générées automatiquement à partir d'un fichier de métadonnées qui compile toutes les spécifications existantes. Un modèle logique a été défini dans cet IG pour proposer le modèle de données de ces métadonnées. Le catalogue lui-même est généré automatiquement par un script, dont le code et les workflows sont dans le même dépôt que cet IG.
 
 <figure style="text-align: center; margin: 0 auto;">
     <img src="card.png" alt="Exemple de format cible : cards de présentation filtrables, issues de la page Produits et services de l'ANS" style="max-width: 100%;">
@@ -48,7 +48,6 @@ L'objectif de ce travail est d'avoir une page similaire à celle ci-dessous ([Pr
 | Élément | Contenu |
 | --- | --- |
 | [Modèles logiques](artifacts.html) | `SpecificationMetadata` (une spécification) et `SpecificationMetadataList` (la liste), avec leurs jeux de valeurs (standard, tag, catégorie, domaine, type de porteur) |
-| [Exemples](artifacts.html) | Listes de métadonnées construites à partir des flux (spécifications IG) et de l'Espace de publication du CI-SIS ([spécifications non IG](specs-non-ig.html)) |
 | [Script de génération du catalogue](script.html) | Fonctionnement du script qui produit `specifications.json`, liens vers le code et les workflows |
 | [Alimentation des métadonnées](alimentation-metadonnees.html) | Origine de chaque donnée du modèle, ce qui manque dans les flux et ce que le fichier de supplément apporte |
 | [Catalogue généré](https://github.com/nriss/metadata-interop-catalog/blob/catalog-data/specifications.json) | `specifications.json`, mis à jour chaque jour par le workflow sur la branche `catalog-data` |

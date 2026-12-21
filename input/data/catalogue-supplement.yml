@@ -175,8 +175,7 @@ specifications:
 # ---------------------------------------------------------------------------
 # Ajouts manuels : volets CDA du CI-SIS qui ne sont pas publiés au format IG (PDF sur esante.gouv.fr).
 # Absents des package-feed.xml : le script les ajoute au catalogue tels quels (voir apply_supplement).
-# Identifiant = code du volet (ex. CSE-CS24, AVC) ; sans code dans le titre, titre en majuscules (ex. MODELES-DE-CONTENUS-CDA),
-# comme dans l'exemple SpecificationMetadataList-non-ig du modèle.
+# Identifiant = code du volet (ex. CSE-CS24, AVC) ; sans code dans le titre, titre en majuscules (ex. MODELES-DE-CONTENUS-CDA).
 # Source : https://esante.gouv.fr/offres-services/ci-sis/espace-publication (page mise à jour le 17/12/2026).
 # Exclus : les IGs CDA déjà dans les flux (document-core, tddui), CANCER-CR-ACP (obsolète, sans version),
 # et les volets non CDA (Arden, KOS, XDS, FHIR, HL7v2, annexes, transport).
