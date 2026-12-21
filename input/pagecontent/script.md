@@ -48,6 +48,7 @@ ajouts:                                 # clé = identifiant choisi, pour une sp
     titre: "AVC - Accident vasculaire cérébral"
     description: "Volet AVC du CI-SIS"
     version: "2022.01"
+    statutMaturite: final-text
     dateDernierePublication: "2025-09-18"
     standard: [CDA]
     liens:
@@ -63,6 +64,7 @@ Règle de saisie : une valeur n'est renseignée que lorsqu'elle est vraisemblabl
 | Champ | Format | Valeurs |
 | --- | --- | --- |
 | `titre`, `description`, `version`, `dateDernierePublication` | Texte (`AAAA-MM-JJ` pour la date) | Libre |
+| `statutMaturite` | Code | `draft`, `public-comment`, `for-implementation`, `final-text`, `withdrawn`, `deprecated` ([jeu de valeurs](ValueSet-statut-maturite-specification-vs.html)) |
 | `standard` | Liste de codes | `FHIR`, `CDA`, `HL7v2` ([jeu de valeurs](ValueSet-standard-specification-vs.html)) |
 | `tag` | Liste de codes | `CI-SIS` ([jeu de valeurs](ValueSet-tag-specification-vs.html)) |
 | `categorie` | Liste de codes | `ANEST`, `AVC`, `BIO`, `CANCER`, `CARD`, `CSE`, `DISP`, `DM`, `IMG`, `MS`, `OBP`, `OPH`, `PROJ`, `REF`, `REMB`, `TLM`, `VAC` ([jeu de valeurs](ValueSet-categorie-specification-vs.html)) |
@@ -78,7 +80,7 @@ Les bindings du modèle sont extensibles : un code hors de ces listes reste poss
 | Je veux… | Je fais… |
 | --- | --- |
 | Compléter ou corriger une spécification qui a un flux | Ajouter (ou compléter) son entrée dans `specifications`, avec son identifiant de package ; seules les valeurs non vides remplacent les valeurs automatiques |
-| Ajouter une spécification sans flux (PDF, IG hors `interop.esante.gouv.fr`) | Ajouter une entrée dans `ajouts` avec les champs obligatoires `titre`, `description`, `version`, `dateDernierePublication` et `liens.specification` |
+| Ajouter une spécification sans flux (PDF, IG hors `interop.esante.gouv.fr`) | Ajouter une entrée dans `ajouts` avec les champs obligatoires `titre`, `description`, `version`, `statutMaturite`, `dateDernierePublication` et `liens.specification` |
 | Retirer un ajout quand la spécification passe au format IG | Supprimer son entrée dans `ajouts` : sinon, le script s'arrête en erreur si le même identifiant existe dans un flux |
 | Masquer un package qui n'est pas une spécification | Mettre `masque: true` dans son entrée `specifications` |
 | Changer le porteur ou son contact | Pour une spécification : champ `porteur`. Pour toutes : `defauts.porteur` (ne s'applique qu'aux porteurs de même nom sans rôle ou sans contact, et aux spécifications sans porteur) |
@@ -91,7 +93,7 @@ Après la modification, le workflow « Génération du catalogue » se déclench
 | Section | Règle |
 | --- | --- |
 | `specifications` | La clé est l'identifiant de package. Une valeur **non vide** du supplément remplace la valeur automatique ; une valeur vide ne change rien. `liens` est fusionné clé par clé. Champs acceptés : `titre`, `description`, `dateDernierePublication`, `version`, `liens`, `standard`, `tag`, `categorie`, `domaine`, `porteur`, `masque` |
-| `ajouts` | Ajoute une spécification absente des flux (ex. volets CDA publiés en PDF). Champs obligatoires : `titre`, `description`, `version`, `dateDernierePublication` et `liens.specification` |
+| `ajouts` | Ajoute une spécification absente des flux (ex. volets CDA publiés en PDF). Champs obligatoires : `titre`, `description`, `version`, `statutMaturite`, `dateDernierePublication` et `liens.specification` |
 | `defauts.porteur` | Porteur appliqué à toutes les spécifications, y compris les ajouts. Un porteur de même nom sans rôle reçoit les rôles par défaut (son contact est conservé s'il existe) ; une spécification sans aucun porteur reçoit le porteur par défaut. Les valeurs saisies explicitement priment |
 
 Les éléments absents des flux et du supplément sont **omis** du JSON : le JSON FHIR n'admet ni `null` ni tableau vide.
