@@ -51,4 +51,4 @@ Les éléments absents de toutes les sources sont **omis** du JSON (pas de `null
 
 Le workflow valide `specifications.json` avec le [validateur FHIR](https://github.com/hapifhir/org.hl7.fhir.core) contre le modèle logique `SpecificationMetadataList` de cet IG (voir [Script de génération](script.html)). L'étape est **bloquante** : à la moindre erreur de validation, le workflow échoue et le fichier n'est pas publié.
 
-Au 21/12/2026, le fichier généré (62 spécifications) est conforme au modèle logique : le validateur ne signale aucune erreur. C'est le porteur par défaut (ANS : mainteneur, auteur, point de contact) qui satisfait `porteur.type` (1..*) ; il reste à confirmer pour chaque spécification.
+Au 21/12/2026, le fichier généré (63 spécifications) est conforme au modèle logique : le validateur ne signale aucune erreur. C'est le porteur par défaut (ANS : mainteneur, auteur, point de contact) qui satisfait `porteur.type` (1..*) ; il reste à confirmer pour chaque spécification.

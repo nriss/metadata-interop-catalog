@@ -1,4 +1,4 @@
-[![Workflow Init](https://github.com/nriss/metadata-interop-catalog/actions/workflows/fhir-workflows.yml/badge.svg)](https://github.com/nriss/metadata-interop-catalog/actions/workflows/fhir-workflows.yml)
+[![Workflow CI-build](https://github.com/nriss/metadata-interop-catalog/actions/workflows/fhir-workflows.yml/badge.svg)](https://github.com/nriss/metadata-interop-catalog/actions/workflows/fhir-workflows.yml)
 
 # metadata-interop-catalog
 
@@ -23,9 +23,7 @@ Le contenu de l'IG est constitué de deux modèles logiques :
 * `SpecificationMetadata` : métadonnées d'une spécification d'interopérabilité ;
 * `SpecificationMetadataList` : liste de `SpecificationMetadata`.
 
-Un exemple de liste, construit à partir de [https://interop.esante.gouv.fr/ig/fhir/package-feed.xml](https://interop.esante.gouv.fr/ig/fhir/package-feed.xml), est fourni dans `input/examples/SpecificationMetadataList-fhir.json` et déclaré dans `sushi-config.yaml`.
-
-Les sources d'informations actuelles sont les flux `package-feed.xml` de `interop.esante.gouv.fr` (racine, `/ig`, `/ig/fhir`, `/ig/cda` et `/ig/HL7v2`). Le CDA n'a pas encore de flux pour ses spécifications existantes, uniquement publiées en PDF sur l'[Espace de publication du CI-SIS](https://esante.gouv.fr/offres-services/ci-sis/espace-publication). Le détail est dans la page d'accueil de l'IG (`input/pagecontent/index.md`).
+Les sources d'informations actuelles sont les flux `package-feed.xml` de `interop.esante.gouv.fr` (racine, `/ig`, `/ig/fhir`, `/ig/cda` et `/ig/hl7v2`). Le CDA n'a pas encore de flux pour ses spécifications existantes, uniquement publiées en PDF sur l'[Espace de publication du CI-SIS](https://esante.gouv.fr/offres-services/ci-sis/espace-publication). Le détail est dans la page d'accueil de l'IG (`input/pagecontent/index.md`).
 
 # CI/CD
 
@@ -34,6 +32,7 @@ Les workflows associés à ce repository (`.github/workflows`) permettent :
 * D'exécuter SUSHI pour vérifier la grammaire
 * De faire les tests avec le validator_cli
 * De publier les pages : https://nriss.github.io/metadata-interop-catalog/main/ig
+* De générer chaque jour le catalogue `specifications.json`, de le valider avec le validateur FHIR et de le publier sur la branche `catalog-data` (`generate-catalog.yml`)
 
 # Notes
 

@@ -1,9 +1,9 @@
-### version xxx
+### Version en cours de développement (0.1.0)
 
-**Release xxx de l'Implementation Guide FHIR xxx.**
+URL : <https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog>
 
-URL : <https://interop.esante.gouv.fr/ig/fhir/xxx>
+Aucune release n'a encore été publiée. Modifications apportées depuis le début du projet :
 
-[Modifications apportées dans cette release](https://github.com/ansforge/xxx/milestone/10?closed=1) :
-
-* [narratif] modification xxx [numéro d'issue](https://github.com/ansforge/xxx/issues/numéro d'issue)
+* Renommer le libellé de l'élément historique du modèle logique [#1](https://github.com/nriss/metadata-interop-catalog/pull/1)
+* Catégories : supprimer HOP, ajouter DM (dispositif médical) [#2](https://github.com/nriss/metadata-interop-catalog/pull/2)
+* Fusion du générateur de catalogue (metadata-builder-interop-catalog) dans l'IG [#4](https://github.com/nriss/metadata-interop-catalog/pull/4)

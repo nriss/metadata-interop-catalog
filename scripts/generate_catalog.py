@@ -249,7 +249,7 @@ def apply_supplement(catalog, path):
             if key not in SUPPLEMENT_FIELDS:
                 print(f"AVERTISSEMENT: supplément : champ inconnu {key} pour {ident}", file=sys.stderr)
             elif key == "liens":
-                spec["liens"].update({k: v for k, v in value.items() if not is_empty(v)})
+                spec["liens"].update({k: v for k, v in (value or {}).items() if not is_empty(v)})
             elif not is_empty(value):
                 spec[key] = value
     print(f"Supplément appliqué : {len(supplement)} entrées ({path})", file=sys.stderr)
@@ -306,7 +306,7 @@ def apply_ajouts(catalog, by_id, ajouts):
             if key not in SUPPLEMENT_FIELDS:
                 print(f"AVERTISSEMENT: ajout : champ inconnu {key} pour {ident}", file=sys.stderr)
             elif key == "liens":
-                spec["liens"].update(value)
+                spec["liens"].update(value or {})
             else:
                 spec[key] = value
         catalog["specifications"].append(spec)
