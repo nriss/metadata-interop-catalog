@@ -53,7 +53,7 @@ Les métadonnées des spécifications d'interopérabilité sont actuellement iss
 * [https://interop.esante.gouv.fr/ig/cda/package-feed.xml](https://interop.esante.gouv.fr/ig/cda/package-feed.xml)
 * [https://interop.esante.gouv.fr/ig/hl7v2/package-feed.xml](https://interop.esante.gouv.fr/ig/hl7v2/package-feed.xml)
 
-Ces URL sont listées dans la section `flux` du fichier de supplément [`catalogue-supplement.yml`](https://github.com/nriss/metadata-interop-catalog/blob/main/input/data/catalogue-supplement.yml), lu par le script de génération du catalogue (voir [Flux d'alimentation](spec-technique-flux-alimentation.html)).
+Ces URL sont listées dans la section `flux` du fichier de supplément [`catalogue-supplement.yml`](https://github.com/nriss/metadata-interop-catalog/blob/main/input/data/catalogue-supplement.yml), lu par le script de génération du catalogue (voir [Script de génération du catalogue](script.html)).
 
 #### Schéma d'alimentation
 

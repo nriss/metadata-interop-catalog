@@ -7,7 +7,7 @@ Implementation Guide (IG) qui spécifie les métadonnées associées à une spé
 # Contenu du dépôt
 
 * L'IG (`input/`, `sushi-config.yaml`) : modèles logiques `SpecificationMetadata` et `SpecificationMetadataList`.
-* Le générateur du catalogue (`scripts/generate_catalog.py`) et son fichier de supplément (`input/data/catalogue-supplement.yml`) : génèrent `specifications.json` à partir des `package-feed.xml` de `interop.esante.gouv.fr`. Le workflow `.github/workflows/generate-catalog.yml` le publie sur la branche `catalog-data`. Voir la page « Flux d'alimentation » de l'IG.
+* Le générateur du catalogue (`scripts/generate_catalog.py`) et son fichier de supplément (`input/data/catalogue-supplement.yml`) : génèrent `specifications.json` à partir des `package-feed.xml` de `interop.esante.gouv.fr`. Le workflow `.github/workflows/generate-catalog.yml` le publie sur la branche `catalog-data`. Voir les pages « Script de génération du catalogue » et « Alimentation des métadonnées » de l'IG.
 
 Ce dépôt reprend celui de `nriss/metadata-builder-interop-catalog` (historique conservé).
 
