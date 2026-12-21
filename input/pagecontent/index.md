@@ -35,13 +35,23 @@
 
 Cet IG a pour but de préparer le remplacement de l'[espace de publication actuel](https://esante.gouv.fr/offres-services/ci-sis/espace-publication).
 
-L'objectif de ce travail est d'avoir une page similaire à celle ci-dessous ([Produits et services de l'ANS](https://esante.gouv.fr/produits-services)), avec des « cards » qui représentent chaque spécification d'interopérabilité. Ces cards sont générées automatiquement à partir d'un fichier de métadonnées qui compile toutes les spécifications existantes. Un modèle logique et un exemple ont été définis dans cet IG pour proposer le modèle de données de ces métadonnées.
+L'objectif de ce travail est d'avoir une page similaire à celle ci-dessous ([Produits et services de l'ANS](https://esante.gouv.fr/produits-services)), avec des « cards » qui représentent chaque spécification d'interopérabilité. Ces cards sont générées automatiquement à partir d'un fichier de métadonnées qui compile toutes les spécifications existantes. Un modèle logique et des exemples ont été définis dans cet IG pour proposer le modèle de données de ces métadonnées. Le catalogue lui-même est généré automatiquement par un script, dont le code et les workflows sont dans le même dépôt que cet IG.
 
 <figure style="text-align: center; margin: 0 auto;">
     <img src="card.png" alt="Exemple de format cible : cards de présentation filtrables, issues de la page Produits et services de l'ANS" style="max-width: 100%;">
     <figcaption style="text-align: center;">Exemple de format cible : des « cards » filtrables (source : <a href="https://esante.gouv.fr/produits-services">esante.gouv.fr/produits-services</a>)</figcaption>
 </figure>
 <br clear="all"/>
+
+### Contenu de cet IG
+
+| Élément | Contenu |
+| --- | --- |
+| [Modèles logiques](artifacts.html) | `SpecificationMetadata` (une spécification) et `SpecificationMetadataList` (la liste), avec leurs jeux de valeurs (standard, tag, catégorie, domaine, type de porteur) |
+| [Exemples](artifacts.html) | Listes de métadonnées construites à partir des flux (spécifications IG) et de l'Espace de publication du CI-SIS ([spécifications non IG](specs-non-ig.html)) |
+| [Script de génération du catalogue](script.html) | Fonctionnement du script qui produit `specifications.json`, liens vers le code et les workflows |
+| [Alimentation des métadonnées](alimentation-metadonnees.html) | Origine de chaque donnée du modèle, ce qui manque dans les flux et ce que le fichier de supplément apporte |
+| [Catalogue généré](https://github.com/nriss/metadata-interop-catalog/blob/catalog-data/specifications.json) | `specifications.json`, mis à jour chaque jour par le workflow sur la branche `catalog-data` |
 
 ### Sources d'informations actuelles
 
@@ -53,11 +63,11 @@ Les métadonnées des spécifications d'interopérabilité sont actuellement iss
 * [https://interop.esante.gouv.fr/ig/cda/package-feed.xml](https://interop.esante.gouv.fr/ig/cda/package-feed.xml)
 * [https://interop.esante.gouv.fr/ig/hl7v2/package-feed.xml](https://interop.esante.gouv.fr/ig/hl7v2/package-feed.xml)
 
-Ces URL sont listées dans la section `flux` du fichier de supplément [`catalogue-supplement.yml`](https://github.com/nriss/metadata-interop-catalog/blob/main/input/data/catalogue-supplement.yml), lu par le script de génération du catalogue (voir [Script de génération du catalogue](script.html)).
+Ces URL sont listées dans la section `flux` du fichier de supplément [`catalogue-supplement.yml`](https://github.com/nriss/metadata-interop-catalog/blob/main/input/data/catalogue-supplement.yml), lu par le script de génération du catalogue (voir [Script de génération du catalogue](script.html)). Les flux ne contiennent qu'une partie des informations du modèle : le détail de ce qu'ils fournissent et de ce qui manque est sur la page [Alimentation des métadonnées](alimentation-metadonnees.html).
 
 #### Schéma d'alimentation
 
-Les différents `package-feed.xml` alimentent automatiquement un **fichier d'agrégation** : compilation des `package-feed.xml` dans un fichier JSON unique conforme au modèle logique `SpecificationMetadataList`, qui référence l'ensemble des spécifications actuelles. Un **fichier de config** optionnel permet de compléter les informations non disponibles dans les `package-feed.xml` (par exemple `categorie` et `tag`). Un **fichier des specs non IG** permet par ailleurs d'ajouter en dur des lignes dans le fichier d'agrégation pour les spécifications qui resteront au format PDF et dont les pages web (par exemple [Annexe : sources des données personnes et structures](https://esante.gouv.fr/annexe-sources-des-donnees-personnes-et-structures)) seront migrées côté interop.esante. Le fichier d'agrégation alimente à son tour automatiquement le site d'affichage des spécifications.
+Les différents `package-feed.xml` alimentent automatiquement un **fichier d'agrégation** : le [script de génération](script.html) les compile dans un fichier JSON unique conforme au modèle logique `SpecificationMetadataList`, qui référence l'ensemble des spécifications actuelles. Il lit aussi, pour chaque IG, sa ressource `ImplementationGuide` et son `package-list.json`. Le **fichier de supplément** (`catalogue-supplement.yml`) complète les informations non disponibles dans ces sources (par exemple `categorie` et `tag`, ou le porteur par défaut). Sa section `ajouts` permet par ailleurs d'ajouter en dur des lignes dans le fichier d'agrégation pour les spécifications qui n'ont pas de `package-feed.xml`, comme les spécifications qui resteront au format PDF et dont les pages web (par exemple [Annexe : sources des données personnes et structures](https://esante.gouv.fr/annexe-sources-des-donnees-personnes-et-structures)) seront migrées côté interop.esante. Le workflow GitHub qui exécute le script publie le résultat chaque jour sur la branche `catalog-data`. Le fichier d'agrégation alimente à son tour automatiquement le site d'affichage des spécifications.
 
 <figure style="text-align: center; margin: 0 auto;">
 {% include flux-alimentation.svg %}
@@ -80,6 +90,8 @@ Deux options sont envisageables pour assurer la cohérence des sources :
 
 * adapter l'outil afin qu'il sache lire les informations de cette page ;
 * englober les PDF dans des Implementation Guides afin de produire un `package-feed.xml` cohérent avec les autres standards.
+
+**État actuel.** En attendant, ces spécifications sont ajoutées à la main dans la section `ajouts` du fichier de supplément (30 volets CDA du CI-SIS à ce jour, ainsi que des IGs publiés hors de `interop.esante.gouv.fr` comme FR Core). Quand l'une d'elles passe au format IG, son ajout doit être retiré pour éviter un doublon : le script s'arrête en erreur si le même identifiant est présent deux fois.
 
 ##### Solution proposée
 
