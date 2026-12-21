@@ -33,6 +33,14 @@ RESOURCE_TYPE = (
 NS_DC = "{http://purl.org/dc/elements/1.1/}"
 SEMVER = re.compile(r"^(\d+)\.(\d+)(?:\.(\d+))?(?:-([0-9A-Za-z.-]+))?(?:\+.*)?$")
 # standard déduit du préfixe de l'identifiant de package ; ans.fr.* est ambigu (modèle métier, terminologies...)
+# label de publication (package-list.json) -> statut de maturité du CI-SIS (voir StatutMaturiteSpecificationCS)
+STATUT_BY_PUBLICATION = {
+    "ci-build": "draft", "draft": "draft", "qa-preview": "draft",
+    "ballot": "public-comment",
+    "trial-use": "for-implementation", "normative+trial-use": "for-implementation",
+    "release": "final-text", "update": "final-text", "final-text": "final-text",
+    "withdrawn": "withdrawn", "retired": "withdrawn",
+}
 STANDARD_BY_PREFIX = {"ans.fhir.fr.": "FHIR", "ans.cda.fr.": "CDA", "ans.hl7v2.fr.": "HL7v2"}
 
 
@@ -158,6 +166,17 @@ def enrich_ci_build(spec, plist):
         spec["liens"]["source"] = github_repo_url(spec["liens"]["ciBuild"])
 
 
+def enrich_statut(spec, plist):
+    """Statut de maturité : label de publication de la version retenue dans le package-list.json."""
+    entry = next((e for e in plist.get("list", []) if e.get("version") == spec["version"]), None)
+    label = (entry or {}).get("status")
+    if label in STATUT_BY_PUBLICATION:
+        spec["statutMaturite"] = STATUT_BY_PUBLICATION[label]
+    else:
+        print(f"AVERTISSEMENT: statut de maturité indéterminé pour {spec['identifiant']}#{spec['version']} "
+              f"(label de publication : {label}) : à saisir dans le supplément", file=sys.stderr)
+
+
 def build(items):
     best = {}
     for it in items:
@@ -179,6 +198,7 @@ def build(items):
             "dateDernierePublication": it["date"],
             "identifiant": pkg,
             "version": it["version"],
+            "statutMaturite": None,
             "liens": {
                 "historique": base + "history.html" if base else None,  # page standard de tout IG publié
                 "ciBuild": None,
@@ -199,11 +219,12 @@ def build(items):
             plist = fetch_package_list(spec["liens"]["specification"])
             if plist:
                 enrich_ci_build(spec, plist)
+                enrich_statut(spec, plist)
     return {"resourceType": RESOURCE_TYPE, "specifications": specs}
 
 
 DEFAULT_SUPPLEMENT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "input", "data", "catalogue-supplement.yml")
-SUPPLEMENT_FIELDS = {"titre", "description", "dateDernierePublication", "version", "liens", "standard",
+SUPPLEMENT_FIELDS = {"titre", "description", "dateDernierePublication", "version", "statutMaturite", "liens", "standard",
                      "tag", "categorie", "domaine", "porteur", "masque"}
 
 
@@ -277,7 +298,7 @@ def apply_defauts(catalog, porteurs):
     print(f"Porteurs par défaut appliqués : {len(porteurs)}", file=sys.stderr)
 
 
-REQUIRED_AJOUT_FIELDS = ("titre", "description", "version", "dateDernierePublication")
+REQUIRED_AJOUT_FIELDS = ("titre", "description", "version", "dateDernierePublication", "statutMaturite")
 
 
 def apply_ajouts(catalog, by_id, ajouts):
@@ -298,7 +319,7 @@ def apply_ajouts(catalog, by_id, ajouts):
             continue
         spec = {
             "titre": None, "description": None, "dateDernierePublication": None,
-            "identifiant": ident, "version": None,
+            "identifiant": ident, "version": None, "statutMaturite": None,
             "liens": {"historique": None, "ciBuild": None, "source": None, "specification": None},
             "standard": [], "tag": [], "categorie": [], "domaine": [], "porteur": [],
         }
