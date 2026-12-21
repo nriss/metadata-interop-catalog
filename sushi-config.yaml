@@ -40,6 +40,15 @@ parameters: #Parameters list - https://build.fhir.org/ig/FHIR/fhir-tools-ig/Code
 
 
 
+resources:
+    Binary/SpecificationMetadataList:
+        name: Catalogue des spécifications d'interopérabilité
+        description: Catalogue des spécifications d'interopérabilité, généré chaque jour à partir des package-feed.xml de https://interop.esante.gouv.fr et du fichier de supplément (voir la page « Script de génération du catalogue »)
+        exampleCanonical: https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/StructureDefinition/specification-metadata-list
+        extension:
+            - url: http://hl7.org/fhir/tools/StructureDefinition/implementationguide-resource-format
+              valueCode: application/json
+
 pages:
     index.md:
         title: Accueil

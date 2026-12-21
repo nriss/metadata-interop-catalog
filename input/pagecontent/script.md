@@ -4,7 +4,7 @@
 
 ### Script de génération du catalogue
 
-Le **catalogue des spécifications d'interopérabilité** (le fichier d'agrégation `SpecificationMetadataList`, `specifications.json`) est généré automatiquement par un script Python, exécuté chaque jour par un workflow GitHub. Cette page explique le fonctionnement du script et donne les liens vers le code et les workflows. L'origine de chaque donnée du modèle est détaillée sur la page [Alimentation des métadonnées](alimentation-metadonnees.html).
+Le **catalogue des spécifications d'interopérabilité** (le fichier d'agrégation `SpecificationMetadataList`) est généré automatiquement par un script Python, exécuté chaque jour par un workflow GitHub. Il est publié comme instance de cet IG : [page du catalogue](Binary-SpecificationMetadataList.html) et [fichier JSON](Binary-SpecificationMetadataList.json). Cette page explique le fonctionnement du script et donne les liens vers le code et les workflows. L'origine de chaque donnée du modèle est détaillée sur la page [Alimentation des métadonnées](alimentation-metadonnees.html).
 
 #### Fonctionnement du script
 
@@ -48,19 +48,20 @@ Les autres anomalies sont des **avertissements** visibles dans les logs, sans ar
 
 | Élément | Rôle |
 | --- | --- |
-| [`scripts/generate_catalog.py`](https://github.com/nriss/metadata-interop-catalog/blob/main/scripts/generate_catalog.py) | Génère `specifications.json` (seule dépendance : PyYAML) |
+| [`scripts/generate_catalog.py`](https://github.com/nriss/metadata-interop-catalog/blob/main/scripts/generate_catalog.py) | Génère le catalogue au format JSON (seule dépendance : PyYAML) |
 | [`input/data/catalogue-supplement.yml`](https://github.com/nriss/metadata-interop-catalog/blob/main/input/data/catalogue-supplement.yml) | Liste des flux, porteur par défaut, valeurs complémentaires et spécifications ajoutées à la main |
-| [`scripts/validate_catalog.sh`](https://github.com/nriss/metadata-interop-catalog/blob/main/scripts/validate_catalog.sh) | Valide `specifications.json` avec le [validateur FHIR](https://github.com/hapifhir/org.hl7.fhir.core) contre le modèle logique [`SpecificationMetadataList`](StructureDefinition-specification-metadata-list.html) (Java 17+) |
-| [Workflow « Génération du catalogue »](https://github.com/nriss/metadata-interop-catalog/actions/workflows/generate-catalog.yml) ([source](https://github.com/nriss/metadata-interop-catalog/blob/main/.github/workflows/generate-catalog.yml)) | Génère, valide et publie le catalogue |
-| [Branche `catalog-data`](https://github.com/nriss/metadata-interop-catalog/tree/catalog-data) | Contient `specifications.json`, publié par le workflow ci-dessus |
-| [Workflow « CI-build »](https://github.com/nriss/metadata-interop-catalog/actions/workflows/fhir-workflows.yml) ([source](https://github.com/nriss/metadata-interop-catalog/blob/main/.github/workflows/fhir-workflows.yml)) | Construit et publie cet IG ; ignore la branche `catalog-data` |
+| [`scripts/validate_catalog.sh`](https://github.com/nriss/metadata-interop-catalog/blob/main/scripts/validate_catalog.sh) | Valide le catalogue avec le [validateur FHIR](https://github.com/hapifhir/org.hl7.fhir.core) contre le modèle logique [`SpecificationMetadataList`](StructureDefinition-specification-metadata-list.html) (Java 17+) |
+| [Workflow « Génération du catalogue »](https://github.com/nriss/metadata-interop-catalog/actions/workflows/generate-catalog.yml) ([source](https://github.com/nriss/metadata-interop-catalog/blob/main/.github/workflows/generate-catalog.yml)) | Génère, valide et commite le catalogue, puis relance le build de l'IG |
+| [`input/examples/SpecificationMetadataList.json`](https://github.com/nriss/metadata-interop-catalog/blob/main/input/examples/SpecificationMetadataList.json) | Catalogue généré, commité par le workflow ci-dessus et affiché dans l'IG |
+| [Workflow « CI-build »](https://github.com/nriss/metadata-interop-catalog/actions/workflows/fhir-workflows.yml) ([source](https://github.com/nriss/metadata-interop-catalog/blob/main/.github/workflows/fhir-workflows.yml)) | Construit et publie cet IG |
 
 Le workflow « Génération du catalogue » se déclenche tous les jours à 05:00 UTC, à chaque push sur `main` qui modifie le script, le supplément ou le workflow, et à la demande. Il :
 
 1. installe PyYAML et exécute le script ;
-2. valide `specifications.json` avec le validateur FHIR. Cette étape est **bloquante** : à la moindre erreur de validation, le workflow échoue (le rapport, avec le nombre d'erreurs par type, est dans le résumé du job) et le fichier n'est pas publié ;
+2. valide le catalogue avec le validateur FHIR. Cette étape est **bloquante** : à la moindre erreur de validation, le workflow échoue (le rapport, avec le nombre d'erreurs par type, est dans le résumé du job) et le catalogue n'est pas commité ;
 3. vérifie que le fichier contient des spécifications ;
-4. publie `specifications.json` sur la branche `catalog-data` (créée au premier passage, sans historique commun avec `main`), uniquement si le contenu a changé.
+4. si le catalogue a changé et que le workflow tourne sur `main`, le commite dans `input/examples/SpecificationMetadataList.json` (déclaré comme instance dans `sushi-config.yaml`) ;
+5. dans ce cas, appelle le workflow « CI-build » sur ce commit : un commit poussé par le workflow ne déclenche pas lui-même de build, et cela met à jour l'IG publiée sur GitHub Pages. Sans changement du catalogue, aucun commit ni build n'est fait.
 
 #### Utilisation en local
 
