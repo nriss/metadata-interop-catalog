@@ -1,9 +1,13 @@
 name: Workflow CI-build (GitHub pages)
 on:
   workflow_call:
+    inputs:
+      # Commit à construire. Vide : commit de l'événement déclencheur. Renseigné par generate-catalog.yml,
+      # dont le commit du catalogue n'est pas celui qui a déclenché le workflow.
+      ref:
+        type: string
+        default: ''
   push:
-    branches-ignore:
-      - catalog-data # branche de données (specifications.json), sans IG à construire
   workflow_dispatch:
 
 # Annule tout run ci-build précédent encore en cours sur la même branche/PR
@@ -26,6 +30,7 @@ jobs:
       - uses: actions/checkout@v3
         with:
           path: igSource
+          ref: ${{ inputs.ref }}
       - uses: ansforge/IG-workflows@main
         with:
           repo_ig: "./igSource"

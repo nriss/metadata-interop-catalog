@@ -4,7 +4,7 @@
 
 ### Alimentation des métadonnées
 
-Cette page recense, pour chaque élément du modèle logique [`SpecificationMetadata`](StructureDefinition-specification-metadata.html), d'où vient la valeur dans le catalogue généré (`specifications.json`), ce qui reste à compléter et les points d'attention constatés. Le fonctionnement du [script de génération](script.html) y est détaillé.
+Cette page recense, pour chaque élément du modèle logique [`SpecificationMetadata`](StructureDefinition-specification-metadata.html), d'où vient la valeur dans le [catalogue généré](Binary-SpecificationMetadataList.html), ce qui reste à compléter et les points d'attention constatés. Le fonctionnement du [script de génération](script.html) y est détaillé.
 
 #### Les sources, par ordre d'application
 
@@ -49,6 +49,6 @@ Les éléments absents de toutes les sources sont **omis** du JSON (pas de `null
 
 #### Validation du fichier généré
 
-Le workflow valide `specifications.json` avec le [validateur FHIR](https://github.com/hapifhir/org.hl7.fhir.core) contre le modèle logique `SpecificationMetadataList` de cet IG (voir [Script de génération](script.html)). L'étape est **bloquante** : à la moindre erreur de validation, le workflow échoue et le fichier n'est pas publié.
+Le workflow valide le catalogue avec le [validateur FHIR](https://github.com/hapifhir/org.hl7.fhir.core) contre le modèle logique `SpecificationMetadataList` de cet IG (voir [Script de génération](script.html)). L'étape est **bloquante** : à la moindre erreur de validation, le workflow échoue et le catalogue n'est pas mis à jour dans l'IG.
 
 Au 21/12/2026, le fichier généré (63 spécifications) est conforme au modèle logique : le validateur ne signale aucune erreur. C'est le porteur par défaut (ANS : mainteneur, auteur, point de contact) qui satisfait `porteur.type` (1..*) ; il reste à confirmer pour chaque spécification.

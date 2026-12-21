@@ -7,7 +7,7 @@ Implementation Guide (IG) qui spécifie les métadonnées associées à une spé
 # Contenu du dépôt
 
 * L'IG (`input/`, `sushi-config.yaml`) : modèles logiques `SpecificationMetadata` et `SpecificationMetadataList`.
-* Le générateur du catalogue (`scripts/generate_catalog.py`) et son fichier de supplément (`input/data/catalogue-supplement.yml`) : génèrent `specifications.json` à partir des `package-feed.xml` de `interop.esante.gouv.fr`. Le workflow `.github/workflows/generate-catalog.yml` le publie sur la branche `catalog-data`. Voir les pages « Script de génération du catalogue » et « Alimentation des métadonnées » de l'IG.
+* Le générateur du catalogue (`scripts/generate_catalog.py`) et son fichier de supplément (`input/data/catalogue-supplement.yml`) : génèrent le catalogue à partir des `package-feed.xml` de `interop.esante.gouv.fr`. Le workflow `.github/workflows/generate-catalog.yml` le commite dans `input/examples/SpecificationMetadataList.json`, qui est affiché comme instance dans l'IG. Voir les pages « Script de génération du catalogue » et « Alimentation des métadonnées » de l'IG.
 
 
 # Contexte
@@ -32,7 +32,7 @@ Les workflows associés à ce repository (`.github/workflows`) permettent :
 * D'exécuter SUSHI pour vérifier la grammaire
 * De faire les tests avec le validator_cli
 * De publier les pages : https://nriss.github.io/metadata-interop-catalog/main/ig
-* De générer chaque jour le catalogue `specifications.json`, de le valider avec le validateur FHIR et de le publier sur la branche `catalog-data` (`generate-catalog.yml`)
+* De générer chaque jour le catalogue `specifications.json`, de le valider avec le validateur FHIR, de le commiter dans `input/examples/` et de relancer le build de l'IG s'il a changé (`generate-catalog.yml`)
 
 # Notes
 

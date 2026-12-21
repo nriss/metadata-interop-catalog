@@ -1,6 +1,7 @@
 name: Génération du catalogue (specifications.json)
 
-# Interroge les package-feed.xml, applique le supplément (input/data/catalogue-supplement.yml) et publie specifications.json sur la branche dédiée `catalog-data`.
+# Interroge les package-feed.xml, applique le supplément (input/data/catalogue-supplement.yml), valide le résultat puis, s'il a changé,
+# le commite sur main dans input/examples/SpecificationMetadataList.json (instance affichée dans l'IG) et relance le build de l'IG.
 on:
   schedule:
     - cron: '0 5 * * *' # tous les jours à 05:00 UTC
@@ -20,19 +21,19 @@ concurrency:
   group: generate-catalog
   cancel-in-progress: false
 
-env:
-  DATA_BRANCH: catalog-data
-
 jobs:
   generate:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+      sha: ${{ steps.commit.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
 
       - name: Installe PyYAML
         run: pip install pyyaml
 
-      - name: Génère specifications.json
+      - name: Génère le catalogue
         run: python3 scripts/generate_catalog.py -o "$RUNNER_TEMP/specifications.json"
 
       - name: Valide avec le validateur FHIR (modèle logique)
@@ -42,14 +43,14 @@ jobs:
           scripts/validate_catalog.sh "$RUNNER_TEMP/specifications.json" "$RUNNER_TEMP/validator"
           STATUS=$?
           {
-            echo "### Validation de specifications.json (modèle logique SpecificationMetadataList)"
+            echo "### Validation du catalogue (modèle logique SpecificationMetadataList)"
             echo
             echo "Erreurs par type :"
             echo '```'
             grep 'Error -' "$RUNNER_TEMP/validator/report.txt" | sed -E 's/^\[[0-9, ]+\] [^:]*: //; s/\(from .*//' | sort | uniq -c | sort -rn
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
-          [ "$STATUS" -eq 0 ] || echo "::error title=Validation FHIR::specifications.json n'est pas conforme au modèle logique (voir le résumé du job)"
+          [ "$STATUS" -eq 0 ] || echo "::error title=Validation FHIR::le catalogue n'est pas conforme au modèle logique (voir le résumé du job)"
           exit "$STATUS"
 
       - name: Vérifie le JSON généré
@@ -61,25 +62,33 @@ jobs:
           print(len(d["specifications"]), "spécifications")
           PY
 
-      - name: Publie sur la branche ${{ env.DATA_BRANCH }}
+      - name: Commite le catalogue dans l'IG
+        id: commit
+        # Uniquement depuis main : une exécution manuelle sur une autre branche génère et valide sans rien commiter.
+        if: github.ref == 'refs/heads/main'
         run: |
           set -e
-          REMOTE="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir "$RUNNER_TEMP/data" && cd "$RUNNER_TEMP/data"
-          git init -q
-          git remote add origin "$REMOTE"
-          if git fetch -q --depth=1 origin "$DATA_BRANCH"; then
-            git checkout -q -B "$DATA_BRANCH" FETCH_HEAD
-          else
-            git checkout -q --orphan "$DATA_BRANCH"   # première exécution : branche sans historique commun avec main
-          fi
-          cp "$RUNNER_TEMP/specifications.json" specifications.json
-          git add specifications.json
+          TARGET=input/examples/SpecificationMetadataList.json
+          cp "$RUNNER_TEMP/specifications.json" "$TARGET"
+          git add "$TARGET"
           if git diff --cached --quiet; then
-            echo "Aucun changement dans specifications.json"
+            echo "Aucun changement dans le catalogue"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          git commit -q -m "Mise à jour de specifications.json ($(date -u +%F))"
-          git push origin "$DATA_BRANCH"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Mise à jour du catalogue des spécifications ($(date -u +%F))"
+          git pull -q --rebase origin main
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  # Un commit poussé avec GITHUB_TOKEN ne déclenche pas fhir-workflows.yml : on l'appelle explicitement,
+  # sur le commit du catalogue.
+  build:
+    needs: generate
+    if: needs.generate.outputs.changed == 'true'
+    uses: ./.github/workflows/fhir-workflows.yml
+    with:
+      ref: ${{ needs.generate.outputs.sha }}
