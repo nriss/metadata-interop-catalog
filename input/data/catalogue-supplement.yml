@@ -36,7 +36,6 @@ specifications:
     tag: [CI-SIS]
     categorie: [REF]
     domaine: []
-    statutMaturite: final-text            # tous les volets CDA sont en texte final
   ans.cda.fr.tddui:
     tag: [CI-SIS]
     categorie: [MS]
