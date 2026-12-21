@@ -7,12 +7,6 @@ on:
     - cron: '0 5 * * *' # tous les jours à 05:00 UTC
   workflow_dispatch:
   push:
-    branches: [main]
-    paths:
-      - scripts/generate_catalog.py
-      - scripts/validate_catalog.sh
-      - input/data/catalogue-supplement.yml
-      - .github/workflows/generate-catalog.yml
 
 permissions:
   contents: write
