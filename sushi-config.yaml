@@ -68,8 +68,10 @@ pages:
         title: Introduction
         spec-technique-vue-ensemble.md:
             title: Vue d'ensemble
-        spec-technique-flux-alimentation.md:
-            title: Flux d'alimentation
+        script.md:
+            title: Script de génération du catalogue
+        alimentation-metadonnees.md:
+            title: Alimentation des métadonnées
         spec-technique-flux-consommation.md:
             title: Flux de consommation
     change-log.md:
