@@ -1,7 +1,8 @@
 name: Génération du catalogue (specifications.json)
 
 # Interroge les package-feed.xml, applique le supplément (input/data/catalogue-supplement.yml), valide le résultat puis, s'il a changé,
-# le commite sur main dans input/examples/SpecificationMetadataList.json (instance affichée dans l'IG) et relance le build de l'IG.
+# le commite sur main dans input/examples/SpecificationMetadataList.json (instance affichée dans l'IG). Dans tous les cas
+# (push, cron, lancement manuel), le build de l'IG (fhir-workflows.yml) est ensuite lancé, que le catalogue ait changé ou non.
 on:
   schedule:
     - cron: '0 5 * * *' # tous les jours à 05:00 UTC
@@ -12,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: generate-catalog
+  group: generate-catalog-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -82,7 +83,7 @@ jobs:
   # sur le commit du catalogue.
   build:
     needs: generate
-    if: needs.generate.outputs.changed == 'true'
+    if: ${{ !cancelled() && needs.generate.result == 'success' }}
     uses: ./.github/workflows/fhir-workflows.yml
     with:
       ref: ${{ needs.generate.outputs.sha }}
