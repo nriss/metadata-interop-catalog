@@ -1,7 +1,7 @@
 CodeSystem: CategorieSpecificationCS
 Id: categorie-specification-cs
-Title: "Catégories des spécifications d'interopérabilité"
-Description: """Catégories permettant de classer les spécifications d'interopérabilité.
+Title: "Catégories médicales des spécifications d'interopérabilité"
+Description: """Catégories médicales permettant de classer les spécifications d'interopérabilité.
 
 Règles d'utilisation :
 
@@ -32,6 +32,6 @@ Règles d'utilisation :
 
 ValueSet: CategorieSpecificationVS
 Id: categorie-specification-vs
-Title: "Catégories des spécifications d'interopérabilité (ValueSet)"
-Description: "Catégories permettant de classer les spécifications d'interopérabilité."
+Title: "Catégories médicales des spécifications d'interopérabilité (ValueSet)"
+Description: "Catégories médicales permettant de classer les spécifications d'interopérabilité."
 * include codes from system CategorieSpecificationCS

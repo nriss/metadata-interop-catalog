@@ -26,7 +26,7 @@ Description: "Modèle logique des métadonnées d'une spécification d'interopé
 * standard from StandardSpecificationVS (extensible)
 * tag 0..* code "Tag(s) de rattachement de la spécification (ex. CI-SIS)" "Tags permettant de rattacher la spécification à un ensemble de référence (ex. CI-SIS) et de filtrer la page des spécifications."
 * tag from TagSpecificationVS (extensible)
-* categorie 0..* code "Catégorie (ex. Biologie, Imagerie, Vaccination)" "Catégories métier ou thématiques de la spécification, permettant de la retrouver par domaine."
+* categorie 0..* code "Catégorie médicale (ex. Biologie, Imagerie, Vaccination)" "Catégories médicales de la spécification (spécialité, domaine de soins ou thématique de santé), permettant de la retrouver par domaine."
 * categorie from CategorieSpecificationVS (extensible)
 * domaine 0..* code "Domaine HL7 ou IHE de la spécification (ex. IT Infrastructure, Radiology, Pharmacy)" "Domaines HL7 ou IHE auxquels se rattache la spécification (ex. IT Infrastructure, Patient Care Coordination, Radiology). Une spécification peut relever de plusieurs domaines."
 * domaine from DomaineSpecificationVS (extensible)
