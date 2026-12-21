@@ -884,7 +884,7 @@
       "dateDernierePublication": "2026-11-17",
       "identifiant": "ans.cda.fr.document-core",
       "version": "0.1.0-ballot",
-      "statutMaturite": "public-comment",
+      "statutMaturite": "final-text",
       "liens": {
         "historique": "https://interop.esante.gouv.fr/ig/cda/document-core/history.html",
         "ciBuild": "https://ansforge.github.io/interop-IG-cda-document-core/main/ig",
