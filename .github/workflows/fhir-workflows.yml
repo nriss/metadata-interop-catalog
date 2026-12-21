@@ -7,7 +7,6 @@ on:
       ref:
         type: string
         default: ''
-  push:
   workflow_dispatch:
 
 # Annule tout run ci-build précédent encore en cours sur la même branche/PR
