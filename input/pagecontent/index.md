@@ -76,7 +76,7 @@ Les différents `package-feed.xml` alimentent automatiquement un **fichier d'agr
 
 #### Problématiques : les spécifications qui ne sont pas encore au format IG
 
-Certaines spécifications ne sont pas encore publiées sous forme d'Implementation Guide (voir la [liste des spécifications non IG](specs-non-ig.html)). Elles n'ont donc pas de correspondance en `package-feed.xml`.
+Certaines spécifications ne sont pas encore publiées sous forme d'Implementation Guide. Elles n'ont donc pas de correspondance en `package-feed.xml`.
 
 **Exemple : les spécifications CDA.** Les spécifications CDA existantes sont publiées uniquement sous forme de documents PDF. Toutes leurs informations, y compris l'historique des versions, sont renseignées sur la page [Espace de publication du CI-SIS](https://esante.gouv.fr/offres-services/ci-sis/espace-publication). Les nouvelles spécifications CDA seront, elles, publiées sous forme d'IG et référencées dans le flux `https://interop.esante.gouv.fr/ig/cda/package-feed.xml`.
 

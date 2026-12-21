@@ -52,8 +52,6 @@ resources:
 pages:
     index.md:
         title: Accueil
-    specs-non-ig.md:
-        title: Spécifications non IG
     script.md:
         title: Script de génération du catalogue
     alimentation-metadonnees.md:
@@ -68,7 +66,6 @@ menu:
     Spécification technique:
         Script de génération: script.html
         Alimentation des métadonnées: alimentation-metadonnees.html
-    Specs non IG: specs-non-ig.html
     Ressources de conformité: artifacts.html
     Historique: change-log.html
     Documentation: new-tab https://interop.esante.gouv.fr/ig/documentation/
