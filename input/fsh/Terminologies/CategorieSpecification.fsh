@@ -24,7 +24,7 @@ Règles d'utilisation :
 * #MS "Médico-social" "Spécifications relatives au secteur médico-social"
 * #OBP "Obstétrique et périnatalité" "Spécifications relatives à l'obstétrique et à la périnatalité"
 * #OPH "Ophtalmologie" "Spécifications relatives à l'ophtalmologie"
-* #PROJ "Projet" "Spécification d'interopérabilité dédiée à un projet (ex : Annuaire, ROR, SAS, ...)"
+* #PROJ "Spécification des services de l'ANS" "Spécification d'interopérabilité dédiée à un projet (ex : Annuaire, ROR, SAS, ...)"
 * #REF "Spécification de Référence" "Spécification de référence, sur laquelle s'appuient d'autres spécifications"
 * #REMB "Historique de remboursement" "Spécifications relatives à l'historique de remboursement (ex : CNAM)"
 * #TLM "Télémédecine" "Spécifications relatives à la télémédecine"
