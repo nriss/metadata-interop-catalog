@@ -21,8 +21,10 @@ import argparse
 import json
 import re
 import sys
+import urllib.error
 import urllib.request
 import os
+import time
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
@@ -44,10 +46,23 @@ STATUT_BY_PUBLICATION = {
 STANDARD_BY_PREFIX = {"ans.fhir.fr.": "FHIR", "ans.cda.fr.": "CDA", "ans.hl7v2.fr.": "HL7v2"}
 
 
-def fetch(url):
+def fetch(url, attempts=4):
+    """Télécharge une URL, avec nouvelles tentatives (403/429/5xx ponctuels côté serveur) et URL dans l'erreur."""
     req = urllib.request.Request(url, headers={"User-Agent": "metadata-interop-catalog"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+    for attempt in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            retryable = e.code in (403, 429) or e.code >= 500
+            if not retryable or attempt == attempts:
+                sys.exit(f"ERREUR: {url} : HTTP {e.code} {e.reason} (tentative {attempt}/{attempts})")
+            print(f"{url} : HTTP {e.code}, nouvelle tentative {attempt}/{attempts - 1}", file=sys.stderr)
+        except (urllib.error.URLError, TimeoutError) as e:
+            if attempt == attempts:
+                sys.exit(f"ERREUR: {url} : {e} (tentative {attempt}/{attempts})")
+            print(f"{url} : {e}, nouvelle tentative {attempt}/{attempts - 1}", file=sys.stderr)
+        time.sleep(5 * attempt)
 
 
 def semver_key(version):
