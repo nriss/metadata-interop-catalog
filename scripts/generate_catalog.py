@@ -47,20 +47,23 @@ STANDARD_BY_PREFIX = {"ans.fhir.fr.": "FHIR", "ans.cda.fr.": "CDA", "ans.hl7v2.f
 
 
 def fetch(url, attempts=4):
-    """Télécharge une URL, avec nouvelles tentatives (403/429/5xx ponctuels côté serveur) et URL dans l'erreur."""
+    """Télécharge une URL, avec nouvelles tentatives sur les erreurs ponctuelles (403/429/5xx, réseau).
+
+    Lève l'exception d'origine (HTTPError, URLError...) à l'échec : les appelants optionnels
+    (ImplementationGuide, package-list) l'interceptent, ex. pour un 404.
+    """
     req = urllib.request.Request(url, headers={"User-Agent": "metadata-interop-catalog"})
     for attempt in range(1, attempts + 1):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
-            retryable = e.code in (403, 429) or e.code >= 500
-            if not retryable or attempt == attempts:
-                sys.exit(f"ERREUR: {url} : HTTP {e.code} {e.reason} (tentative {attempt}/{attempts})")
+            if not (e.code in (403, 429) or e.code >= 500) or attempt == attempts:
+                raise
             print(f"{url} : HTTP {e.code}, nouvelle tentative {attempt}/{attempts - 1}", file=sys.stderr)
         except (urllib.error.URLError, TimeoutError) as e:
             if attempt == attempts:
-                sys.exit(f"ERREUR: {url} : {e} (tentative {attempt}/{attempts})")
+                raise
             print(f"{url} : {e}, nouvelle tentative {attempt}/{attempts - 1}", file=sys.stderr)
         time.sleep(5 * attempt)
 
@@ -387,7 +390,11 @@ def main():
         sys.exit(f"ERREUR: section `flux` absente ou vide dans {args.supplement}")
     items = []
     for url in feeds:
-        found = list(parse_feed(url, fetch(url)))
+        try:
+            data = fetch(url)
+        except Exception as e:  # un flux injoignable est bloquant : on nomme l'URL
+            sys.exit(f"ERREUR: flux {url} injoignable : {e}")
+        found = list(parse_feed(url, data))
         print(f"{url}: {len(found)} entrées", file=sys.stderr)
         items.extend(found)
     catalog = build(items)
