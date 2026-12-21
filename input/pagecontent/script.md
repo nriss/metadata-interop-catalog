@@ -22,6 +22,70 @@ Le script ([`scripts/generate_catalog.py`](https://github.com/nriss/metadata-int
     * `defauts` : applique le porteur par défaut.
 8. **Contrôles et écriture.** Vérification de l'unicité des identifiants, tri par identifiant, suppression des valeurs vides, écriture de `specifications.json`.
 
+#### Le fichier de supplément
+
+[`input/data/catalogue-supplement.yml`](https://github.com/nriss/metadata-interop-catalog/blob/main/input/data/catalogue-supplement.yml) contient tout ce que les flux ne fournissent pas. Il a quatre sections :
+
+```yaml
+flux:                                   # URL des package-feed.xml interrogés
+  - https://interop.esante.gouv.fr/ig/fhir/package-feed.xml
+
+defauts:                                # appliqué à toutes les spécifications, y compris les ajouts
+  porteur:
+    - name: ANS
+      contact: ci-sis@esante.gouv.fr
+      type: [Mainteneur, Auteur, PointDeContact]
+
+specifications:                         # clé = identifiant de package présent dans un flux
+  ans.fhir.fr.sas:
+    tag: [CI-SIS]
+    categorie: [PROJ]
+    domaine: []
+    # masque: true                      # pour ne pas afficher la spécification
+
+ajouts:                                 # clé = identifiant choisi, pour une spécification sans flux
+  AVC:
+    titre: "AVC - Accident vasculaire cérébral"
+    description: "Volet AVC du CI-SIS"
+    version: "2022.01"
+    dateDernierePublication: "2025-09-18"
+    standard: [CDA]
+    liens:
+      specification: "https://esante.gouv.fr/volet-avc-accident-vasculaire-cerebral"
+    tag: [CI-SIS]
+    categorie: [AVC]
+```
+
+Règle de saisie : une valeur n'est renseignée que lorsqu'elle est vraisemblable ; sinon la liste reste vide. Les valeurs du fichier sont une première proposition, à faire valider par les porteurs de chaque spécification.
+
+##### Format des champs
+
+| Champ | Format | Valeurs |
+| --- | --- | --- |
+| `titre`, `description`, `version`, `dateDernierePublication` | Texte (`AAAA-MM-JJ` pour la date) | Libre |
+| `standard` | Liste de codes | `FHIR`, `CDA`, `HL7v2` ([jeu de valeurs](ValueSet-standard-specification-vs.html)) |
+| `tag` | Liste de codes | `CI-SIS` ([jeu de valeurs](ValueSet-tag-specification-vs.html)) |
+| `categorie` | Liste de codes | `ANEST`, `AVC`, `BIO`, `CANCER`, `CARD`, `CSE`, `DISP`, `DM`, `IMG`, `MS`, `OBP`, `OPH`, `PROJ`, `REF`, `REMB`, `TLM`, `VAC` ([jeu de valeurs](ValueSet-categorie-specification-vs.html)) |
+| `domaine` | Liste de codes | `ITInfrastructure`, `PatientCareCoordination`, `PathologyLaboratoryMedicine`, `Pharmacy`, `Radiology`, `EyeCare`, `QualityResearchPublicHealth`, `Devices`, `ArdenSyntax` ([jeu de valeurs](ValueSet-domaine-specification-vs.html)) |
+| `liens` | Objet | Clés `specification`, `historique`, `ciBuild`, `source` (URL) ; fusionné clé par clé avec les liens automatiques |
+| `porteur` | Liste d'objets | `name`, `contact` (e-mail ou lien), `type` : liste de `Mainteneur`, `Auteur`, `PointDeContact` ([jeu de valeurs](ValueSet-type-porteur-specification-vs.html)). Remplace la liste automatique |
+| `masque` | Booléen | `true` pour ne pas afficher la spécification |
+
+Les bindings du modèle sont extensibles : un code hors de ces listes reste possible, mais doit rester exceptionnel (utiliser les codes ci-dessus).
+
+##### Opérations courantes
+
+| Je veux… | Je fais… |
+| --- | --- |
+| Compléter ou corriger une spécification qui a un flux | Ajouter (ou compléter) son entrée dans `specifications`, avec son identifiant de package ; seules les valeurs non vides remplacent les valeurs automatiques |
+| Ajouter une spécification sans flux (PDF, IG hors `interop.esante.gouv.fr`) | Ajouter une entrée dans `ajouts` avec les champs obligatoires `titre`, `description`, `version`, `dateDernierePublication` et `liens.specification` |
+| Retirer un ajout quand la spécification passe au format IG | Supprimer son entrée dans `ajouts` : sinon, le script s'arrête en erreur si le même identifiant existe dans un flux |
+| Masquer un package qui n'est pas une spécification | Mettre `masque: true` dans son entrée `specifications` |
+| Changer le porteur ou son contact | Pour une spécification : champ `porteur`. Pour toutes : `defauts.porteur` (ne s'applique qu'aux porteurs de même nom sans rôle ou sans contact, et aux spécifications sans porteur) |
+| Interroger un nouveau flux | Ajouter son URL dans `flux` |
+
+Après la modification, le workflow « Génération du catalogue » se déclenche tout seul sur `main`. Pour tester avant de fusionner, lancer le script en local avec `-s` (voir plus bas).
+
 #### Règles de fusion du supplément
 
 | Section | Règle |
