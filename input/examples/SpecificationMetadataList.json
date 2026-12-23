@@ -1532,6 +1532,34 @@
       ]
     },
     {
+      "titre": "Confluences Téléexpertise",
+      "description": "Mise en relation entre un requérant et un requis de téléexpertise, chacun depuis son logiciel métier, via les API REST FHIR.",
+      "dateDernierePublication": "2026-12-23",
+      "identifiant": "ans.fhir.fr.teleexpertise-confluence",
+      "version": "0.1.0-ballot",
+      "statutMaturite": "public-comment",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/teleexpertise-confluence/history.html",
+        "ciBuild": "https://ansforge.github.io/interop-ig-fhir-teleexpertise-confluence/main/ig/",
+        "source": "https://github.com/ansforge/interop-ig-fhir-teleexpertise-confluence",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/teleexpertise-confluence/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
       "titre": "Guide d'implémentation de la télésurveillance",
       "description": "Publication 0.1.0 du guide d'implémentation télésurveillance",
       "dateDernierePublication": "2024-10-10",
@@ -1771,9 +1799,9 @@
     {
       "titre": "Terminologies  de Santé",
       "description": "Les nomenclatures des objets de Santé sont mises à disposition du secteur santé-social par l’agence du numérique en santé",
-      "dateDernierePublication": "2026-11-02",
+      "dateDernierePublication": "2026-12-22",
       "identifiant": "ans.fr.terminologies",
-      "version": "1.15.0",
+      "version": "1.16.0",
       "statutMaturite": "final-text",
       "liens": {
         "historique": "https://interop.esante.gouv.fr/terminologies/history.html",
