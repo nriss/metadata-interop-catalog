@@ -1,0 +1,43 @@
+# ans.fhir.fr.metadata-interop-catalog#0.1.0: Catalogue de métadonnées d'interopérabilité(fr)
+
+## Pages
+
+* [Accueil](fr/index.md)
+* [Alimentation des métadonnées](fr/alimentation-metadonnees.md)
+* [Historique des versions](fr/change-log.md)
+* [Résumé des artefacts](fr/artifacts.md)
+* [Informations sur la traduction](fr/translationinfo.md)
+* [Script de génération du catalogue](fr/script.md)
+
+## Resources
+
+### CodeSystems
+
+* [Catégories médicales des spécifications d'interopérabilité](fr/CodeSystem-categorie-specification-cs.md)
+* [Domaines HL7 et IHE des spécifications d'interopérabilité](fr/CodeSystem-domaine-specification-cs.md)
+* [Standards des spécifications d'interopérabilité](fr/CodeSystem-standard-specification-cs.md)
+* [Statuts de maturité des spécifications d'interopérabilité](fr/CodeSystem-statut-maturite-specification-cs.md)
+* [Tags des spécifications d'interopérabilité](fr/CodeSystem-tag-specification-cs.md)
+* [Types de porteur des spécifications d'interopérabilité](fr/CodeSystem-type-porteur-specification-cs.md)
+
+### ValueSets
+
+* [Catégories médicales des spécifications d'interopérabilité (ValueSet)](fr/ValueSet-categorie-specification-vs.md)
+* [Domaines HL7 et IHE des spécifications d'interopérabilité (ValueSet)](fr/ValueSet-domaine-specification-vs.md)
+* [Standards des spécifications d'interopérabilité (ValueSet)](fr/ValueSet-standard-specification-vs.md)
+* [Statuts de maturité des spécifications d'interopérabilité (ValueSet)](fr/ValueSet-statut-maturite-specification-vs.md)
+* [Tags des spécifications d'interopérabilité (ValueSet)](fr/ValueSet-tag-specification-vs.md)
+* [Types de porteur des spécifications d'interopérabilité (ValueSet)](fr/ValueSet-type-porteur-specification-vs.md)
+
+### Logicals
+
+* [Liste des métadonnées de spécifications d'interopérabilité](fr/StructureDefinition-specification-metadata-list.md)
+* [Métadonnées d'une spécification d'interopérabilité](fr/StructureDefinition-specification-metadata.md)
+
+### ImplementationGuides
+
+* [Catalogue de métadonnées d'interopérabilité](fr/ImplementationGuide-ans.fhir.fr.metadata-interop-catalog.md)
+
+### Examples
+
+* [SpecificationMetadataList (Binary)](fr/Binary-SpecificationMetadataList.md)

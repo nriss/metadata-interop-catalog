@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="statut-maturite-specification-cs"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: CodeSystem statut-maturite-specification-cs</b></p><a name="en-statut-maturite-specification-cs"> </a><a name="en-hcstatut-maturite-specification-cs"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">draft<a name="en-statut-maturite-specification-cs-draft"> </a></td><td>Brouillon</td><td>Spécification en cours d'élaboration</td></tr><tr><td style="white-space:nowrap">public-comment<a name="en-statut-maturite-specification-cs-public-comment"> </a></td><td>Concertation publique</td><td>Spécification soumise à concertation (ballot)</td></tr><tr><td style="white-space:nowrap">for-implementation<a name="en-statut-maturite-specification-cs-for-implementation"> </a></td><td>Pour mise en œuvre</td><td>Spécification stable, destinée à être mise en œuvre et à recueillir des retours</td></tr><tr><td style="white-space:nowrap">final-text<a name="en-statut-maturite-specification-cs-final-text"> </a></td><td>Texte final</td><td>Spécification validée</td></tr><tr><td style="white-space:nowrap">withdrawn<a name="en-statut-maturite-specification-cs-withdrawn"> </a></td><td>Retirée</td><td>Spécification retirée</td></tr><tr><td style="white-space:nowrap">deprecated<a name="en-statut-maturite-specification-cs-deprecated"> </a></td><td>Obsolète</td><td>Spécification dépréciée, remplacée ou à ne plus utiliser</td></tr></table></div>
+  </text>
+  <url value="https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs"/>
+  <version value="0.1.0"/>
+  <name value="StatutMaturiteSpecificationCS"/>
+  <title value="Statuts de maturité des spécifications d'interopérabilité"/>
+  <status value="draft"/>
+  <date value="2026-12-21T13:28:52+00:00"/>
+  <publisher value="Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"/>
+  <contact>
+    <name value="Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://esante.gouv.fr"/>
+    </telecom>
+  </contact>
+  <description value="Statuts de maturité d'une spécification d'interopérabilité, selon le cycle de vie de la doctrine du CI-SIS.&#xA;&#xA;Correspondance avec le label de publication des IGs FHIR (`package-list.json`, `publication-request.json`) :&#xA;&#xA;* `draft` : ci-build ;&#xA;* `public-comment` : ballot ;&#xA;* `for-implementation` : trial-use ;&#xA;* `final-text` : final-text ;&#xA;* `withdrawn` et `deprecated` : withdrawn."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="FR"/>
+      <display value="France (la)"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="6"/>
+  <concept>
+    <code value="draft"/>
+    <display value="Brouillon"/>
+    <definition value="Spécification en cours d'élaboration"/>
+  </concept>
+  <concept>
+    <code value="public-comment"/>
+    <display value="Concertation publique"/>
+    <definition value="Spécification soumise à concertation (ballot)"/>
+  </concept>
+  <concept>
+    <code value="for-implementation"/>
+    <display value="Pour mise en œuvre"/>
+    <definition value="Spécification stable, destinée à être mise en œuvre et à recueillir des retours"/>
+  </concept>
+  <concept>
+    <code value="final-text"/>
+    <display value="Texte final"/>
+    <definition value="Spécification validée"/>
+  </concept>
+  <concept>
+    <code value="withdrawn"/>
+    <display value="Retirée"/>
+    <definition value="Spécification retirée"/>
+  </concept>
+  <concept>
+    <code value="deprecated"/>
+    <display value="Obsolète"/>
+    <definition value="Spécification dépréciée, remplacée ou à ne plus utiliser"/>
+  </concept>
+</CodeSystem>

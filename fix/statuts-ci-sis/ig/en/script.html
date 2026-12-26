@@ -1,0 +1,660 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Script de génération du catalogue - Catalogue de métadonnées d&#39;interopérabilité v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+        <link rel="stylesheet" href="assets/css/style-ans.css"/>
+    <link rel="stylesheet" href="assets/css/style-add-ans.css"/>
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2"}
+    h3,h4,h5,h6{--heading-prefix:"2"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+<div id="family-nav">
+    <a id="hl7-search-lnk" data-no-external="true" href="http://hl7.org/fhir"><img height="50" alt="Visit the FHIR website" src="assets/images/fhir-logo-www.png"/> </a>
+  </div>
+  <div id="ans-nav" style="line-height: 50px; float: left; margin-top: 4px; margin-bottom: 8px; color: #808080; ">
+    <a id="hl7-logo" data-no-external="true" href="https://esante.gouv.fr/"><img height="50" alt="ANS Logo" src="assets/images/logo-ANS.svg"/></a>
+    <a id="hl7-search-lnk" data-no-external="true" href="searchform.html"><img alt="Search FHIR" src="assets/images/search.png"/></a>
+  </div>
+
+  <div id="ig-search">
+ </div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Catalogue de métadonnées d&#39;interopérabilité</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+
+
+
+  <img alt="France (la) flag" src="../assets/images/fra.svg" height="16" title="France (la)"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Accueil</a>
+  </li>
+  <li>
+    <a href="script.html">Script de génération</a>
+  </li>
+  <li>
+    <a href="alimentation-metadonnees.html">Alimentation des métadonnées</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Ressources de conformité</a>
+  </li>
+  <li>
+    <a href="change-log.html">Historique</a>
+  </li>
+  <li>
+    <a target="_blank" href="https://interop.esante.gouv.fr/ig/documentation/">Documentation</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+
+<div style="float: var(--ig-right);padding: 8px 0px;" id="language">
+  <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
+  </div>
+  <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
+ 	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
+    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+
+    <div><a href="../fr/script.html"><img class="flag" src="assets/images/lang-fr.png" alt="flag fr"/>Français</a></div>
+
+  </div>
+</div>
+
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Script de génération du catalogue</b></li>
+
+          <span style="float: var(--ig-right);">
+
+            <a href="index.html">&lt; prev</a> | 
+
+            <a href="#bottom">bottom</a>
+
+          | <a href="alimentation-metadonnees.html">next &gt;</a>
+
+          </span>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Catalogue de métadonnées d'interopérabilité - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Script de génération du catalogue</h2>
+  
+
+
+
+
+<p style="border:var(--translation-box-border);background-color:var(--translation-background-color);padding: 5px 5px 5px 5px;">
+
+<p>There is no translation page available for the current page, so it has been rendered in the default language</p>
+
+
+</p>
+
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+</div>
+<div style="padding: 10px 15px; border-radius: 5px; background-color: #f0f0f0; border-left: 4px solid #666; width: 65%">
+<b>⚙️ Contenu technique</b> : cette page s'adresse aux développeurs et aux mainteneurs du catalogue.
+</div>
+
+<h3 id="script-de-génération-du-catalogue">Script de génération du catalogue</h3>
+
+<p>Le <strong>catalogue des spécifications d'interopérabilité</strong> (le fichier d'agrégation <code class="language-plaintext highlighter-rouge">SpecificationMetadataList</code>) est généré automatiquement par un script Python, exécuté chaque jour par un workflow GitHub. Il est publié comme instance de cet IG : <a href="Binary-SpecificationMetadataList.html">page du catalogue</a> et <a href="Binary-SpecificationMetadataList.json">fichier JSON</a>. Cette page explique le fonctionnement du script et donne les liens vers le code et les workflows. L'origine de chaque donnée du modèle est détaillée sur la page <a href="alimentation-metadonnees.html">Alimentation des métadonnées</a>.</p>
+
+<h4 id="fonctionnement-du-script">Fonctionnement du script</h4>
+
+<p>Le script (<a href="https://github.com/nriss/metadata-interop-catalog/blob/main/scripts/generate_catalog.py"><code class="language-plaintext highlighter-rouge">scripts/generate_catalog.py</code></a>) enchaîne les étapes suivantes :</p>
+
+<ol>
+  <li><strong>Lecture de la liste des flux.</strong> Les URL des <code class="language-plaintext highlighter-rouge">package-feed.xml</code> à interroger sont dans la section <code class="language-plaintext highlighter-rouge">flux</code> du fichier de supplément (voir <a href="index.html">Sources d'informations actuelles</a>). Le script s'arrête si cette section est absente ou vide.</li>
+  <li><strong>Collecte des flux.</strong> Chaque <code class="language-plaintext highlighter-rouge">&lt;item&gt;</code> d'un flux a pour titre <code class="language-plaintext highlighter-rouge">&lt;identifiant du package&gt;#&lt;version&gt;</code>. Les flux listent toutes les versions de chaque package.</li>
+  <li><strong>Choix de la version.</strong> Pour chaque identifiant de package, le script retient la plus haute version stable (semver, sans suffixe de pré-release). S'il n'existe que des pré-versions (ballot, ci-build…), il retient la plus haute pré-version. Les versions qui ne respectent pas le semver sont ignorées (avertissement).</li>
+  <li><strong>Création d'une entrée par package.</strong> Le script renseigne ce que le flux fournit : identifiant, version, date, description, porteur, liens vers la spécification et vers l'historique, et le standard déduit du préfixe de l'identifiant.</li>
+  <li><strong>Enrichissement par l'<code class="language-plaintext highlighter-rouge">ImplementationGuide</code>.</strong> Le script lit la ressource <code class="language-plaintext highlighter-rouge">ImplementationGuide-&lt;id&gt;.json</code> de l'IG : d'abord à la racine de l'IG (version courante), puis dans le dossier de la version (utile pour les IGs qui n'ont qu'une pré-version). La version lue doit être celle retenue ; sinon la ressource est ignorée (avertissement). Il en tire le titre, la description et le contact.</li>
+  <li><strong>Lecture du <code class="language-plaintext highlighter-rouge">package-list.json</code>.</strong> Il fournit le lien vers le ci-build (entrée <code class="language-plaintext highlighter-rouge">current</code>), absent de l'<code class="language-plaintext highlighter-rouge">ImplementationGuide</code>, et le dépôt source qui en est déduit.</li>
+  <li><strong>Application du supplément</strong> (<a href="https://github.com/nriss/metadata-interop-catalog/blob/main/input/data/catalogue-supplement.yml"><code class="language-plaintext highlighter-rouge">catalogue-supplement.yml</code></a>), dans cet ordre :
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">specifications</code> : complète ou remplace les valeurs automatiques d'une spécification ;</li>
+      <li><code class="language-plaintext highlighter-rouge">ajouts</code> : ajoute les spécifications qui n'ont pas de flux ;</li>
+      <li><code class="language-plaintext highlighter-rouge">defauts</code> : applique le porteur par défaut.</li>
+    </ul>
+  </li>
+  <li><strong>Contrôles et écriture.</strong> Vérification de l'unicité des identifiants, tri par identifiant, suppression des valeurs vides, écriture de <code class="language-plaintext highlighter-rouge">specifications.json</code>.</li>
+</ol>
+
+<h4 id="le-fichier-de-supplément">Le fichier de supplément</h4>
+
+<p><a href="https://github.com/nriss/metadata-interop-catalog/blob/main/input/data/catalogue-supplement.yml"><code class="language-plaintext highlighter-rouge">input/data/catalogue-supplement.yml</code></a> contient tout ce que les flux ne fournissent pas. Il a quatre sections :</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">flux</span><span class="pi">:</span>                                   <span class="c1"># URL des package-feed.xml interrogés</span>
+  <span class="pi">-</span> <span class="s">https://interop.esante.gouv.fr/ig/fhir/package-feed.xml</span>
+
+<span class="na">defauts</span><span class="pi">:</span>                                <span class="c1"># appliqué à toutes les spécifications, y compris les ajouts</span>
+  <span class="na">porteur</span><span class="pi">:</span>
+    <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">ANS</span>
+      <span class="na">contact</span><span class="pi">:</span> <span class="s">ci-sis@esante.gouv.fr</span>
+      <span class="na">type</span><span class="pi">:</span> <span class="pi">[</span><span class="nv">Mainteneur</span><span class="pi">,</span> <span class="nv">Auteur</span><span class="pi">,</span> <span class="nv">PointDeContact</span><span class="pi">]</span>
+
+<span class="na">specifications</span><span class="pi">:</span>                         <span class="c1"># clé = identifiant de package présent dans un flux</span>
+  <span class="na">ans.fhir.fr.sas</span><span class="pi">:</span>
+    <span class="na">tag</span><span class="pi">:</span> <span class="pi">[</span><span class="nv">CI-SIS</span><span class="pi">]</span>
+    <span class="na">categorie</span><span class="pi">:</span> <span class="pi">[</span><span class="nv">PROJ</span><span class="pi">]</span>
+    <span class="na">domaine</span><span class="pi">:</span> <span class="pi">[]</span>
+    <span class="c1"># masque: true                      # pour ne pas afficher la spécification</span>
+
+<span class="na">ajouts</span><span class="pi">:</span>                                 <span class="c1"># clé = identifiant choisi, pour une spécification sans flux</span>
+  <span class="na">AVC</span><span class="pi">:</span>
+    <span class="na">titre</span><span class="pi">:</span> <span class="s2">"</span><span class="s">AVC</span><span class="nv"> </span><span class="s">-</span><span class="nv"> </span><span class="s">Accident</span><span class="nv"> </span><span class="s">vasculaire</span><span class="nv"> </span><span class="s">cérébral"</span>
+    <span class="na">description</span><span class="pi">:</span> <span class="s2">"</span><span class="s">Volet</span><span class="nv"> </span><span class="s">AVC</span><span class="nv"> </span><span class="s">du</span><span class="nv"> </span><span class="s">CI-SIS"</span>
+    <span class="na">version</span><span class="pi">:</span> <span class="s2">"</span><span class="s">2022.01"</span>
+    <span class="na">statutMaturite</span><span class="pi">:</span> <span class="s">final-text</span>
+    <span class="na">dateDernierePublication</span><span class="pi">:</span> <span class="s2">"</span><span class="s">2025-09-18"</span>
+    <span class="na">standard</span><span class="pi">:</span> <span class="pi">[</span><span class="nv">CDA</span><span class="pi">]</span>
+    <span class="na">liens</span><span class="pi">:</span>
+      <span class="na">specification</span><span class="pi">:</span> <span class="s2">"</span><span class="s">https://esante.gouv.fr/volet-avc-accident-vasculaire-cerebral"</span>
+    <span class="na">tag</span><span class="pi">:</span> <span class="pi">[</span><span class="nv">CI-SIS</span><span class="pi">]</span>
+    <span class="na">categorie</span><span class="pi">:</span> <span class="pi">[</span><span class="nv">AVC</span><span class="pi">]</span>
+</code></pre></div></div>
+
+<p>Règle de saisie : une valeur n'est renseignée que lorsqu'elle est vraisemblable ; sinon la liste reste vide. Les valeurs du fichier sont une première proposition, à faire valider par les porteurs de chaque spécification.</p>
+
+<h5 id="format-des-champs">Format des champs</h5>
+
+<table>
+  <thead>
+    <tr>
+      <th>Champ</th>
+      <th>Format</th>
+      <th>Valeurs</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">titre</code>, <code class="language-plaintext highlighter-rouge">description</code>, <code class="language-plaintext highlighter-rouge">version</code>, <code class="language-plaintext highlighter-rouge">dateDernierePublication</code></td>
+      <td>Texte (<code class="language-plaintext highlighter-rouge">AAAA-MM-JJ</code> pour la date)</td>
+      <td>Libre</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">statutMaturite</code></td>
+      <td>Code</td>
+      <td><code class="language-plaintext highlighter-rouge">draft</code>, <code class="language-plaintext highlighter-rouge">public-comment</code>, <code class="language-plaintext highlighter-rouge">for-implementation</code>, <code class="language-plaintext highlighter-rouge">final-text</code>, <code class="language-plaintext highlighter-rouge">withdrawn</code>, <code class="language-plaintext highlighter-rouge">deprecated</code> (<a href="ValueSet-statut-maturite-specification-vs.html">jeu de valeurs</a>)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">standard</code></td>
+      <td>Liste de codes</td>
+      <td><code class="language-plaintext highlighter-rouge">FHIR</code>, <code class="language-plaintext highlighter-rouge">CDA</code>, <code class="language-plaintext highlighter-rouge">HL7v2</code> (<a href="ValueSet-standard-specification-vs.html">jeu de valeurs</a>)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">tag</code></td>
+      <td>Liste de codes</td>
+      <td><code class="language-plaintext highlighter-rouge">CI-SIS</code> (<a href="ValueSet-tag-specification-vs.html">jeu de valeurs</a>)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">categorie</code></td>
+      <td>Liste de codes</td>
+      <td><code class="language-plaintext highlighter-rouge">ANEST</code>, <code class="language-plaintext highlighter-rouge">AVC</code>, <code class="language-plaintext highlighter-rouge">BIO</code>, <code class="language-plaintext highlighter-rouge">CANCER</code>, <code class="language-plaintext highlighter-rouge">CARD</code>, <code class="language-plaintext highlighter-rouge">CSE</code>, <code class="language-plaintext highlighter-rouge">DISP</code>, <code class="language-plaintext highlighter-rouge">DM</code>, <code class="language-plaintext highlighter-rouge">IMG</code>, <code class="language-plaintext highlighter-rouge">MS</code>, <code class="language-plaintext highlighter-rouge">OBP</code>, <code class="language-plaintext highlighter-rouge">OPH</code>, <code class="language-plaintext highlighter-rouge">PROJ</code>, <code class="language-plaintext highlighter-rouge">REF</code>, <code class="language-plaintext highlighter-rouge">REMB</code>, <code class="language-plaintext highlighter-rouge">TLM</code>, <code class="language-plaintext highlighter-rouge">VAC</code> (<a href="ValueSet-categorie-specification-vs.html">jeu de valeurs</a>)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">domaine</code></td>
+      <td>Liste de codes</td>
+      <td><code class="language-plaintext highlighter-rouge">ITInfrastructure</code>, <code class="language-plaintext highlighter-rouge">PatientCareCoordination</code>, <code class="language-plaintext highlighter-rouge">PathologyLaboratoryMedicine</code>, <code class="language-plaintext highlighter-rouge">Pharmacy</code>, <code class="language-plaintext highlighter-rouge">Radiology</code>, <code class="language-plaintext highlighter-rouge">EyeCare</code>, <code class="language-plaintext highlighter-rouge">QualityResearchPublicHealth</code>, <code class="language-plaintext highlighter-rouge">Devices</code>, <code class="language-plaintext highlighter-rouge">ArdenSyntax</code> (<a href="ValueSet-domaine-specification-vs.html">jeu de valeurs</a>)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">liens</code></td>
+      <td>Objet</td>
+      <td>Clés <code class="language-plaintext highlighter-rouge">specification</code>, <code class="language-plaintext highlighter-rouge">historique</code>, <code class="language-plaintext highlighter-rouge">ciBuild</code>, <code class="language-plaintext highlighter-rouge">source</code> (URL) ; fusionné clé par clé avec les liens automatiques</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">porteur</code></td>
+      <td>Liste d'objets</td>
+      <td><code class="language-plaintext highlighter-rouge">name</code>, <code class="language-plaintext highlighter-rouge">contact</code> (e-mail ou lien), <code class="language-plaintext highlighter-rouge">type</code> : liste de <code class="language-plaintext highlighter-rouge">Mainteneur</code>, <code class="language-plaintext highlighter-rouge">Auteur</code>, <code class="language-plaintext highlighter-rouge">PointDeContact</code> (<a href="ValueSet-type-porteur-specification-vs.html">jeu de valeurs</a>). Remplace la liste automatique</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">masque</code></td>
+      <td>Booléen</td>
+      <td><code class="language-plaintext highlighter-rouge">true</code> pour ne pas afficher la spécification</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Les bindings du modèle sont extensibles : un code hors de ces listes reste possible, mais doit rester exceptionnel (utiliser les codes ci-dessus).</p>
+
+<h5 id="opérations-courantes">Opérations courantes</h5>
+
+<table>
+  <thead>
+    <tr>
+      <th>Je veux…</th>
+      <th>Je fais…</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Compléter ou corriger une spécification qui a un flux</td>
+      <td>Ajouter (ou compléter) son entrée dans <code class="language-plaintext highlighter-rouge">specifications</code>, avec son identifiant de package ; seules les valeurs non vides remplacent les valeurs automatiques</td>
+    </tr>
+    <tr>
+      <td>Ajouter une spécification sans flux (PDF, IG hors <code class="language-plaintext highlighter-rouge">interop.esante.gouv.fr</code>)</td>
+      <td>Ajouter une entrée dans <code class="language-plaintext highlighter-rouge">ajouts</code> avec les champs obligatoires <code class="language-plaintext highlighter-rouge">titre</code>, <code class="language-plaintext highlighter-rouge">description</code>, <code class="language-plaintext highlighter-rouge">version</code>, <code class="language-plaintext highlighter-rouge">statutMaturite</code>, <code class="language-plaintext highlighter-rouge">dateDernierePublication</code> et <code class="language-plaintext highlighter-rouge">liens.specification</code></td>
+    </tr>
+    <tr>
+      <td>Retirer un ajout quand la spécification passe au format IG</td>
+      <td>Supprimer son entrée dans <code class="language-plaintext highlighter-rouge">ajouts</code> : sinon, le script s'arrête en erreur si le même identifiant existe dans un flux</td>
+    </tr>
+    <tr>
+      <td>Masquer un package qui n'est pas une spécification</td>
+      <td>Mettre <code class="language-plaintext highlighter-rouge">masque: true</code> dans son entrée <code class="language-plaintext highlighter-rouge">specifications</code></td>
+    </tr>
+    <tr>
+      <td>Changer le porteur ou son contact</td>
+      <td>Pour une spécification : champ <code class="language-plaintext highlighter-rouge">porteur</code>. Pour toutes : <code class="language-plaintext highlighter-rouge">defauts.porteur</code> (ne s'applique qu'aux porteurs de même nom sans rôle ou sans contact, et aux spécifications sans porteur)</td>
+    </tr>
+    <tr>
+      <td>Interroger un nouveau flux</td>
+      <td>Ajouter son URL dans <code class="language-plaintext highlighter-rouge">flux</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Après la modification, le workflow « Génération du catalogue » se déclenche tout seul sur <code class="language-plaintext highlighter-rouge">main</code>. Pour tester avant de fusionner, lancer le script en local avec <code class="language-plaintext highlighter-rouge">-s</code> (voir plus bas).</p>
+
+<h4 id="règles-de-fusion-du-supplément">Règles de fusion du supplément</h4>
+
+<table>
+  <thead>
+    <tr>
+      <th>Section</th>
+      <th>Règle</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">specifications</code></td>
+      <td>La clé est l'identifiant de package. Une valeur <strong>non vide</strong> du supplément remplace la valeur automatique ; une valeur vide ne change rien. <code class="language-plaintext highlighter-rouge">liens</code> est fusionné clé par clé. Champs acceptés : <code class="language-plaintext highlighter-rouge">titre</code>, <code class="language-plaintext highlighter-rouge">description</code>, <code class="language-plaintext highlighter-rouge">dateDernierePublication</code>, <code class="language-plaintext highlighter-rouge">version</code>, <code class="language-plaintext highlighter-rouge">liens</code>, <code class="language-plaintext highlighter-rouge">standard</code>, <code class="language-plaintext highlighter-rouge">tag</code>, <code class="language-plaintext highlighter-rouge">categorie</code>, <code class="language-plaintext highlighter-rouge">domaine</code>, <code class="language-plaintext highlighter-rouge">porteur</code>, <code class="language-plaintext highlighter-rouge">masque</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">ajouts</code></td>
+      <td>Ajoute une spécification absente des flux (ex. volets CDA publiés en PDF). Champs obligatoires : <code class="language-plaintext highlighter-rouge">titre</code>, <code class="language-plaintext highlighter-rouge">description</code>, <code class="language-plaintext highlighter-rouge">version</code>, <code class="language-plaintext highlighter-rouge">statutMaturite</code>, <code class="language-plaintext highlighter-rouge">dateDernierePublication</code> et <code class="language-plaintext highlighter-rouge">liens.specification</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">defauts.porteur</code></td>
+      <td>Porteur appliqué à toutes les spécifications, y compris les ajouts. Un porteur de même nom sans rôle reçoit les rôles par défaut (son contact est conservé s'il existe) ; une spécification sans aucun porteur reçoit le porteur par défaut. Les valeurs saisies explicitement priment</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Les éléments absents des flux et du supplément sont <strong>omis</strong> du JSON : le JSON FHIR n'admet ni <code class="language-plaintext highlighter-rouge">null</code> ni tableau vide.</p>
+
+<h4 id="erreurs-et-avertissements">Erreurs et avertissements</h4>
+
+<p>Le script <strong>s'arrête en erreur</strong> (code de sortie non nul, donc le workflow échoue) dans ces cas :</p>
+
+<ul>
+  <li>un <code class="language-plaintext highlighter-rouge">identifiant</code> apparaît deux fois dans le catalogue ;</li>
+  <li>le supplément contient deux fois la même clé YAML (le YAML standard garderait silencieusement la dernière) ;</li>
+  <li>un ajout manuel porte un identifiant déjà présent (dans un flux ou dans un autre ajout) ;</li>
+  <li>un ajout manuel ne renseigne pas tous les champs obligatoires ;</li>
+  <li>le fichier de supplément est introuvable, ou sa section <code class="language-plaintext highlighter-rouge">flux</code> est absente ou vide.</li>
+</ul>
+
+<p>Les autres anomalies sont des <strong>avertissements</strong> visibles dans les logs, sans arrêt : flux, <code class="language-plaintext highlighter-rouge">ImplementationGuide</code> ou <code class="language-plaintext highlighter-rouge">package-list.json</code> inaccessible, version du titre différente de celle du lien, version non semver, identifiant ou champ inconnu dans le supplément.</p>
+
+<h4 id="scripts-et-workflows">Scripts et workflows</h4>
+
+<table>
+  <thead>
+    <tr>
+      <th>Élément</th>
+      <th>Rôle</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/nriss/metadata-interop-catalog/blob/main/scripts/generate_catalog.py"><code class="language-plaintext highlighter-rouge">scripts/generate_catalog.py</code></a></td>
+      <td>Génère le catalogue au format JSON (seule dépendance : PyYAML)</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/nriss/metadata-interop-catalog/blob/main/input/data/catalogue-supplement.yml"><code class="language-plaintext highlighter-rouge">input/data/catalogue-supplement.yml</code></a></td>
+      <td>Liste des flux, porteur par défaut, valeurs complémentaires et spécifications ajoutées à la main</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/nriss/metadata-interop-catalog/blob/main/scripts/validate_catalog.sh"><code class="language-plaintext highlighter-rouge">scripts/validate_catalog.sh</code></a></td>
+      <td>Valide le catalogue avec le <a href="https://github.com/hapifhir/org.hl7.fhir.core">validateur FHIR</a> contre le modèle logique <a href="StructureDefinition-specification-metadata-list.html"><code class="language-plaintext highlighter-rouge">SpecificationMetadataList</code></a> (Java 17+)</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/nriss/metadata-interop-catalog/actions/workflows/generate-catalog.yml">Workflow « Génération du catalogue »</a> (<a href="https://github.com/nriss/metadata-interop-catalog/blob/main/.github/workflows/generate-catalog.yml">source</a>)</td>
+      <td>Génère, valide et commite le catalogue, puis relance le build de l'IG</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/nriss/metadata-interop-catalog/blob/main/input/examples/SpecificationMetadataList.json"><code class="language-plaintext highlighter-rouge">input/examples/SpecificationMetadataList.json</code></a></td>
+      <td>Catalogue généré, commité par le workflow ci-dessus et affiché dans l'IG</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/nriss/metadata-interop-catalog/actions/workflows/fhir-workflows.yml">Workflow « CI-build »</a> (<a href="https://github.com/nriss/metadata-interop-catalog/blob/main/.github/workflows/fhir-workflows.yml">source</a>)</td>
+      <td>Construit et publie cet IG</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Le workflow « Génération du catalogue » se déclenche tous les jours à 05:00 UTC, à chaque push sur <code class="language-plaintext highlighter-rouge">main</code> qui modifie le script, le supplément ou le workflow, et à la demande. Il :</p>
+
+<ol>
+  <li>installe PyYAML et exécute le script ;</li>
+  <li>valide le catalogue avec le validateur FHIR. Cette étape est <strong>bloquante</strong> : à la moindre erreur de validation, le workflow échoue (le rapport, avec le nombre d'erreurs par type, est dans le résumé du job) et le catalogue n'est pas commité ;</li>
+  <li>vérifie que le fichier contient des spécifications ;</li>
+  <li>si le catalogue a changé et que le workflow tourne sur <code class="language-plaintext highlighter-rouge">main</code>, le commite dans <code class="language-plaintext highlighter-rouge">input/examples/SpecificationMetadataList.json</code> (déclaré comme instance dans <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>) ;</li>
+  <li>dans ce cas, appelle le workflow « CI-build » sur ce commit : un commit poussé par le workflow ne déclenche pas lui-même de build, et cela met à jour l'IG publiée sur GitHub Pages. Sans changement du catalogue, aucun commit ni build n'est fait.</li>
+</ol>
+
+<h4 id="utilisation-en-local">Utilisation en local</h4>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>pip <span class="nb">install </span>pyyaml
+python3 scripts/generate_catalog.py <span class="nt">-o</span> specifications.json
+scripts/validate_catalog.sh specifications.json
+</code></pre></div></div>
+
+<p>Le script accepte aussi <code class="language-plaintext highlighter-rouge">-s &lt;supplément.yml&gt;</code> pour utiliser un autre fichier de supplément. <code class="language-plaintext highlighter-rouge">validate_catalog.sh</code> télécharge le validateur et le <code class="language-plaintext highlighter-rouge">package.tgz</code> publié de cet IG (branche <code class="language-plaintext highlighter-rouge">main</code>).</p>
+
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div style="background-color:var(--footer-nav-bg-color)">
+        <table style="width:100%">
+          <tbody>
+            <tr>
+              <td style="text-align:var(--ig-left);">&#xA0;
+
+                <a href="index.html">&lt; prev</a>
+
+              </td>
+              <td style="text-align:center">
+                <a href="#top">top</a>
+              </td>
+              <td style="text-align:var(--ig-right);">&#xA0;
+
+                <a href="alimentation-metadonnees.html">next ></a>
+
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2020+ <a style="color:var(--footer-hyperlink-text-color)" href="https://esante.gouv.fr">Agence du Numérique en Santé (ANS) - 2-10 Rue d&#39;Oradour-sur-Glane, 75015 Paris</a>.  
+          Package ans.fhir.fr.metadata-interop-catalog#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-21 13:54:00 +0000">
+    2026-12-21
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+            Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+<a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+<a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/history.html">Historique des versions</a>
+<a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://interop.esante.gouv.fr/ig/documentation">Documentation</a>
+ | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://github.com/nriss/metadata-interop-catalog/issues/new">New Issue</a>
+
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+
+  <!-- Ajout ANS -->
+  <script src="assets/js/app.js" type="text/javascript"> </script>
+  <script src="assets/js/vendor.js" type="text/javascript"> </script>
+  <!-- Fin ajout ANS -->
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  <!-- AJOUT ANS -->
+
+<footer class="footer footer-principal" role="contentinfo">
+  <div class="footer__region1">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-6 col-lg-4 text-center text-md-left">
+          <div class="logos">        
+            <div class="logo logo--0">
+              <a href="https://solidarites-sante.gouv.fr" title="Ministère des Solidarités et de la Santé (nouvelle fenêtre)" target="_blank" rel="nofollow">
+                
+                <img src="assets/images/logo-ministere.svg" alt="Ministère des Solidarités et de la Santé" width="133" height="77" loading="lazy" />
+                
+              </a>
+            </div>
+        
+            <div class="logo logo--1">
+              <a href="https://esante.gouv.fr/" title="Agence du numérique en santé (nouvelle fenêtre)" target="_blank" rel="nofollow">
+                
+                <img src="assets/images/logo-ANS-footer.svg" alt="Agence du numérique en santé" width="106" height="74" loading="lazy" />
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4 text-center text-md-left">
+          <p class="footer__title">Agence du Numérique en Santé</p>
+          <p>2-10 Rue d'Oradour-sur-Glane 75015 Paris</p>
+
+          <!-- <div class="m-social">
+            <ul class="m-social__list">        
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://www.linkedin.com/company/agence-du-numerique-en-sante/" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-linkedin" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#linkedin"></use></svg>
+                  </div>
+                  <span class="sr-only">linkedin</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://twitter.com/esante_gouv_fr" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-twitter" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#twitter"></use></svg>
+                  </div>
+                  <span class="sr-only">twitter</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://www.youtube.com/channel/UCd1zuSaU5cE1lRCpwv_HSMA" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-youtube" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#youtube"></use></svg>
+                  </div>
+                  <span class="sr-only">youtube</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://esante.gouv.fr/rss.xml" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-rss" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#rss"></use></svg>
+                  </div>
+                  <span class="sr-only">rss</span>
+                </a>
+              </li>
+            </ul>
+          </div> -->
+        </div>
+        
+        <div class="col-6 col-lg-4">
+          <ul class="footer-list">
+            <li class="footer-list__item footer-list__item--hasIcon">
+              <a href="mailto:ci-sis@esante.gouv.fr" class="mailto-link">
+                <svg class="svg-icon svg-angle-right" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#angle-right"></use></svg>Contact</a>
+              </li>
+              <!-- <li class="footer-list__item">
+                <a href="https://interop-pprod.esante.gouv.fr/ci-sis-specifications/wp-content/uploads/CGU_espace_de_tests_v1.1.pdf" class="file-link">Mentions légales</a>
+              </li>
+               -->
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    
+    <!-- <div class="footer__region2">
+      <div class="container">
+        <div class="footer-contentinfo">
+          <ul class="footer-list footer-list--inline">
+
+          </ul>
+        </div>
+      </div>
+    </div> -->
+  </footer>
+  </body>
+</html>
+

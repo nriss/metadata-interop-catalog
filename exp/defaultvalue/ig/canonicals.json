@@ -1,0 +1,91 @@
+[{
+  "id" : "categorie-specification-cs",
+  "type" : "CodeSystem",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+  "version" : "0.1.0",
+  "name" : "CategorieSpecificationCS"
+},
+{
+  "id" : "domaine-specification-cs",
+  "type" : "CodeSystem",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+  "version" : "0.1.0",
+  "name" : "DomaineSpecificationCS"
+},
+{
+  "id" : "standard-specification-cs",
+  "type" : "CodeSystem",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs",
+  "version" : "0.1.0",
+  "name" : "StandardSpecificationCS"
+},
+{
+  "id" : "tag-specification-cs",
+  "type" : "CodeSystem",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs",
+  "version" : "0.1.0",
+  "name" : "TagSpecificationCS"
+},
+{
+  "id" : "type-porteur-specification-cs",
+  "type" : "CodeSystem",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs",
+  "version" : "0.1.0",
+  "name" : "TypePorteurSpecificationCS"
+},
+{
+  "id" : "ans.fhir.fr.metadata-interop-catalog",
+  "type" : "ImplementationGuide",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ImplementationGuide/ans.fhir.fr.metadata-interop-catalog",
+  "version" : "0.1.0",
+  "name" : "MetadataInteropCatalog"
+},
+{
+  "id" : "specification-metadata",
+  "type" : "StructureDefinition",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/StructureDefinition/specification-metadata",
+  "version" : "0.1.0",
+  "name" : "SpecificationMetadata"
+},
+{
+  "id" : "specification-metadata-list",
+  "type" : "StructureDefinition",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/StructureDefinition/specification-metadata-list",
+  "version" : "0.1.0",
+  "name" : "SpecificationMetadataList"
+},
+{
+  "id" : "categorie-specification-vs",
+  "type" : "ValueSet",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/categorie-specification-vs",
+  "version" : "0.1.0",
+  "name" : "CategorieSpecificationVS"
+},
+{
+  "id" : "domaine-specification-vs",
+  "type" : "ValueSet",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/domaine-specification-vs",
+  "version" : "0.1.0",
+  "name" : "DomaineSpecificationVS"
+},
+{
+  "id" : "standard-specification-vs",
+  "type" : "ValueSet",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/standard-specification-vs",
+  "version" : "0.1.0",
+  "name" : "StandardSpecificationVS"
+},
+{
+  "id" : "tag-specification-vs",
+  "type" : "ValueSet",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/tag-specification-vs",
+  "version" : "0.1.0",
+  "name" : "TagSpecificationVS"
+},
+{
+  "id" : "type-porteur-specification-vs",
+  "type" : "ValueSet",
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/type-porteur-specification-vs",
+  "version" : "0.1.0",
+  "name" : "TypePorteurSpecificationVS"
+}]

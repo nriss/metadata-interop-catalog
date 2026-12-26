@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="statut-maturite-specification-vs"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ValueSet statut-maturite-specification-vs</b></p><a name="en-statut-maturite-specification-vs"> </a><a name="en-hcstatut-maturite-specification-vs"> </a><ul><li>Include all codes defined in <a href="CodeSystem-statut-maturite-specification-cs.html"><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></a><span title="Version is explicitly stated to be 0.1.0"> version &#x1F4CD;0.1.0</span></li></ul></div>
+  </text>
+  <url value="https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/statut-maturite-specification-vs"/>
+  <version value="0.1.0"/>
+  <name value="StatutMaturiteSpecificationVS"/>
+  <title value="Statuts de maturité des spécifications d'interopérabilité (ValueSet)"/>
+  <status value="draft"/>
+  <date value="2026-12-26T11:27:33+00:00"/>
+  <publisher value="Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"/>
+  <contact>
+    <name value="Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://esante.gouv.fr"/>
+    </telecom>
+  </contact>
+  <description value="Statuts de maturité d'une spécification d'interopérabilité : version de travail, en concertation, pour implémentation, texte final, retirée, obsolète, tels que définis dans le [cycle de vie des spécifications](https://interop.esante.gouv.fr/ig/doctrine/cycle-de-vie.html#cycle-de-vie-des-sp%C3%A9cifications)."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="FR"/>
+      <display value="France (la)"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs"/>
+      <version value="0.1.0"/>
+    </include>
+  </compose>
+</ValueSet>

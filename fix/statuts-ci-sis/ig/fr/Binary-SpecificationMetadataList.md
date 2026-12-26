@@ -1,0 +1,2018 @@
+# Catalogue des spécifications d'interopérabilité - Catalogue de métadonnées d'interopérabilité v0.1.0
+
+## Exemple Binary: Catalogue des spécifications d'interopérabilité
+
+This content is an example of the [Liste des métadonnées de spécifications d'interopérabilité](StructureDefinition-specification-metadata-list.md) Logical Model and is not a FHIR Resource
+
+```
+
+{
+  "resourceType": "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/StructureDefinition/specification-metadata-list",
+  "specifications": [
+    {
+      "titre": "Compte-rendu d'anesthésie",
+      "description": "Compte-rendu d'anesthésie",
+      "dateDernierePublication": "2022-12-06",
+      "identifiant": "ANEST-COMPTE-RENDU-D-ANESTHESIE",
+      "version": "2022.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-compte-rendu-anesth%C3%A9sie"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "ANEST"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Compte-rendu de consultation pré-anesthésique",
+      "description": "Compte-rendu de consultation pré-anesthésique",
+      "dateDernierePublication": "2022-12-06",
+      "identifiant": "ANEST-COMPTE-RENDU-DE-CONSULTATION-PRE-ANESTHESIQUE",
+      "version": "2022.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-compte-rendu-consultation-pr%C3%A9-anesth%C3%A9sique"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "ANEST"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Accident vasculaire cérébral",
+      "description": "Accident vasculaire cérébral",
+      "dateDernierePublication": "2025-09-18",
+      "identifiant": "AVC",
+      "version": "2022.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-avc-accident-vasculaire-cerebral"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "AVC"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Compte-rendu d'examens de biologie médicale",
+      "description": "Compte-rendu d'examens de biologie médicale",
+      "dateDernierePublication": "2026-04-14",
+      "identifiant": "BIO-CR-BIO",
+      "version": "2024.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-cr-bio-compte-rendu-dexamens-de-biologie-medicale"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "BIO"
+      ],
+      "domaine": [
+        "PathologyLaboratoryMedicine"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Test rapide d'orientation diagnostique",
+      "description": "Test rapide d'orientation diagnostique",
+      "dateDernierePublication": "2026-11-10",
+      "identifiant": "BIO-TROD",
+      "version": "2024.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-bio-trod"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "BIO"
+      ],
+      "domaine": [
+        "PathologyLaboratoryMedicine"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Compte-rendu de génétique moléculaire",
+      "description": "Compte-rendu de génétique moléculaire",
+      "dateDernierePublication": "2022-12-06",
+      "identifiant": "CANCER-CR-GM",
+      "version": "2022.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-cr-gm-compte-rendu-de-genetique-moleculaire"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CANCER"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Dématérialisation de la seconde lecture de mammographie",
+      "description": "Dématérialisation de la seconde lecture de mammographie",
+      "dateDernierePublication": "2025-03-12",
+      "identifiant": "CANCER-D2LM",
+      "version": "2022.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-cancer-d2lm-dematerialisation-de-la-seconde-lecture-de-mammographie"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CANCER"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Fiche de réunion de concertation pluridisciplinaire",
+      "description": "Fiche de réunion de concertation pluridisciplinaire",
+      "dateDernierePublication": "2025-08-27",
+      "identifiant": "CANCER-FRCP",
+      "version": "2025.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-frcp-fiche-de-reunion-de-concertation-pluridisciplinaire"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CANCER"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Programme personnalisé de soins en cancérologie",
+      "description": "Programme personnalisé de soins en cancérologie",
+      "dateDernierePublication": "2025-08-27",
+      "identifiant": "CANCER-PPS",
+      "version": "2025.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-cancer-pps-programme-personnalise-de-soins-en-cancerologie"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CANCER"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Cardiologie : Fiches patient à risque en cardiologie",
+      "description": "Cardiologie : Fiches patient à risque en cardiologie",
+      "dateDernierePublication": "2025-03-25",
+      "identifiant": "CARD-F-PRC",
+      "version": "2022.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-card-f-prc-cardiologie-fiches-patient-risque-en-cardiologie"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CARD"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Données de remboursement",
+      "description": "Données de remboursement",
+      "dateDernierePublication": "2024-05-17",
+      "identifiant": "CNAM-HR",
+      "version": "2021.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-cnam-hr-historique-des-remboursements"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REMB"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "3ème certificat de santé de l'enfant",
+      "description": "3ème certificat de santé de l'enfant",
+      "dateDernierePublication": "2026-09-04",
+      "identifiant": "CSE-CS24",
+      "version": "2025.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CSE"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "1er certificat de santé de l'enfant",
+      "description": "1er certificat de santé de l'enfant",
+      "dateDernierePublication": "2026-07-23",
+      "identifiant": "CSE-CS8",
+      "version": "2026.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CSE"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "2ème certificat de santé de l'enfant",
+      "description": "2ème certificat de santé de l'enfant",
+      "dateDernierePublication": "2026-07-23",
+      "identifiant": "CSE-CS9",
+      "version": "2025.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/certificats-de-sante-de-lenfant-volet-cse"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CSE"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Mesures de l'enfant",
+      "description": "Mesures de l'enfant",
+      "dateDernierePublication": "2023-03-07",
+      "identifiant": "CSE-MDE",
+      "version": "2023.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-cse-mesures-de-lenfant"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "CSE"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Dossier de liaison d'urgence",
+      "description": "Dossier de liaison d'urgence",
+      "dateDernierePublication": "2025-11-18",
+      "identifiant": "DLU",
+      "version": "2025.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-dlu-dossier-de-liaison-durgence"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Informations de liaison",
+      "description": "Informations de liaison",
+      "dateDernierePublication": "2022-12-06",
+      "identifiant": "IDL",
+      "version": "2022.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-idl-informations-de-liaison"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Compte-rendu d'imagerie",
+      "description": "Compte-rendu d'imagerie",
+      "dateDernierePublication": "2025-12-12",
+      "identifiant": "IMG-CR-IMG",
+      "version": "2024.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-imagerie-cr-imagerie"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "IMG"
+      ],
+      "domaine": [
+        "Radiology"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Demande d'actes d'imagerie",
+      "description": "Demande d'actes d'imagerie",
+      "dateDernierePublication": "2024-02-20",
+      "identifiant": "IMG-DA-IMG",
+      "version": "2024.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-img-demande-dactes-dimagerie"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "IMG"
+      ],
+      "domaine": [
+        "Radiology"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Synthèse médicale",
+      "description": "Synthèse médicale",
+      "dateDernierePublication": "2025-10-13",
+      "identifiant": "IPS-FR",
+      "version": "2024.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-synthese-medicale"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REF"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Modèles de contenus CDA",
+      "description": "Modèles de contenus CDA",
+      "dateDernierePublication": "2026-12-17",
+      "identifiant": "MODELES-DE-CONTENUS-CDA",
+      "version": "3.20",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-de-reference-modeles-de-contenus-cda"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REF"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Obstétrique et périnatalité",
+      "description": "Obstétrique et périnatalité",
+      "dateDernierePublication": "2024-01-03",
+      "identifiant": "OBP",
+      "version": "2024.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-obp-obstetrique-et-perinatalite"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "OBP"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Ophtalmologie - Bilan de réfraction",
+      "description": "Ophtalmologie - Bilan de réfraction",
+      "dateDernierePublication": "2022-12-21",
+      "identifiant": "OPH-BRE",
+      "version": "2022.02",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-oph-bre"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "OPH"
+      ],
+      "domaine": [
+        "EyeCare"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Compte-rendu de rétinographie",
+      "description": "Compte-rendu de rétinographie",
+      "dateDernierePublication": "2022-12-06",
+      "identifiant": "OPH-CR-RTN",
+      "version": "2022.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-oph-cr-rtn-compte-rendu-de-retinographie"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "OPH"
+      ],
+      "domaine": [
+        "EyeCare"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Set de données - maladies rares",
+      "description": "Set de données - maladies rares",
+      "dateDernierePublication": "2025-12-10",
+      "identifiant": "SDM-MR",
+      "version": "2025.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-sdm-mr-set-de-donnees-minimum-maladies-rares"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Structuration minimale des documents de santé",
+      "description": "Structuration minimale des documents de santé",
+      "dateDernierePublication": "2026-05-05",
+      "identifiant": "STRUCTURATION-MINIMALE-DES-DOCUMENTS-DE-SANTE",
+      "version": "1.16.8",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-structuration-minimale-de-documents-de-sante"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REF"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Télémédecine",
+      "description": "Télémédecine",
+      "dateDernierePublication": "2026-05-05",
+      "identifiant": "TLM",
+      "version": "2026.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-tlm-telemedecine"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "TLM"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Vaccination",
+      "description": "Vaccination",
+      "dateDernierePublication": "2026-03-02",
+      "identifiant": "VAC",
+      "version": "2023.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/node/12535"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "VAC"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "FR Document Core (CDA)",
+      "description": "Volet CDA du guide d'implémentation Document Core.",
+      "dateDernierePublication": "2026-11-17",
+      "identifiant": "ans.cda.fr.document-core",
+      "version": "0.1.0-ballot",
+      "statutMaturite": "public-comment",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/cda/document-core/history.html",
+        "ciBuild": "https://ansforge.github.io/interop-IG-cda-document-core/main/ig",
+        "source": "https://github.com/ansforge/interop-IG-cda-document-core",
+        "specification": "https://interop.esante.gouv.fr/ig/cda/document-core/"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REF"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Médicosocial - Transfert de données DUI CDA",
+      "description": "Ce document présente les spécifications fonctionnelles et techniques du volet « Transfert de Données DUI » (TDDUI). Ces dernières spécifient le contenu CDA et le transport des données DUI d'un logiciel DUI (SSIAD) vers un SI tiers.",
+      "dateDernierePublication": "2025-08-01",
+      "identifiant": "ans.cda.fr.tddui",
+      "version": "1.0.1",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/cda/tddui/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-contenu-cda-medicosocial-transfert-donnees-dui/main/ig/",
+        "source": "https://github.com/ansforge/IG-contenu-cda-medicosocial-transfert-donnees-dui",
+        "specification": "https://interop.esante.gouv.fr/ig/cda/tddui/"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "MS"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Annuaire Santé",
+      "description": "Ressources de conformité basées sur le modèle d'exposition de l'Annuaire Santé.",
+      "dateDernierePublication": "2025-04-14",
+      "identifiant": "ans.fhir.fr.annuaire",
+      "version": "1.1.0",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/annuaire/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-annuaire/ig/main",
+        "source": "https://github.com/ansforge/IG-fhir-annuaire",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/annuaire/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "PROJ"
+      ],
+      "domaine": [
+        "ITInfrastructure"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "monserviceclient.annuaire@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Cahier De Liaison",
+      "description": "Publication 3.0.1 du guide d'implémentation cahier de liaison",
+      "dateDernierePublication": "2026-07-21",
+      "identifiant": "ans.fhir.fr.cdl",
+      "version": "3.0.1",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/cdl/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-cdl-de-sante/main/ig",
+        "source": "https://github.com/ansforge/IG-fhir-cdl-de-sante",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/cdl/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Cercle De Soins",
+      "description": "Publication 2.0.1 du guide d'implémentation cercle de soins",
+      "dateDernierePublication": "2025-11-17",
+      "identifiant": "ans.fhir.fr.cds",
+      "version": "2.0.1",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/cds/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-mesures-de-sante/main/ig",
+        "source": "https://github.com/ansforge/IG-fhir-mesures-de-sante",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/cds/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "FR Document Core (FHIR)",
+      "description": "Volet FHIR du guide d'implémentation Document Core.",
+      "dateDernierePublication": "2026-11-17",
+      "identifiant": "ans.fhir.fr.document-core",
+      "version": "0.1.0-ballot",
+      "statutMaturite": "public-comment",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/document-core/history.html",
+        "ciBuild": "https://ansforge.github.io/interop-IG-fhir-document-core/main/ig",
+        "source": "https://github.com/ansforge/interop-IG-fhir-document-core",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/document-core/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REF"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Essais CLiniques Accessibles Interconnectés pour la Recherche ouverts à l'Ecosystème",
+      "description": "Implementation Guide pour définir l'API FHIR pour ECLAIRE (Essais CLiniques Accessibles Interconnectés pour la Recherche ouverts à l'Ecosystème)",
+      "dateDernierePublication": "2024-02-26",
+      "identifiant": "ans.fhir.fr.eclaire",
+      "version": "0.3.0",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/eclaire/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-essais-cliniques/ig/main/",
+        "source": "https://github.com/ansforge/IG-fhir-essais-cliniques",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/eclaire/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "categorie": [
+        "PROJ"
+      ],
+      "domaine": [
+        "QualityResearchPublicHealth"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Guide d'implémentation de la ePrescription",
+      "description": "Première publication en concertation publique de ce guide d'implémentation sur la prescription électronique de médicaments",
+      "dateDernierePublication": "2026-05-11",
+      "identifiant": "ans.fhir.fr.eprescription",
+      "version": "1.1.0-ballot",
+      "statutMaturite": "public-comment",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/eprescription/history.html",
+        "ciBuild": "https://ansforge.github.io/interop-ig-fhir-ePrescription/main/ig",
+        "source": "https://github.com/ansforge/interop-ig-fhir-ePrescription",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/eprescription/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "domaine": [
+        "Pharmacy"
+      ],
+      "porteur": [
+        {
+          "name": "InteropSanté",
+          "contact": "http://interopsante.org/",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Gestion d'Agendas Partagés (GAP)",
+      "description": "Première version de la documentation du volet CI-SIS Gestion d'Agendas Partagés au format IG.",
+      "dateDernierePublication": "2024-04-29",
+      "identifiant": "ans.fhir.fr.gap",
+      "version": "3.0.0",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/gap/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-gestion-agendas-partages/ig/main",
+        "source": "https://github.com/ansforge/IG-fhir-gestion-agendas-partages",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/gap/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "domaine": [
+        "PatientCareCoordination"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Guide d'implémentation FHIR - Mesures de santé",
+      "description": "Publication 3.2.0 du guide d'implémentation Mesures de Santé",
+      "dateDernierePublication": "2026-02-18",
+      "identifiant": "ans.fhir.fr.mesures",
+      "version": "3.2.0",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/mesures/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-mesures-de-sante/ig/main",
+        "source": "https://github.com/ansforge/IG-fhir-mesures-de-sante",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/mesures/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "API Messagerie Sécurisée de Santé (MSSanté)",
+      "description": "Implementation Guide décrivant l'API FHIR pour la messagerie sécurisée de santé (MSSanté)",
+      "dateDernierePublication": "2026-10-09",
+      "identifiant": "ans.fhir.fr.mss",
+      "version": "0.1.0",
+      "statutMaturite": "for-implementation",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/mss/history.html",
+        "ciBuild": "https://ansforge.github.io/interop-ig-fhir-api-messagerie-securisee-sante/main/ig",
+        "source": "https://github.com/ansforge/interop-ig-fhir-api-messagerie-securisee-sante",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/mss/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "categorie": [
+        "PROJ"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Notification d'Événements",
+      "description": "Ce guide décrit les mechanismes de notification d'évènements.",
+      "dateDernierePublication": "2026-03-13",
+      "identifiant": "ans.fhir.fr.nde",
+      "version": "3.0.0",
+      "statutMaturite": "for-implementation",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/nde/history.html",
+        "ciBuild": "https://ansforge.github.io/interop-ig-fhir-notification-evenements/main/ig/",
+        "source": "https://github.com/ansforge/interop-ig-fhir-notification-evenements",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/nde/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "domaine": [
+        "ITInfrastructure"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Partage de Documents de Santé en mobilité (PDSm)",
+      "description": "Guide d`Implémentation FHIR de partage de documents de santé en mobilité.",
+      "dateDernierePublication": "2026-01-15",
+      "identifiant": "ans.fhir.fr.pdsm",
+      "version": "3.1.1",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/pdsm/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-partage-de-documents-de-sante/ig/main",
+        "source": "https://github.com/ansforge/IG-fhir-partage-de-documents-de-sante",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/pdsm/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "domaine": [
+        "ITInfrastructure"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Répertoire national de l’Offre et des Ressources en santé et accompagnement médico-social",
+      "description": "Ressources de conformité basées sur le modèle d'exposition 3.0.1 du ROR",
+      "dateDernierePublication": "2026-04-29",
+      "identifiant": "ans.fhir.fr.ror",
+      "version": "0.7.0",
+      "statutMaturite": "for-implementation",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/ror/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-repertoire-offre-ressources-sante/ig/main",
+        "source": "https://github.com/ansforge/IG-fhir-repertoire-offre-ressources-sante",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/ror/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "categorie": [
+        "PROJ"
+      ],
+      "domaine": [
+        "ITInfrastructure"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Référentiel Unique de l'Interopérabilité du Médicament",
+      "description": "Référentiel Unique de l'Interopérabilité du Médicament (RUIM) - Guide d'implémentation FHIR pour la standardisation des données médicament en France",
+      "dateDernierePublication": "2026-03-30",
+      "identifiant": "ans.fhir.fr.ruim",
+      "version": "0.0.1",
+      "statutMaturite": "for-implementation",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/ruim/history.html",
+        "ciBuild": "https://ansforge.github.io/interop-ig-fhir-referentiel-medicament/main/ig",
+        "source": "https://github.com/ansforge/interop-ig-fhir-referentiel-medicament",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/ruim/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "domaine": [
+        "Pharmacy"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Service d'Accès aux Soins",
+      "description": "Publication 1.2.0 du guide d'implémentation Service d'accès aux soins. Cette release ajoute la spécification de redescente des informations de RDV aux LRM",
+      "dateDernierePublication": "2025-11-24",
+      "identifiant": "ans.fhir.fr.sas",
+      "version": "1.2.0",
+      "statutMaturite": "for-implementation",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/sas/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir/service-acces-aux-soins/main/ig",
+        "source": "https://github.com/ansforge/IG-fhir",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/sas/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "PROJ"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Médicosocial - Suivi Décisions Orientation",
+      "description": "Ce document présente les spécifications techniques du volet « SI-ESMS » (ST SI-ESMS). Ces dernières spécifient les échanges d’information entre le Système d’Information de Suivi des Orientations (SI-SdO) et le Système d'Information des Etablissements et Services Médico-Sociaux (SI-ESMS) suite à une notification de décision d’orientation prise par la Commission des Droits et de l’Autonomie des Personnes Handicapées (CDAPH).",
+      "dateDernierePublication": "2026-06-29",
+      "identifiant": "ans.fhir.fr.sdo",
+      "version": "4.0.7",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/sdo/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-medicosocial-suivi-decisions-orientation/ig/main",
+        "source": "https://github.com/ansforge/IG-fhir-medicosocial-suivi-decisions-orientation",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/sdo/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "categorie": [
+        "MS"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Médicosocial - Transfert de données DUI",
+      "description": "Ce document présente les spécifications fonctionnelles et techniques du volet « Transfert de Données DUI » (TDDUI). Ces dernières spécifient le contenu et le transport des données DUI d'un logiciel DUI vers un autre logiciel DUI ou un SI tiers.",
+      "dateDernierePublication": "2026-07-22",
+      "identifiant": "ans.fhir.fr.tddui",
+      "version": "2.4.0",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/tddui/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-medicosocial-transfert-donnees-dui/ig/main/",
+        "source": "https://github.com/ansforge/IG-fhir-medicosocial-transfert-donnees-dui",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/tddui/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "MS"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "ANS - Traçabilité des événements",
+      "description": "Ce guide décrit les échanges de données de santé dans le domaine de la traçabilité des événements",
+      "dateDernierePublication": "2026-03-13",
+      "identifiant": "ans.fhir.fr.tde",
+      "version": "2.0.0",
+      "statutMaturite": "for-implementation",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/tde/history.html",
+        "ciBuild": "https://ansforge.github.io/interop-ig-fhir-tracabilite-evenements/main/ig",
+        "source": "https://github.com/ansforge/interop-ig-fhir-tracabilite-evenements",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/tde/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "domaine": [
+        "ITInfrastructure"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Traçabilité des Dispositifs Médicaux Implantables",
+      "description": "Ce guide d’implémentation (IG) décrit les mécanismes d’interopérabilité permettant d’assurer la traçabilité des dispositifs médicaux implantables (DMI) au sein d’un établissement de santé.",
+      "dateDernierePublication": "2026-03-05",
+      "identifiant": "ans.fhir.fr.tdmi",
+      "version": "3.0.0-ballot",
+      "statutMaturite": "public-comment",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/tdmi/history.html",
+        "ciBuild": "https://ansforge.github.io/interop-ig-fhir-tracabilite-dmi/main/ig/",
+        "source": "https://github.com/ansforge/interop-ig-fhir-tracabilite-dmi",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/tdmi/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "DM"
+      ],
+      "domaine": [
+        "Devices"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Guide d'implémentation de la télésurveillance",
+      "description": "Publication 0.1.0 du guide d'implémentation télésurveillance",
+      "dateDernierePublication": "2024-10-10",
+      "identifiant": "ans.fhir.fr.telesurveillance",
+      "version": "0.1.0",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/fhir/telesurveillance/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-telesurveillance-de-sante/main/ig",
+        "source": "https://github.com/ansforge/IG-fhir-telesurveillance-de-sante",
+        "specification": "https://interop.esante.gouv.fr/ig/fhir/telesurveillance/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "categorie": [
+        "TLM"
+      ],
+      "domaine": [
+        "Devices"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Doctrine et gouvernance du cadre d'interopérabilité des systèmes d'informations en santé (CI-SIS)",
+      "description": "Version intégrant le traitement de retours de [concertation](https://participez.esante.gouv.fr/project/mise-a-jour-de-la-gouvernance-et-de-la-doctrine-du-ci-sis/presentation/presentation)",
+      "dateDernierePublication": "2025-06-30",
+      "identifiant": "ans.fr.doctrine",
+      "version": "0.1.0",
+      "statutMaturite": "for-implementation",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/doctrine/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-doctrine-ci-sis/main/ig/",
+        "source": "https://github.com/ansforge/IG-doctrine-ci-sis",
+        "specification": "https://interop.esante.gouv.fr/ig/doctrine/"
+      },
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REF"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "FR Document Core (Modèle métier)",
+      "description": "Volet modèle métier du guide d'implémentation Document Core.",
+      "dateDernierePublication": "2026-11-18",
+      "identifiant": "ans.fr.document-core",
+      "version": "0.1.0-ballot",
+      "statutMaturite": "public-comment",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/document-core/history.html",
+        "ciBuild": "https://ansforge.github.io/interop-IG-metier-document-core/main/ig",
+        "source": "https://github.com/ansforge/interop-IG-metier-document-core",
+        "specification": "https://interop.esante.gouv.fr/ig/document-core/"
+      },
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "REF"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Documentation des guides d'implémentation de l'ANS",
+      "description": "Documentation des guides d'implémentation de l'ANS",
+      "dateDernierePublication": "2026-06-18",
+      "identifiant": "ans.fr.documentation",
+      "version": "0.1.11",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/documentation/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-documentation/ig/main",
+        "source": "https://github.com/ansforge/IG-documentation",
+        "specification": "https://interop.esante.gouv.fr/ig/documentation/"
+      },
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Modèle des Objets de Santé (MOS)",
+      "description": "Le Modèle des Objets de Santé (MOS) est le référentiel socle de l'interopérabilité en santé en France. Il décrit de manière homogène et neutre vis-à-vis des technologies les concepts métiers partagés entre les systèmes d'information de santé : professionnels, structures, personnes prises en charge, dispositifs médicaux, etc.",
+      "dateDernierePublication": "2026-04-20",
+      "identifiant": "ans.fr.mos",
+      "version": "0.1.0-ballot",
+      "statutMaturite": "public-comment",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/mos/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-modele-objets-sante/main/ig/",
+        "source": "https://github.com/ansforge/IG-modele-objets-sante",
+        "specification": "https://interop.esante.gouv.fr/ig/mos/"
+      },
+      "categorie": [
+        "REF"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Nomenclatures des objets de santé (NOS)",
+      "description": "Les nomenclatures des objets de Sante",
+      "dateDernierePublication": "2025-02-11",
+      "identifiant": "ans.fr.nos",
+      "version": "1.5.0",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/nos/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-NOS/ig/main/",
+        "source": "https://github.com/ansforge/IG-NOS",
+        "specification": "https://interop.esante.gouv.fr/ig/nos/"
+      },
+      "categorie": [
+        "REF"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ],
+      "masque": true
+    },
+    {
+      "titre": "Portabilité des Données LGC",
+      "description": "Architecture d'archive de portabilité des données LGC",
+      "dateDernierePublication": "2026-12-18",
+      "identifiant": "ans.fr.pdlgc",
+      "version": "0.1.0",
+      "statutMaturite": "for-implementation",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/pdlgc/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-fhir-portabilite-lgc/main/ig",
+        "source": "https://github.com/ansforge/IG-fhir-portabilite-lgc",
+        "specification": "https://interop.esante.gouv.fr/ig/pdlgc/"
+      },
+      "categorie": [
+        "PROJ"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Sécurisation de la couche transport API REST Pro Santé Connectée",
+      "description": "Prise en compte des demandes de changements sur les flux OAUTH2 : ajout de l'attribut cnf dans l'acces token API (certificate binding),suppression de l'attribut nonce dans l'access token API, correction sur la valeur de l'attribut subject_token_type dans la requête OAUTH2 token exchange, ajout d'une précision sur la valeur de l'attribut aud dans l'access token API, suppression du paramètre Authorization Basic de la requête OAUTH2 token exchange",
+      "dateDernierePublication": "2023-12-05",
+      "identifiant": "ans.fr.securisation-transport",
+      "version": "1.2.0",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/securisation-transport/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-securisation-transport-api-rest/ig/main/",
+        "source": "https://github.com/ansforge/IG-securisation-transport-api-rest",
+        "specification": "https://interop.esante.gouv.fr/ig/securisation-transport/"
+      },
+      "categorie": [
+        "REF"
+      ],
+      "domaine": [
+        "ITInfrastructure"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Terminologies  de Santé",
+      "description": "Les nomenclatures des objets de Santé sont mises à disposition du secteur santé-social par l’agence du numérique en santé",
+      "dateDernierePublication": "2026-11-02",
+      "identifiant": "ans.fr.terminologies",
+      "version": "1.15.0",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/terminologies/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-terminologie-de-sante/ig/main/",
+        "source": "https://github.com/ansforge/IG-terminologie-de-sante",
+        "specification": "https://interop.esante.gouv.fr/terminologies/"
+      },
+      "categorie": [
+        "REF"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Volet Téléradiologie",
+      "description": "Ce guide décrit les échanges de données de santé dans le domaine de la téléradiologie",
+      "dateDernierePublication": "2026-06-12",
+      "identifiant": "ans.hl7v2.fr.teleradiologie",
+      "version": "0.2.0",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/hl7v2/teleradiologie/history.html",
+        "ciBuild": "https://ansforge.github.io/interop-ig-hl7v2-teleradiologie/main/ig",
+        "source": "https://github.com/ansforge/interop-ig-hl7v2-teleradiologie",
+        "specification": "https://interop.esante.gouv.fr/ig/hl7v2/teleradiologie/"
+      },
+      "standard": [
+        "HL7v2"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "IMG"
+      ],
+      "domaine": [
+        "Radiology"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Volet Transmission au LPS de documents CDA provenant d'un courriel MSSanté",
+      "description": "Nouvelle version mineure du volet transmission au LPS d'un document CDA provenant d'un courriel MSSanté.",
+      "dateDernierePublication": "2025-03-04",
+      "identifiant": "ans.hl7v2.fr.trans-cda-mss",
+      "version": "1.1.2",
+      "statutMaturite": "for-implementation",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/hl7v2/trans-cda-mss/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-hl7v2-volet-trans-lps-doc-cda-courriel-mss/main/ig/",
+        "source": "https://github.com/ansforge/IG-hl7v2-volet-trans-lps-doc-cda-courriel-mss",
+        "specification": "https://interop.esante.gouv.fr/ig/hl7v2/trans-cda-mss/"
+      },
+      "standard": [
+        "HL7v2"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Volet de transmission d'un document CDA-R2 en HL7v2",
+      "description": "Nouvelle version mineure du volet transmission d'un document CDA-R2 en HL7v2.",
+      "dateDernierePublication": "2025-03-04",
+      "identifiant": "ans.hl7v2.fr.trans-cda-r2",
+      "version": "2.1.2",
+      "statutMaturite": "for-implementation",
+      "liens": {
+        "historique": "https://interop.esante.gouv.fr/ig/hl7v2/trans-cda-r2/history.html",
+        "ciBuild": "https://ansforge.github.io/IG-hl7v2-volet-transmission-document-cda-r2/main/ig/",
+        "source": "https://github.com/ansforge/IG-hl7v2-volet-transmission-document-cda-r2",
+        "specification": "https://interop.esante.gouv.fr/ig/hl7v2/trans-cda-r2/"
+      },
+      "standard": [
+        "HL7v2"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "https://esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "eDispensation de médicaments",
+      "description": "eDispensation de médicaments",
+      "dateDernierePublication": "2024-11-21",
+      "identifiant": "eDisp-MED",
+      "version": "2024.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-edispensation-de-medicaments"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "DISP"
+      ],
+      "domaine": [
+        "Pharmacy"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "ePrescription de produits de santé (médicaments et/ou dispositifs médicaux)",
+      "description": "ePrescription de produits de santé (médicaments et/ou dispositifs médicaux)",
+      "dateDernierePublication": "2024-11-18",
+      "identifiant": "eP-MED-DM",
+      "version": "2024.01",
+      "statutMaturite": "final-text",
+      "liens": {
+        "specification": "https://esante.gouv.fr/volet-eprescription-de-produits-de-sante-medicaments-etou-dispositifs-medicaux"
+      },
+      "standard": [
+        "CDA"
+      ],
+      "tag": [
+        "CI-SIS"
+      ],
+      "categorie": [
+        "DISP"
+      ],
+      "domaine": [
+        "Pharmacy"
+      ],
+      "porteur": [
+        {
+          "name": "ANS",
+          "contact": "ci-sis@esante.gouv.fr",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Guide d'implémentation FR Core",
+      "description": "Guide d'implémentation FR Core définissant la structuration générique de FHIR en France. Socle de référence à utiliser systématiquement dans tout projet FHIR français.",
+      "dateDernierePublication": "2026-03-25",
+      "identifiant": "hl7.fhir.fr.core",
+      "version": "2.2.0",
+      "statutMaturite": "final-text",
+      "liens": {
+        "historique": "https://hl7.fr/ig/fhir/core/history.html",
+        "ciBuild": "https://interop-sante.github.io/hl7.fhir.fr.core/main/ig",
+        "source": "https://github.com/Interop-Sante/hl7.fhir.fr.core",
+        "specification": "https://hl7.fr/ig/fhir/core/"
+      },
+      "standard": [
+        "FHIR"
+      ],
+      "categorie": [
+        "REF"
+      ],
+      "porteur": [
+        {
+          "name": "InteropSanté",
+          "contact": "fhir@interopsante.org",
+          "type": [
+            "Mainteneur",
+            "Auteur",
+            "PointDeContact"
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+```
+
+
+
+## Resource Binary Content
+
+application/json:
+
+```
+{snip}
+```

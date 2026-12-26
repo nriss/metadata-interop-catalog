@@ -1,0 +1,63 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "statut-maturite-specification-cs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"fr\" lang=\"fr\"><hr/><p><b>French</b></p><hr/><p class=\"res-header-id\"><b>Narratif généré : CodeSystem statut-maturite-specification-cs</b></p><a name=\"statut-maturite-specification-cs\"> </a><a name=\"hcstatut-maturite-specification-cs\"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage</b></td><td><b>Définition</b></td></tr><tr><td style=\"white-space:nowrap\">draft<a name=\"statut-maturite-specification-cs-draft\"> </a></td><td>Version de travail</td><td>Spécification en cours d'élaboration</td></tr><tr><td style=\"white-space:nowrap\">public-comment<a name=\"statut-maturite-specification-cs-public-comment\"> </a></td><td>En concertation</td><td>Spécification soumise à concertation (ballot)</td></tr><tr><td style=\"white-space:nowrap\">for-implementation<a name=\"statut-maturite-specification-cs-for-implementation\"> </a></td><td>Pour implémentation</td><td>Spécification stable, destinée à être mise en œuvre et à recueillir des retours</td></tr><tr><td style=\"white-space:nowrap\">final-text<a name=\"statut-maturite-specification-cs-final-text\"> </a></td><td>Texte final</td><td>Spécification validée</td></tr><tr><td style=\"white-space:nowrap\">withdrawn<a name=\"statut-maturite-specification-cs-withdrawn\"> </a></td><td>Retirée</td><td>Spécification retirée</td></tr><tr><td style=\"white-space:nowrap\">deprecated<a name=\"statut-maturite-specification-cs-deprecated\"> </a></td><td>Obsolète</td><td>Spécification dépréciée, remplacée ou à ne plus utiliser</td></tr></table></div><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem statut-maturite-specification-cs</b></p><a name=\"en-statut-maturite-specification-cs\"> </a><a name=\"en-hcstatut-maturite-specification-cs\"> </a><p>This case-sensitive code system <code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">draft<a name=\"en-statut-maturite-specification-cs-draft\"> </a></td><td>Version de travail</td><td>Spécification en cours d'élaboration</td></tr><tr><td style=\"white-space:nowrap\">public-comment<a name=\"en-statut-maturite-specification-cs-public-comment\"> </a></td><td>En concertation</td><td>Spécification soumise à concertation (ballot)</td></tr><tr><td style=\"white-space:nowrap\">for-implementation<a name=\"en-statut-maturite-specification-cs-for-implementation\"> </a></td><td>Pour implémentation</td><td>Spécification stable, destinée à être mise en œuvre et à recueillir des retours</td></tr><tr><td style=\"white-space:nowrap\">final-text<a name=\"en-statut-maturite-specification-cs-final-text\"> </a></td><td>Texte final</td><td>Spécification validée</td></tr><tr><td style=\"white-space:nowrap\">withdrawn<a name=\"en-statut-maturite-specification-cs-withdrawn\"> </a></td><td>Retirée</td><td>Spécification retirée</td></tr><tr><td style=\"white-space:nowrap\">deprecated<a name=\"en-statut-maturite-specification-cs-deprecated\"> </a></td><td>Obsolète</td><td>Spécification dépréciée, remplacée ou à ne plus utiliser</td></tr></table></div></div>"
+  },
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+  "version" : "0.1.0",
+  "name" : "StatutMaturiteSpecificationCS",
+  "title" : "Statuts de maturité des spécifications d'interopérabilité",
+  "status" : "draft",
+  "date" : "2026-12-21T13:54:07+00:00",
+  "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
+  "contact" : [{
+    "name" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://esante.gouv.fr"
+    }]
+  }],
+  "description" : "Statuts de maturité d'une spécification d'interopérabilité, tels que définis par la doctrine du CI-SIS ([Bonnes pratiques](https://interop.esante.gouv.fr/ig/documentation/mod_bonnes_pratiques.html#release-dun-ig-fhir)).\n\nCorrespondance avec le label de publication des IGs FHIR (`releaseLabel` de `sushi-config.yaml`, `status` de `publication-request.json`) :\n\n* `draft` : ci-build ;\n* `public-comment` : ballot ;\n* `for-implementation` : trial-use ;\n* `final-text` : final-text (release) ;\n* `withdrawn` ou `deprecated` : retired / withdrawn.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FR",
+      "display" : "France (la)"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 6,
+  "concept" : [{
+    "code" : "draft",
+    "display" : "Version de travail",
+    "definition" : "Spécification en cours d'élaboration"
+  },
+  {
+    "code" : "public-comment",
+    "display" : "En concertation",
+    "definition" : "Spécification soumise à concertation (ballot)"
+  },
+  {
+    "code" : "for-implementation",
+    "display" : "Pour implémentation",
+    "definition" : "Spécification stable, destinée à être mise en œuvre et à recueillir des retours"
+  },
+  {
+    "code" : "final-text",
+    "display" : "Texte final",
+    "definition" : "Spécification validée"
+  },
+  {
+    "code" : "withdrawn",
+    "display" : "Retirée",
+    "definition" : "Spécification retirée"
+  },
+  {
+    "code" : "deprecated",
+    "display" : "Obsolète",
+    "definition" : "Spécification dépréciée, remplacée ou à ne plus utiliser"
+  }]
+}
