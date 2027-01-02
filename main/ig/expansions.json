@@ -1,0 +1,1397 @@
+{
+  "resourceType" : "Bundle",
+  "id" : "03e85d8d-d2c8-4ccf-8108-0f5e8a95c640",
+  "meta" : {
+    "lastUpdated" : "2027-01-02T11:57:27.443+00:00"
+  },
+  "type" : "collection",
+  "entry" : [{
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/categorie-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"CodeSystem-categorie-specification-cs.html\">codesystem Catégories médicales des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>Ce jeu de valeur (ValueSet) contient 17 concepts</p><table class=\"codes\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-ANEST\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-ANEST\">ANEST</a></td><td/><td>Spécifications relatives à l'anesthésie et à la réanimation</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-AVC\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-AVC\">AVC</a></td><td/><td>Spécifications relatives à l'accident vasculaire cérébral</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-BIO\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-BIO\">BIO</a></td><td/><td>Spécifications relatives à la biologie</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-CANCER\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-CANCER\">CANCER</a></td><td/><td>Spécifications relatives au cancer</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-CARD\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-CARD\">CARD</a></td><td/><td>Spécifications relatives à la cardiologie</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-CSE\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-CSE\">CSE</a></td><td/><td>Spécifications relatives au carnet de santé de l'enfant</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-DISP\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-DISP\">DISP</a></td><td/><td>Spécifications relatives à la dispensation</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-DM\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-DM\">DM</a></td><td/><td>Spécifications relatives aux dispositifs médicaux</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-IMG\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-IMG\">IMG</a></td><td/><td>Spécifications relatives à l'imagerie</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-MS\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-MS\">MS</a></td><td/><td>Spécifications relatives au secteur médico-social</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-OBP\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-OBP\">OBP</a></td><td/><td>Spécifications relatives à l'obstétrique et à la périnatalité</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-OPH\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-OPH\">OPH</a></td><td/><td>Spécifications relatives à l'ophtalmologie</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-PROJ\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-PROJ\">PROJ</a></td><td/><td>Spécification d'interopérabilité dédiée à un projet (ex : Annuaire, ROR, SAS, ...)</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-REF\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-REF\">REF</a></td><td/><td>Spécification de référence, sur laquelle s'appuient d'autres spécifications</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-REMB\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-REMB\">REMB</a></td><td/><td>Spécifications relatives à l'historique de remboursement (ex : CNAM)</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-TLM\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-TLM\">TLM</a></td><td/><td>Spécifications relatives à la télémédecine</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-VAC\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-VAC\">VAC</a></td><td/><td>Spécifications relatives à la vaccination</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/categorie-specification-vs",
+      "version" : "0.1.0",
+      "name" : "CategorieSpecificationVS",
+      "title" : "Catégories médicales des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:2844bc89-78f4-4469-80ba-49ec5ebd0251",
+        "timestamp" : "2027-01-02T11:57:53+00:00",
+        "total" : 17,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "ANEST"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "AVC"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "BIO"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "CANCER"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "CARD"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "CSE"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "DISP"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "DM"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "IMG"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "MS"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "OBP"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "OPH"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "PROJ"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "REF"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "REMB"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "TLM"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "VAC"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/categorie-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"CodeSystem-categorie-specification-cs.html\">codesystem Catégories médicales des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>Ce jeu de valeur (ValueSet) contient 17 concepts</p><table class=\"codes\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-ANEST\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-ANEST\">ANEST</a></td><td/><td>Spécifications relatives à l'anesthésie et à la réanimation</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-AVC\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-AVC\">AVC</a></td><td/><td>Spécifications relatives à l'accident vasculaire cérébral</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-BIO\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-BIO\">BIO</a></td><td/><td>Spécifications relatives à la biologie</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-CANCER\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-CANCER\">CANCER</a></td><td/><td>Spécifications relatives au cancer</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-CARD\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-CARD\">CARD</a></td><td/><td>Spécifications relatives à la cardiologie</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-CSE\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-CSE\">CSE</a></td><td/><td>Spécifications relatives au carnet de santé de l'enfant</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-DISP\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-DISP\">DISP</a></td><td/><td>Spécifications relatives à la dispensation</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-DM\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-DM\">DM</a></td><td/><td>Spécifications relatives aux dispositifs médicaux</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-IMG\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-IMG\">IMG</a></td><td/><td>Spécifications relatives à l'imagerie</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-MS\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-MS\">MS</a></td><td/><td>Spécifications relatives au secteur médico-social</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-OBP\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-OBP\">OBP</a></td><td/><td>Spécifications relatives à l'obstétrique et à la périnatalité</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-OPH\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-OPH\">OPH</a></td><td/><td>Spécifications relatives à l'ophtalmologie</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-PROJ\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-PROJ\">PROJ</a></td><td/><td>Spécification d'interopérabilité dédiée à un projet (ex : Annuaire, ROR, SAS, ...)</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-REF\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-REF\">REF</a></td><td/><td>Spécification de référence, sur laquelle s'appuient d'autres spécifications</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-REMB\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-REMB\">REMB</a></td><td/><td>Spécifications relatives à l'historique de remboursement (ex : CNAM)</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-TLM\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-TLM\">TLM</a></td><td/><td>Spécifications relatives à la télémédecine</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-VAC\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-VAC\">VAC</a></td><td/><td>Spécifications relatives à la vaccination</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/categorie-specification-vs",
+      "version" : "0.1.0",
+      "name" : "CategorieSpecificationVS",
+      "title" : "Catégories médicales des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:2844bc89-78f4-4469-80ba-49ec5ebd0251",
+        "timestamp" : "2027-01-02T11:57:53+00:00",
+        "total" : 17,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "ANEST"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "AVC"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "BIO"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "CANCER"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "CARD"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "CSE"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "DISP"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "DM"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "IMG"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "MS"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "OBP"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "OPH"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "PROJ"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "REF"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "REMB"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "TLM"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "VAC"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/categorie-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-categorie-specification-cs.html\">codesystem Catégories médicales des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>This value set contains 17 concepts</p><table class=\"codes\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-ANEST\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-ANEST\">ANEST</a></td><td>Anesthésie et réanimation</td><td>Spécifications relatives à l'anesthésie et à la réanimation</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-AVC\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-AVC\">AVC</a></td><td>Accident vasculaire cérébral</td><td>Spécifications relatives à l'accident vasculaire cérébral</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-BIO\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-BIO\">BIO</a></td><td>Biologie</td><td>Spécifications relatives à la biologie</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-CANCER\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-CANCER\">CANCER</a></td><td>Cancer</td><td>Spécifications relatives au cancer</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-CARD\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-CARD\">CARD</a></td><td>Cardiologie</td><td>Spécifications relatives à la cardiologie</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-CSE\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-CSE\">CSE</a></td><td>Carnet de santé de l'enfant</td><td>Spécifications relatives au carnet de santé de l'enfant</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-DISP\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-DISP\">DISP</a></td><td>Dispensation</td><td>Spécifications relatives à la dispensation</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-DM\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-DM\">DM</a></td><td>Dispositif médical</td><td>Spécifications relatives aux dispositifs médicaux</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-IMG\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-IMG\">IMG</a></td><td>Imagerie</td><td>Spécifications relatives à l'imagerie</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-MS\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-MS\">MS</a></td><td>Médico-social</td><td>Spécifications relatives au secteur médico-social</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-OBP\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-OBP\">OBP</a></td><td>Obstétrique et périnatalité</td><td>Spécifications relatives à l'obstétrique et à la périnatalité</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-OPH\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-OPH\">OPH</a></td><td>Ophtalmologie</td><td>Spécifications relatives à l'ophtalmologie</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-PROJ\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-PROJ\">PROJ</a></td><td>Spécification des services de l'ANS</td><td>Spécification d'interopérabilité dédiée à un projet (ex : Annuaire, ROR, SAS, ...)</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-REF\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-REF\">REF</a></td><td>Spécification de Référence</td><td>Spécification de référence, sur laquelle s'appuient d'autres spécifications</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-REMB\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-REMB\">REMB</a></td><td>Historique de remboursement</td><td>Spécifications relatives à l'historique de remboursement (ex : CNAM)</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-TLM\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-TLM\">TLM</a></td><td>Télémédecine</td><td>Spécifications relatives à la télémédecine</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs-VAC\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-categorie-specification-cs.html#categorie-specification-cs-VAC\">VAC</a></td><td>Vaccination</td><td>Spécifications relatives à la vaccination</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/categorie-specification-vs",
+      "version" : "0.1.0",
+      "name" : "CategorieSpecificationVS",
+      "title" : "Catégories médicales des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:976557d8-8da2-458d-a74d-37db9280007d",
+        "timestamp" : "2027-01-02T11:57:53+00:00",
+        "total" : 17,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "ANEST",
+          "display" : "Anesthésie et réanimation"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "AVC",
+          "display" : "Accident vasculaire cérébral"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "BIO",
+          "display" : "Biologie"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "CANCER",
+          "display" : "Cancer"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "CARD",
+          "display" : "Cardiologie"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "CSE",
+          "display" : "Carnet de santé de l'enfant"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "DISP",
+          "display" : "Dispensation"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "DM",
+          "display" : "Dispositif médical"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "IMG",
+          "display" : "Imagerie"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "MS",
+          "display" : "Médico-social"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "OBP",
+          "display" : "Obstétrique et périnatalité"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "OPH",
+          "display" : "Ophtalmologie"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "PROJ",
+          "display" : "Spécification des services de l'ANS"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "REF",
+          "display" : "Spécification de Référence"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "REMB",
+          "display" : "Historique de remboursement"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "TLM",
+          "display" : "Télémédecine"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/categorie-specification-cs",
+          "code" : "VAC",
+          "display" : "Vaccination"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/domaine-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"CodeSystem-domaine-specification-cs.html\">codesystem Domaines HL7 et IHE des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>Ce jeu de valeur (ValueSet) contient 9 concepts</p><table class=\"codes\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-ITInfrastructure\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-ITInfrastructure\">ITInfrastructure</a></td><td/><td>Domaine IHE IT Infrastructure</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-PatientCareCoordination\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-PatientCareCoordination\">PatientCareCoordination</a></td><td/><td>Domaine IHE Patient Care Coordination</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-PathologyLaboratoryMedicine\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-PathologyLaboratoryMedicine\">PathologyLaboratoryMedicine</a></td><td/><td>Domaine IHE Pathology and Laboratory Medicine</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-Pharmacy\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-Pharmacy\">Pharmacy</a></td><td/><td>Domaine IHE Pharmacy</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-Radiology\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-Radiology\">Radiology</a></td><td/><td>Domaine IHE Radiology</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-EyeCare\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-EyeCare\">EyeCare</a></td><td/><td>Domaine IHE Eye Care</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-QualityResearchPublicHealth\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-QualityResearchPublicHealth\">QualityResearchPublicHealth</a></td><td/><td>Domaine IHE Quality, Research and Public Health</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-Devices\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-Devices\">Devices</a></td><td/><td>Domaine IHE Devices</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-ArdenSyntax\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-ArdenSyntax\">ArdenSyntax</a></td><td/><td>Domaine HL7 Arden Syntax for Medical Logic Systems</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/domaine-specification-vs",
+      "version" : "0.1.0",
+      "name" : "DomaineSpecificationVS",
+      "title" : "Domaines HL7 et IHE des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:f2f9be1c-0582-40ca-b3a4-97d96ca03c0b",
+        "timestamp" : "2027-01-02T11:57:53+00:00",
+        "total" : 9,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "ITInfrastructure"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "PatientCareCoordination"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "PathologyLaboratoryMedicine"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "Pharmacy"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "Radiology"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "EyeCare"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "QualityResearchPublicHealth"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "Devices"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "ArdenSyntax"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/domaine-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"CodeSystem-domaine-specification-cs.html\">codesystem Domaines HL7 et IHE des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>Ce jeu de valeur (ValueSet) contient 9 concepts</p><table class=\"codes\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-ITInfrastructure\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-ITInfrastructure\">ITInfrastructure</a></td><td/><td>Domaine IHE IT Infrastructure</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-PatientCareCoordination\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-PatientCareCoordination\">PatientCareCoordination</a></td><td/><td>Domaine IHE Patient Care Coordination</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-PathologyLaboratoryMedicine\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-PathologyLaboratoryMedicine\">PathologyLaboratoryMedicine</a></td><td/><td>Domaine IHE Pathology and Laboratory Medicine</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-Pharmacy\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-Pharmacy\">Pharmacy</a></td><td/><td>Domaine IHE Pharmacy</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-Radiology\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-Radiology\">Radiology</a></td><td/><td>Domaine IHE Radiology</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-EyeCare\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-EyeCare\">EyeCare</a></td><td/><td>Domaine IHE Eye Care</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-QualityResearchPublicHealth\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-QualityResearchPublicHealth\">QualityResearchPublicHealth</a></td><td/><td>Domaine IHE Quality, Research and Public Health</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-Devices\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-Devices\">Devices</a></td><td/><td>Domaine IHE Devices</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-ArdenSyntax\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-ArdenSyntax\">ArdenSyntax</a></td><td/><td>Domaine HL7 Arden Syntax for Medical Logic Systems</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/domaine-specification-vs",
+      "version" : "0.1.0",
+      "name" : "DomaineSpecificationVS",
+      "title" : "Domaines HL7 et IHE des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:f2f9be1c-0582-40ca-b3a4-97d96ca03c0b",
+        "timestamp" : "2027-01-02T11:57:53+00:00",
+        "total" : 9,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "ITInfrastructure"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "PatientCareCoordination"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "PathologyLaboratoryMedicine"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "Pharmacy"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "Radiology"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "EyeCare"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "QualityResearchPublicHealth"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "Devices"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "ArdenSyntax"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/domaine-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-domaine-specification-cs.html\">codesystem Domaines HL7 et IHE des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>This value set contains 9 concepts</p><table class=\"codes\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-ITInfrastructure\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-ITInfrastructure\">ITInfrastructure</a></td><td>IT Infrastructure</td><td>Domaine IHE IT Infrastructure</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-PatientCareCoordination\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-PatientCareCoordination\">PatientCareCoordination</a></td><td>Patient Care Coordination</td><td>Domaine IHE Patient Care Coordination</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-PathologyLaboratoryMedicine\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-PathologyLaboratoryMedicine\">PathologyLaboratoryMedicine</a></td><td>Pathology and Laboratory Medicine</td><td>Domaine IHE Pathology and Laboratory Medicine</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-Pharmacy\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-Pharmacy\">Pharmacy</a></td><td>Pharmacy</td><td>Domaine IHE Pharmacy</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-Radiology\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-Radiology\">Radiology</a></td><td>Radiology</td><td>Domaine IHE Radiology</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-EyeCare\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-EyeCare\">EyeCare</a></td><td>Eye Care</td><td>Domaine IHE Eye Care</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-QualityResearchPublicHealth\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-QualityResearchPublicHealth\">QualityResearchPublicHealth</a></td><td>Quality, Research and Public Health</td><td>Domaine IHE Quality, Research and Public Health</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-Devices\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-Devices\">Devices</a></td><td>Devices</td><td>Domaine IHE Devices</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs-ArdenSyntax\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-domaine-specification-cs.html#domaine-specification-cs-ArdenSyntax\">ArdenSyntax</a></td><td>HL7. The Arden Syntax for Medical Logic Systems</td><td>Domaine HL7 Arden Syntax for Medical Logic Systems</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/domaine-specification-vs",
+      "version" : "0.1.0",
+      "name" : "DomaineSpecificationVS",
+      "title" : "Domaines HL7 et IHE des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:140a49e6-887e-45bc-9cfe-afc04bac1ee7",
+        "timestamp" : "2027-01-02T11:57:53+00:00",
+        "total" : 9,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "ITInfrastructure",
+          "display" : "IT Infrastructure"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "PatientCareCoordination",
+          "display" : "Patient Care Coordination"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "PathologyLaboratoryMedicine",
+          "display" : "Pathology and Laboratory Medicine"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "Pharmacy",
+          "display" : "Pharmacy"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "Radiology",
+          "display" : "Radiology"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "EyeCare",
+          "display" : "Eye Care"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "QualityResearchPublicHealth",
+          "display" : "Quality, Research and Public Health"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "Devices",
+          "display" : "Devices"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/domaine-specification-cs",
+          "code" : "ArdenSyntax",
+          "display" : "HL7. The Arden Syntax for Medical Logic Systems"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/standard-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"CodeSystem-standard-specification-cs.html\">codesystem Standards des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>Ce jeu de valeur (ValueSet) contient 3 concepts</p><table class=\"codes\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs-FHIR\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-standard-specification-cs.html#standard-specification-cs-FHIR\">FHIR</a></td><td/><td>Spécification basée sur le standard HL7 FHIR</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs-CDA\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-standard-specification-cs.html#standard-specification-cs-CDA\">CDA</a></td><td/><td>Spécification basée sur le standard HL7 CDA</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs-HL7v2\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-standard-specification-cs.html#standard-specification-cs-HL7v2\">HL7v2</a></td><td/><td>Spécification basée sur le standard HL7 v2</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/standard-specification-vs",
+      "version" : "0.1.0",
+      "name" : "StandardSpecificationVS",
+      "title" : "Standards des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:e69808e0-9250-4051-81b2-46354c68409f",
+        "timestamp" : "2027-01-02T11:57:53+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs",
+          "code" : "FHIR"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs",
+          "code" : "CDA"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs",
+          "code" : "HL7v2"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/standard-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"CodeSystem-standard-specification-cs.html\">codesystem Standards des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>Ce jeu de valeur (ValueSet) contient 3 concepts</p><table class=\"codes\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs-FHIR\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-standard-specification-cs.html#standard-specification-cs-FHIR\">FHIR</a></td><td/><td>Spécification basée sur le standard HL7 FHIR</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs-CDA\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-standard-specification-cs.html#standard-specification-cs-CDA\">CDA</a></td><td/><td>Spécification basée sur le standard HL7 CDA</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs-HL7v2\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-standard-specification-cs.html#standard-specification-cs-HL7v2\">HL7v2</a></td><td/><td>Spécification basée sur le standard HL7 v2</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/standard-specification-vs",
+      "version" : "0.1.0",
+      "name" : "StandardSpecificationVS",
+      "title" : "Standards des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:e69808e0-9250-4051-81b2-46354c68409f",
+        "timestamp" : "2027-01-02T11:57:53+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs",
+          "code" : "FHIR"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs",
+          "code" : "CDA"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs",
+          "code" : "HL7v2"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/standard-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-standard-specification-cs.html\">codesystem Standards des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>This value set contains 3 concepts</p><table class=\"codes\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs-FHIR\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-standard-specification-cs.html#standard-specification-cs-FHIR\">FHIR</a></td><td>FHIR</td><td>Spécification basée sur le standard HL7 FHIR</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs-CDA\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-standard-specification-cs.html#standard-specification-cs-CDA\">CDA</a></td><td>CDA</td><td>Spécification basée sur le standard HL7 CDA</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs-HL7v2\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-standard-specification-cs.html#standard-specification-cs-HL7v2\">HL7v2</a></td><td>HL7v2</td><td>Spécification basée sur le standard HL7 v2</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/standard-specification-vs",
+      "version" : "0.1.0",
+      "name" : "StandardSpecificationVS",
+      "title" : "Standards des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:77a0627e-4853-419d-b0c1-1b3763ef1d60",
+        "timestamp" : "2027-01-02T11:57:53+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs",
+          "code" : "FHIR",
+          "display" : "FHIR"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs",
+          "code" : "CDA",
+          "display" : "CDA"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/standard-specification-cs",
+          "code" : "HL7v2",
+          "display" : "HL7v2"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/statut-maturite-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"CodeSystem-statut-maturite-specification-cs.html\">codesystem Statuts de maturité des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>Ce jeu de valeur (ValueSet) contient 6 concepts</p><table class=\"codes\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-draft\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-draft\">draft</a></td><td/><td>Spécification en cours d'élaboration</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-public-comment\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-public-comment\">public-comment</a></td><td/><td>Spécification soumise à concertation (ballot)</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-for-implementation\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-for-implementation\">for-implementation</a></td><td/><td>Spécification stable, destinée à être mise en œuvre et à recueillir des retours</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-final-text\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-final-text\">final-text</a></td><td/><td>Spécification validée</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-withdrawn\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-withdrawn\">withdrawn</a></td><td/><td>Spécification retirée</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-deprecated\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-deprecated\">deprecated</a></td><td/><td>Spécification dépréciée, remplacée ou à ne plus utiliser</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/statut-maturite-specification-vs",
+      "version" : "0.1.0",
+      "name" : "StatutMaturiteSpecificationVS",
+      "title" : "Statuts de maturité des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:b0b8e341-6570-470e-b6c6-4ce6f30fca14",
+        "timestamp" : "2027-01-02T11:57:53+00:00",
+        "total" : 6,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "draft"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "public-comment"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "for-implementation"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "final-text"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "withdrawn"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "deprecated"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/statut-maturite-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"CodeSystem-statut-maturite-specification-cs.html\">codesystem Statuts de maturité des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>Ce jeu de valeur (ValueSet) contient 6 concepts</p><table class=\"codes\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-draft\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-draft\">draft</a></td><td/><td>Spécification en cours d'élaboration</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-public-comment\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-public-comment\">public-comment</a></td><td/><td>Spécification soumise à concertation (ballot)</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-for-implementation\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-for-implementation\">for-implementation</a></td><td/><td>Spécification stable, destinée à être mise en œuvre et à recueillir des retours</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-final-text\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-final-text\">final-text</a></td><td/><td>Spécification validée</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-withdrawn\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-withdrawn\">withdrawn</a></td><td/><td>Spécification retirée</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-deprecated\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-deprecated\">deprecated</a></td><td/><td>Spécification dépréciée, remplacée ou à ne plus utiliser</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/statut-maturite-specification-vs",
+      "version" : "0.1.0",
+      "name" : "StatutMaturiteSpecificationVS",
+      "title" : "Statuts de maturité des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:b0b8e341-6570-470e-b6c6-4ce6f30fca14",
+        "timestamp" : "2027-01-02T11:57:53+00:00",
+        "total" : 6,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "draft"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "public-comment"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "for-implementation"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "final-text"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "withdrawn"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "deprecated"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/statut-maturite-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-statut-maturite-specification-cs.html\">codesystem Statuts de maturité des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>This value set contains 6 concepts</p><table class=\"codes\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-draft\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-draft\">draft</a></td><td>Version de travail</td><td>Spécification en cours d'élaboration</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-public-comment\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-public-comment\">public-comment</a></td><td>En concertation</td><td>Spécification soumise à concertation (ballot)</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-for-implementation\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-for-implementation\">for-implementation</a></td><td>Pour implémentation</td><td>Spécification stable, destinée à être mise en œuvre et à recueillir des retours</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-final-text\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-final-text\">final-text</a></td><td>Texte final</td><td>Spécification validée</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-withdrawn\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-withdrawn\">withdrawn</a></td><td>Retirée</td><td>Spécification retirée</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs-deprecated\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-statut-maturite-specification-cs.html#statut-maturite-specification-cs-deprecated\">deprecated</a></td><td>Obsolète</td><td>Spécification dépréciée, remplacée ou à ne plus utiliser</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/statut-maturite-specification-vs",
+      "version" : "0.1.0",
+      "name" : "StatutMaturiteSpecificationVS",
+      "title" : "Statuts de maturité des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:eed7ef05-0e27-45b9-ba49-b7d5b1ede7ce",
+        "timestamp" : "2027-01-02T11:57:54+00:00",
+        "total" : 6,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "draft",
+          "display" : "Version de travail"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "public-comment",
+          "display" : "En concertation"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "for-implementation",
+          "display" : "Pour implémentation"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "final-text",
+          "display" : "Texte final"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "withdrawn",
+          "display" : "Retirée"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/statut-maturite-specification-cs",
+          "code" : "deprecated",
+          "display" : "Obsolète"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/tag-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"CodeSystem-tag-specification-cs.html\">codesystem Tags des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>Ce jeu de valeur (ValueSet) contient 1 concepts</p><table class=\"codes\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs-CI-SIS\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-tag-specification-cs.html#tag-specification-cs-CI-SIS\">CI-SIS</a></td><td/><td>Spécification du Cadre d'Interopérabilité des Systèmes d'Information de Santé</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/tag-specification-vs",
+      "version" : "0.1.0",
+      "name" : "TagSpecificationVS",
+      "title" : "Tags des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:23cfa54d-2117-4fbb-a978-8bf80f46ece3",
+        "timestamp" : "2027-01-02T11:57:54+00:00",
+        "total" : 1,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs",
+          "code" : "CI-SIS"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/tag-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"CodeSystem-tag-specification-cs.html\">codesystem Tags des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>Ce jeu de valeur (ValueSet) contient 1 concepts</p><table class=\"codes\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs-CI-SIS\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-tag-specification-cs.html#tag-specification-cs-CI-SIS\">CI-SIS</a></td><td/><td>Spécification du Cadre d'Interopérabilité des Systèmes d'Information de Santé</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/tag-specification-vs",
+      "version" : "0.1.0",
+      "name" : "TagSpecificationVS",
+      "title" : "Tags des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:23cfa54d-2117-4fbb-a978-8bf80f46ece3",
+        "timestamp" : "2027-01-02T11:57:54+00:00",
+        "total" : 1,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs",
+          "code" : "CI-SIS"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/tag-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-tag-specification-cs.html\">codesystem Tags des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>This value set contains 1 concepts</p><table class=\"codes\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs-CI-SIS\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-tag-specification-cs.html#tag-specification-cs-CI-SIS\">CI-SIS</a></td><td>CI-SIS</td><td>Spécification du Cadre d'Interopérabilité des Systèmes d'Information de Santé</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/tag-specification-vs",
+      "version" : "0.1.0",
+      "name" : "TagSpecificationVS",
+      "title" : "Tags des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:50effb6b-2d2b-4e2a-81d8-693011959fe4",
+        "timestamp" : "2027-01-02T11:57:54+00:00",
+        "total" : 1,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/tag-specification-cs",
+          "code" : "CI-SIS",
+          "display" : "CI-SIS"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/type-porteur-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"CodeSystem-type-porteur-specification-cs.html\">codesystem Types de porteur des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>Ce jeu de valeur (ValueSet) contient 3 concepts</p><table class=\"codes\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs-Mainteneur\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-type-porteur-specification-cs.html#type-porteur-specification-cs-Mainteneur\">Mainteneur</a></td><td/><td>Porteur chargé de la maintenance de la spécification</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs-Auteur\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-type-porteur-specification-cs.html#type-porteur-specification-cs-Auteur\">Auteur</a></td><td/><td>Porteur auteur de la spécification</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs-PointDeContact\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-type-porteur-specification-cs.html#type-porteur-specification-cs-PointDeContact\">PointDeContact</a></td><td/><td>Porteur à contacter pour la spécification</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/type-porteur-specification-vs",
+      "version" : "0.1.0",
+      "name" : "TypePorteurSpecificationVS",
+      "title" : "Types de porteur des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:cf8d044f-f84f-478f-9514-603d0ba6cdb5",
+        "timestamp" : "2027-01-02T11:57:54+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs",
+          "code" : "Mainteneur"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs",
+          "code" : "Auteur"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs",
+          "code" : "PointDeContact"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/type-porteur-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion effectuée en interne basée sur <a href=\"CodeSystem-type-porteur-specification-cs.html\">codesystem Types de porteur des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>Ce jeu de valeur (ValueSet) contient 3 concepts</p><table class=\"codes\"><tr><td><b>Système</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Affichage (fr)</b></td><td><b>Définition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs-Mainteneur\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-type-porteur-specification-cs.html#type-porteur-specification-cs-Mainteneur\">Mainteneur</a></td><td/><td>Porteur chargé de la maintenance de la spécification</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs-Auteur\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-type-porteur-specification-cs.html#type-porteur-specification-cs-Auteur\">Auteur</a></td><td/><td>Porteur auteur de la spécification</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs-PointDeContact\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-type-porteur-specification-cs.html#type-porteur-specification-cs-PointDeContact\">PointDeContact</a></td><td/><td>Porteur à contacter pour la spécification</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/type-porteur-specification-vs",
+      "version" : "0.1.0",
+      "name" : "TypePorteurSpecificationVS",
+      "title" : "Types de porteur des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:cf8d044f-f84f-478f-9514-603d0ba6cdb5",
+        "timestamp" : "2027-01-02T11:57:54+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "fr"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs",
+          "code" : "Mainteneur"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs",
+          "code" : "Auteur"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs",
+          "code" : "PointDeContact"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/type-porteur-specification-vs",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion performed internally based on <a href=\"CodeSystem-type-porteur-specification-cs.html\">codesystem Types de porteur des spécifications d'interopérabilité v0.1.0 (CodeSystem)</a></p><p>This value set contains 3 concepts</p><table class=\"codes\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs-Mainteneur\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-type-porteur-specification-cs.html#type-porteur-specification-cs-Mainteneur\">Mainteneur</a></td><td>Mainteneur</td><td>Porteur chargé de la maintenance de la spécification</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs-Auteur\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-type-porteur-specification-cs.html#type-porteur-specification-cs-Auteur\">Auteur</a></td><td>Auteur</td><td>Porteur auteur de la spécification</td></tr><tr><td><a name=\"https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs-PointDeContact\"> </a><code>https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-type-porteur-specification-cs.html#type-porteur-specification-cs-PointDeContact\">PointDeContact</a></td><td>Point de contact</td><td>Porteur à contacter pour la spécification</td></tr></table></div>"
+      },
+      "url" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/ValueSet/type-porteur-specification-vs",
+      "version" : "0.1.0",
+      "name" : "TypePorteurSpecificationVS",
+      "title" : "Types de porteur des spécifications d'interopérabilité (ValueSet)",
+      "status" : "draft",
+      "date" : "2027-01-02T11:57:27+00:00",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "FR",
+          "display" : "France (la)"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:92ade25b-edc7-4543-8f92-c0108371c845",
+        "timestamp" : "2027-01-02T11:57:54+00:00",
+        "total" : 3,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs|0.1.0"
+        }],
+        "contains" : [{
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs",
+          "code" : "Mainteneur",
+          "display" : "Mainteneur"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs",
+          "code" : "Auteur",
+          "display" : "Auteur"
+        },
+        {
+          "system" : "https://interop.esante.gouv.fr/ig/fhir/metadata-interop-catalog/CodeSystem/type-porteur-specification-cs",
+          "code" : "PointDeContact",
+          "display" : "Point de contact"
+        }]
+      }
+    }
+  }]
+}
